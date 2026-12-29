@@ -1,0 +1,1 @@
+1962 EVS prototype: demo website. Sample data only: invented people, phones and vehicles. Live site: https://niraj105910.github.io/1962/ . Data is stored in each visitor's own browser. Reset data on the demo bar restores the samples.

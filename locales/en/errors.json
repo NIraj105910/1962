@@ -1,0 +1,17 @@
+{
+  "boundary": {
+    "title": "Something went wrong on this screen",
+    "body": "Reload the page. If it keeps happening, reset the sample data.",
+    "action": "Reload"
+  },
+  "api": {
+    "not_found": "That record no longer exists.",
+    "invalid_transition": "This case cannot move from {{from}} to {{to}}.",
+    "validation": "Some details are missing or wrong. Check and try again.",
+    "vehicle_unavailable": "That vehicle is no longer available. Choose another.",
+    "insufficient_stock": "Not enough stock in this batch.",
+    "expired_batch": "This batch has expired. Choose another.",
+    "conflict": "The sample data could not be saved. Reset the sample data and try again.",
+    "simulated_failure": "Could not load. This failure was switched on for testing."
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "page_title": "State configuration",
+  "tab_compare": "Compare states",
+  "read_only_note": "Only a Super Admin can change settings.",
+  "load_error": "Could not load the settings.",
+  "section": {
+    "identity": "Identity and languages",
+    "places": "Places and words",
+    "triage": "Triage",
+    "field_hours": "Field hours",
+    "charges": "Charges and subscription",
+    "modules": "Modules",
+    "sla": "Service levels",
+    "delayed_closure": "Delayed cases and closure",
+    "dashboards": "Dashboards",
+    "fleet": "Fleet",
+    "centre": "Call centre, feedback and records",
+    "supply": "Medicine supply"
+  },
+  "row": {
+    "name": "State name",
+    "departmentName": "Department",
+    "helpline": "Helpline numbers",
+    "locales": "Languages (the first is the default for farmers and crews)",
+    "staffDefaultLocale": "Staff screens open in",
+    "code": "Code in case and vehicle numbers",
+    "theme": "Colours",
+    "geography_levels": "Place levels, in order",
+    "geography_divisions": "Divisions above district",
+    "terms_unit": "A vehicle is called",
+    "terms_paravet": "The paravet is called",
+    "terms_driver": "The driver is called",
+    "terms_centreDoctor": "The doctor at the centre is called",
+    "terms_subDistrict": "A district is divided into",
+    "map": "Map area",
+    "triage": "Triage scheme",
+    "fieldHours": "When field teams work",
+    "charges": "Charges",
+    "charges_subscription": "Subscription",
+    "charge_for": "Charge: {{category}}",
+    "payments_methods": "Ways to pay",
+    "sla_targets": "Targets",
+    "sla_dispatchTargets": "Dispatch time targets",
+    "delay_openMinutes": "A case is delayed when it is open, with no vehicle, for longer than",
+    "delay_toArrivalMinutes": "A case is delayed when the vehicle has not arrived within",
+    "delay_replacementMinutes": "Raise an alert when no replacement vehicle is sent after a breakdown within",
+    "closure_requireFarmerOtp": "Farmer confirms closure with an OTP",
+    "closure_geofenceCheck": "Location check at closure",
+    "closure_arrivalWarnMetres": "Warn when arrival is marked further away than",
+    "dispatch": "Vehicle search",
+    "dashboards_levels": "Dashboard levels",
+    "fleet_vehicleTypes": "Vehicle types",
+    "fleet_zones": "Zones",
+    "fleet_seedSize": "Vehicles in the sample fleet",
+    "fleet_hardware": "Fitted on each vehicle",
+    "fleet_stalePositionMinutes": "Position counts as old after",
+    "crewDevice": "Crew device",
+    "dispatch_requiredCrew": "Crew needed to dispatch",
+    "sim": "Demo vehicle movement",
+    "callCentre": "Call centre",
+    "feedback": "Feedback",
+    "animalId_scheme": "Animal ID scheme",
+    "nationalSystems": "National systems",
+    "animals_ownerCategories": "Owner categories",
+    "videoBeforeDispatch": "Offer video before dispatch",
+    "videoBeforeDispatch_enabled": "Offer video before dispatch",
+    "video_for": "Video step first for: {{triage}}",
+    "supply_poConfirmation": "Purchase order needs confirmation",
+    "supply_creatorMayConfirm": "Creator may confirm own order",
+    "supply_courierDays": "Courier delivery days",
+    "supply_showCourierCharge": "Show courier charges in inventory",
+    "handover_autoAssign": "Give a forwarded case to the least busy free doctor",
+    "handover_doctorAssignsVehicle": "Doctor assigns the vehicle when one is needed"
+  },
+  "module": {
+    "farmerApp": {
+      "name": "Farmer app",
+      "description": "Farmers ask for help from their phone."
+    },
+    "farmerSms": {
+      "name": "Farmer messages",
+      "description": "Text messages about the case."
+    },
+    "teleConsult": {
+      "name": "Tele-consultation",
+      "description": "A doctor advises by video or phone."
+    },
+    "payments": {
+      "name": "Payments",
+      "description": "Charges are collected and recorded."
+    },
+    "grievance": {
+      "name": "Grievances",
+      "description": "Complaints are logged and followed up."
+    },
+    "attendance": {
+      "name": "Attendance",
+      "description": "Crews mark the start and end of a shift."
+    },
+    "farmerOutreach": {
+      "name": "Farmer outreach",
+      "description": "Campaign messages to farmers."
+    },
+    "backupRequest": {
+      "name": "Backup request",
+      "description": "A crew asks for a second vehicle."
+    },
+    "duplicateDetection": {
+      "name": "Duplicate detection",
+      "description": "Warns when a caller already has an open case."
+    },
+    "doctorHandover": {
+      "name": "Call agent and doctor",
+      "description": "The call agent registers and forwards the case to a doctor, who advises, prescribes, sends a vehicle or refers."
+    }
+  },
+  "word": {
+    "level": {
+      "state": "State",
+      "directorate": "Directorate",
+      "field_team": "Field team",
+      "agency": "Agency"
+    },
+    "category": {
+      "livestock": "Livestock",
+      "pet": "Pet",
+      "stray": "Stray"
+    },
+    "payment": {
+      "upi": "UPI",
+      "card": "Card",
+      "wallet": "Wallet",
+      "cash": "Cash",
+      "deferred": "Pay later"
+    },
+    "vehicle_type": {
+      "four_wheeler": "Four-wheeler",
+      "bike": "Bike"
+    },
+    "zone": {
+      "urban": "Urban",
+      "rural": "Rural"
+    },
+    "hardware": {
+      "gps": "GPS",
+      "dash_camera": "Dash camera",
+      "beacon": "Beacon",
+      "inverter": "Inverter",
+      "mdt": "Mobile data terminal"
+    },
+    "device": {
+      "phone": "Phone",
+      "mdt": "Mobile data terminal"
+    },
+    "feature": {
+      "ivr": "voice menu",
+      "recording": "call recording",
+      "multilingual": "several languages"
+    },
+    "channel": {
+      "sms": "text message",
+      "ivr": "voice call"
+    },
+    "system": {
+      "inaph": "INAPH",
+      "nddb_psk": "NDDB Pashu Sakhi",
+      "bharat_pashudhan": "Bharat Pashudhan"
+    },
+    "doctor": "Doctor",
+    "comparison": {
+      "at_least": "at least",
+      "at_most": "at most"
+    },
+    "triage": {
+      "emergency": "Emergency",
+      "non_emergency": "Non-emergency",
+      "red": "Red",
+      "green": "Green"
+    }
+  },
+  "value": {
+    "on": "On",
+    "off": "Off",
+    "round_the_clock": "Round the clock",
+    "fixed_hours": "{{start}} to {{end}}. Outside these hours the centre gives first-aid advice and books the case for {{start}}.",
+    "free": "Free for every owner",
+    "tiered": "Charged by owner category",
+    "charge_line": "{{category}}: ₹{{amount}}",
+    "charge_free_line": "{{category}}: free",
+    "subscription": "Subscription: ₹{{price}} for {{visits}} visits in {{months}} months",
+    "triage_emergency": "Emergency or Non-emergency, then Advisory or Treatment",
+    "triage_red_green": "Red (urgent) or Green (routine)",
+    "minutes": "{{count}} minutes",
+    "metres": "{{count}} metres",
+    "none": "None",
+    "theme": "OneOS standard theme",
+    "map": "Latitude {{south}} to {{north}}, longitude {{west}} to {{east}}",
+    "target_percent": "{{name}}: {{comparison}} {{target}}%",
+    "target_count": "{{name}}: {{comparison}} {{target}}",
+    "target_rating": "{{name}}: {{comparison}} {{target}} out of 5",
+    "dispatch": "{{triage}}: within {{minutes}} minutes",
+    "dispatch_zone": "{{triage}}, {{zone}}: within {{minutes}} minutes",
+    "dispatch_rule_state": "Anywhere in the state: within {{radius}} km, then {{widened}} km. Cases per vehicle at once: {{cases}}",
+    "dispatch_rule_district": "Within the district: {{radius}} km, then {{widened}} km. Cases per vehicle at once: {{cases}}",
+    "dispatch_rule_sub_district": "Within the local area: {{radius}} km, then {{widened}} km. Cases per vehicle at once: {{cases}}",
+    "fleet_size": "{{vans}} four-wheelers",
+    "fleet_size_bikes": "{{vans}} four-wheelers and {{bikes}} bikes",
+    "crew": "{{type}}: {{roles}}",
+    "sim": "{{speed}} km/h, shown {{factor}} times faster",
+    "shift": "{{start}} to {{end}} with {{seats}} seats",
+    "call_centre": "Open day and night. Shifts: {{shifts}}. Includes {{features}}",
+    "feedback_sample": "Phone feedback on {{percent}}% of closed cases",
+    "feedback_every": "Every closed case, by {{channels}}",
+    "days": "{{count}} days",
+    "days_one": "{{count}} day"
+  },
+  "badge": {
+    "assumed": "Assumed",
+    "assumed_tip": "Not stated in the source documents. To be confirmed with the department.",
+    "changed": "Changed for this demo"
+  },
+  "fixed": {
+    "state": "Fixed for this state",
+    "state_tip": "Changing this would change the sample places, cases and translations, so it is set in the state's configuration file, not here.",
+    "module": "Fixed in the prototype",
+    "module_tip": "This module needs its own sample data, so it cannot be switched here."
+  },
+  "edit": {
+    "title": "Change setting",
+    "change": "Change",
+    "current": "Now: {{value}}",
+    "default": "Default: {{value}}",
+    "affects": "This changes:",
+    "affects_short": "Affects:",
+    "save": "Save",
+    "restore": "Restore default",
+    "saved_toast": "{{setting}} changed. Open screens have updated.",
+    "restored_toast": "{{setting}} is back to its default.",
+    "field_hours_mode": "When do field teams work?",
+    "field_hours_fixed": "Fixed hours",
+    "field_hours_start": "Start",
+    "field_hours_end": "End",
+    "minutes": "Minutes",
+    "rupees": "Amount in rupees",
+    "days": "Days"
+  },
+  "banner": {
+    "overrides": "Settings changed for this demo: {{count}}. 'Reset sample data' also restores them.",
+    "restore_all": "Restore all defaults",
+    "restore_all_title": "Restore every setting for {{stateName}}?",
+    "restore_all_body": "All changes made on this page go back to the defaults. Cases and other sample data are not touched.",
+    "restored_toast": "All settings for {{stateName}} are back to their defaults."
+  },
+  "compare": {
+    "summary": "{{different}} of {{total}} settings differ between {{states}}. Both run on the same screens and the same code.",
+    "and": " and ",
+    "only_differences": "Show only differences",
+    "col_section": "Section",
+    "col_setting": "Setting",
+    "col_result": "Result",
+    "same": "Same",
+    "different": "Different",
+    "modules_only": "Only {{stateName}}: {{modules}}.",
+    "empty": "These states have the same settings."
+  },
+  "affects": {
+    "sidebar": "Sidebar",
+    "outreach": "Farmer outreach",
+    "register_case": "Register case",
+    "dispatch": "Dispatch panel",
+    "delayed_queue": "Delayed queue",
+    "ops_dashboard": "Operations dashboard",
+    "case_timers": "Case timers",
+    "farmer_request": "Farmer app: request help",
+    "payments": "Payments",
+    "scheduled_queue": "Scheduled queue",
+    "fleet_uptime": "Fleet uptime",
+    "purchase_orders": "Purchase orders",
+    "dispatch_today": "Today's dispatch",
+    "breakdown_alert": "Vehicle breakdown alert"
+  },
+  "errors": {
+    "whole_number": "Enter a whole number.",
+    "open_range": "Enter 1 to 120 minutes.",
+    "open_not_below": "This must be shorter than the arrival limit of {{minutes}} minutes.",
+    "arrival_range": "Enter 5 to 240 minutes.",
+    "replacement_range": "Enter 1 to 60 minutes.",
+    "arrival_not_above": "This must be longer than the open-case limit of {{minutes}} minutes.",
+    "charge_range": "Enter an amount from ₹0 to ₹5,000.",
+    "hours": "The end time must be at least 4 hours after the start time.",
+    "not_editable": "This setting cannot be changed here.",
+    "free": "This setting cannot be changed here.",
+    "days_range": "Enter a whole number of days from 0 to 30."
+  },
+  "failed": {
+    "save": "Could not change the setting. Try again.",
+    "not_editable": "This setting cannot be changed here.",
+    "free": "This setting cannot be changed here."
+  }
+}

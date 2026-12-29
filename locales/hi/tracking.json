@@ -1,0 +1,62 @@
+{
+  "_review": "draft-machine-translation",
+  "stage": {
+    "received_title": "आपका कॉल मिला।",
+    "received_body": "हम टीम ढूँढ रहे हैं।",
+    "booked_title": "विज़िट तय हो गई।",
+    "booked_body": "टीम {{date}} को {{time}} के बाद आएगी।",
+    "booked_worse": "हालत बिगड़े तो {{number}} पर कॉल करें।",
+    "assigned_title": "टीम तैयार है।",
+    "assigned_body": "वे जल्द निकलेंगे।",
+    "on_the_way_title": "मदद आ रही है।",
+    "nearby_title": "टीम बहुत पास है।",
+    "nearby_body": "पशु के पास रहें।",
+    "arrived_title": "टीम पहुँच गई।",
+    "done_title": "विज़िट पूरी हुई।",
+    "advice_done_title": "डॉक्टर ने फ़ोन पर सलाह दी।",
+    "referred_title": "पशु को अस्पताल ले जाएँ।",
+    "referred_body": "यहाँ जाएँ: {{institutionName}}।",
+    "stopped_title": "यह अनुरोध रोक दिया गया।",
+    "stopped_body": "मदद चाहिए तो {{number}} पर कॉल करें।",
+    "with_doctor_title": "डॉक्टर आपका मामला देख रहे हैं।",
+    "with_doctor_body": "डॉक्टर आपसे बात करेंगे। फ़ोन अपने पास रखें।",
+    "referred_trainer_title": "कृपया प्रशिक्षक से मिलें।",
+    "referred_trainer_body": "मिलें: {{institutionName}}, फ़ोन {{phone}}।"
+  },
+  "eta_minutes": "लगभग {{minutes}} मिनट",
+  "eta_soon": "बहुत जल्द",
+  "team_title": "आपकी टीम",
+  "role_doctor": "डॉक्टर",
+  "vehicle_number": "गाड़ी: {{vehicleNo}}",
+  "case_number": "आपका केस नंबर: {{caseId}}",
+  "call_team": "टीम को कॉल करें",
+  "call_team_note": "कॉल {{number}} से होकर जाती है।",
+  "map_label": "नक्शा। गाड़ी {{village}} आ रही है।",
+  "summary": {
+    "date": "विज़िट: {{date}}",
+    "paid": "आपने ₹{{amount}} दिए",
+    "due": "देना है: ₹{{amount}}",
+    "rate": "विज़िट को अंक दें",
+    "rated": "आपने 5 में से {{rating}} दिए",
+    "medicine_list": "डॉक्टर की दवा सूची"
+  },
+  "not_found_title": "यह लिंक काम नहीं करता।",
+  "not_found_body": "यह पुराना हो सकता है। {{number}} पर कॉल करें।",
+  "load_error": "पेज नहीं खुला।",
+  "try_again": "फिर कोशिश करें",
+  "module_off": "यह पेज उपलब्ध नहीं है।",
+  "doctor_line": "आपके डॉक्टर: {{name}}",
+  "rx": {
+    "title": "डॉक्टर का पर्चा",
+    "download": "पर्चा डाउनलोड करें (PDF)",
+    "number": "पर्चा {{number}}",
+    "failed": "फ़ाइल नहीं बनी। फिर कोशिश करें।"
+  },
+  "breakdown": {
+    "open_title": "Your vehicle has a problem.",
+    "open_body": "We are sending another one.",
+    "replaced_title": "A new vehicle is coming.",
+    "replaced_body": "New vehicle {{vehicleNo}} is on the way, {{distance}}, about {{minutes}} min.",
+    "call": "Call {{number}}"
+  }
+}

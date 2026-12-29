@@ -1,0 +1,15 @@
+{
+  "_review": "draft-machine-translation",
+  "call": {
+    "simulated": "ନମୁନା କଲ୍",
+    "connecting": "ସଂଯୋଗ ହେଉଛି…",
+    "connected": "ସଂଯୋଗ ହେଲା",
+    "ended": "କଲ୍ ସରିଲା",
+    "mute": "ଶବ୍ଦ ବନ୍ଦ",
+    "unmute": "ଶବ୍ଦ ଚାଲୁ",
+    "camera_on": "କ୍ୟାମେରା ଚାଲୁ",
+    "camera_off": "କ୍ୟାମେରା ବନ୍ଦ",
+    "end": "କଲ୍ କାଟନ୍ତୁ",
+    "low_bandwidth_banner": "କମ୍ ନେଟୱାର୍କ: କେବଳ ଫଟୋ ଓ ବାର୍ତ୍ତା"
+  }
+}

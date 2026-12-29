@@ -1,0 +1,29 @@
+{
+  "_review": "draft-machine-translation",
+  "case_registered": "{{number}}: ଆପଣଙ୍କ କଲ ମିଳିଲା। କେସ ନମ୍ବର {{caseId}}। ଦଳ ଶୀଘ୍ର ଆସିବ।",
+  "case_scheduled": "{{number}}: କେସ {{caseId}}। ଦଳ {{date}} {{time}} ପରେ ଆସିବ। ଅବସ୍ଥା ବିଗିଡିଲେ {{number}} କୁ କଲ କରନ୍ତୁ।",
+  "vehicle_assigned": "{{number}}: ଦଳ ଆସୁଛି। {{doctorName}}, ଗାଡି {{vehicleNo}}। ମ୍ୟାପ: {{link}}",
+  "vehicle_nearby": "{{number}}: ଦଳ ଆପଣଙ୍କ ଗାଁ ପାଖରେ ଅଛି। ପଶୁ ପାଖରେ ରୁହନ୍ତୁ। {{link}}",
+  "case_closed": "{{number}}: ଭିଜିଟ ସରିଲା। କେସ {{caseId}}। କେମିତି ଥିଲା? କୁହନ୍ତୁ: {{feedbackLink}}",
+  "case_closed_paid": "{{number}}: ଭିଜିଟ ସରିଲା। କେସ {{caseId}}। ଆପଣ ₹{{amount}} ଦେଲେ। କେମିତି ଥିଲା? {{feedbackLink}}",
+  "case_closed_due": "{{number}}: ଭିଜିଟ ସରିଲା। କେସ {{caseId}}। ଦେବାକୁ ଅଛି ₹{{amount}}। କେମିତି ଥିଲା? {{feedbackLink}}",
+  "closure_otp": "{{number}}: ଆପଣଙ୍କ କୋଡ {{otp}}। ଚିକିତ୍ସା ପରେ ହିଁ ଦଳକୁ ଦିଅନ୍ତୁ।",
+  "prescription_sent": "{{number}}: ଡାକ୍ତର ଔଷଧ ତାଲିକା ପଠାଇଛନ୍ତି। ଦେଖନ୍ତୁ: {{link}}",
+  "simulator": {
+    "title": "ମେସେଜ",
+    "demo_banner": "ଡେମୋ। କୌଣସି ଅସଲି SMS ଯାଏ ନାହିଁ।",
+    "phone_label": "ଫୋନ ନମ୍ବର",
+    "empty": "ଏହି ନମ୍ବରରେ ଏପର୍ଯ୍ୟନ୍ତ ମେସେଜ ନାହିଁ।",
+    "no_phones": "ଏପର୍ଯ୍ୟନ୍ତ ମେସେଜ ନାହିଁ। କେସ ଦାଖଲ କରନ୍ତୁ।",
+    "meta": "{{language}} · {{length}} ଅକ୍ଷର · {{parts}} SMS"
+  },
+  "advice_given": "{{number}}: କେସ {{caseId}}। ପରାମର୍ଶ: {{advice}}",
+  "case_referred": "{{number}}: ପଶୁକୁ {{institution}} ନିଅନ୍ତୁ, ଫୋନ {{phone}}। କେସ {{caseId}}।",
+  "grievance_resolved": "{{number}}: ଅଭିଯୋଗ {{ticketNo}} ସମାଧାନ ହେଲା। {{note}} ସନ୍ତୁଷ୍ଟ ନୁହଁନ୍ତି? {{number}} କୁ କଲ କରନ୍ତୁ।",
+  "login_otp": "{{number}}: ଆପଣଙ୍କ କୋଡ୍ {{otp}}। କାହାକୁ କୁହନ୍ତୁ ନାହିଁ।",
+  "payment_received": "{{number}}: ₹{{amount}} ମିଳିଲା। ରସିଦ {{receiptNo}}। ଧନ୍ୟବାଦ।",
+  "case_with_doctor": "{{number}}: ମାମଲା {{caseId}} ଡାକ୍ତରଙ୍କ ପାଖକୁ ଗଲା। ଡାକ୍ତର ଶୀଘ୍ର କଥା ହେବେ।",
+  "case_referred_trainer": "{{number}}: ଦୟାକରି {{trainer}} ଙ୍କୁ ଭେଟନ୍ତୁ, ଫୋନ୍ {{phone}}। ମାମଲା {{caseId}}।",
+  "vehicle_breakdown": "{{number}}: Case {{caseId}}. Your vehicle has a problem. We are sending another one.",
+  "vehicle_replaced": "{{number}}: New vehicle {{vehicleNo}} is on the way, {{distance}}, about {{minutes}} min. See it on a map: {{link}}"
+}

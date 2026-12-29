@@ -1,0 +1,61 @@
+{
+  "stage": {
+    "received_title": "We got your call.",
+    "received_body": "We are finding a team for you.",
+    "booked_title": "Your visit is booked.",
+    "booked_body": "The team will come after {{time}} on {{date}}.",
+    "booked_worse": "If the animal gets worse, call {{number}}.",
+    "assigned_title": "A team is ready.",
+    "assigned_body": "They will start soon.",
+    "on_the_way_title": "Help is on the way.",
+    "nearby_title": "The team is very near.",
+    "nearby_body": "Please stay with your animal.",
+    "arrived_title": "The team is here.",
+    "done_title": "The visit is done.",
+    "advice_done_title": "The doctor gave advice on the phone.",
+    "referred_title": "Please take your animal to the hospital.",
+    "referred_body": "Go to: {{institutionName}}.",
+    "stopped_title": "This request was stopped.",
+    "stopped_body": "Call {{number}} if you still need help.",
+    "with_doctor_title": "A doctor is looking at your case.",
+    "with_doctor_body": "The doctor will speak to you. Keep your phone near you.",
+    "referred_trainer_title": "Please meet the trainer.",
+    "referred_trainer_body": "Meet: {{institutionName}}, phone {{phone}}."
+  },
+  "eta_minutes": "About {{minutes}} minutes",
+  "eta_soon": "Very soon",
+  "team_title": "Your team",
+  "role_doctor": "Doctor",
+  "vehicle_number": "Vehicle: {{vehicleNo}}",
+  "case_number": "Your case number: {{caseId}}",
+  "call_team": "Call the team",
+  "call_team_note": "Your call goes through {{number}}.",
+  "map_label": "Map. The vehicle is coming to {{village}}.",
+  "summary": {
+    "date": "Visit on {{date}}",
+    "paid": "You paid ₹{{amount}}",
+    "due": "To pay: ₹{{amount}}",
+    "rate": "Rate this visit",
+    "rated": "You gave {{rating}} of 5",
+    "medicine_list": "Medicine list from the doctor"
+  },
+  "not_found_title": "This link does not work.",
+  "not_found_body": "It may be old. Call {{number}} for help.",
+  "load_error": "We could not load this page.",
+  "try_again": "Try again",
+  "module_off": "This page is not available.",
+  "doctor_line": "Your doctor: {{name}}",
+  "rx": {
+    "title": "Prescription from the doctor",
+    "download": "Download prescription (PDF)",
+    "number": "Prescription {{number}}",
+    "failed": "The file could not be made. Try again."
+  },
+  "breakdown": {
+    "open_title": "Your vehicle has a problem.",
+    "open_body": "We are sending another one.",
+    "replaced_title": "A new vehicle is coming.",
+    "replaced_body": "New vehicle {{vehicleNo}} is on the way, {{distance}}, about {{minutes}} min.",
+    "call": "Call {{number}}"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "visit_on": "Visit on {{date}}",
+  "rating": {
+    "question": "How was the visit?"
+  },
+  "send": "Send",
+  "skip": "Skip",
+  "tags": {
+    "question": "What happened?",
+    "helper": "Pick any. You can skip.",
+    "came_fast": "They came fast",
+    "came_late": "They came late",
+    "kind_staff": "Staff were kind",
+    "animal_better": "My animal is better",
+    "extra_money": "They asked for extra money",
+    "other": "Something else"
+  },
+  "complaint": {
+    "question": "Do you want to complain?",
+    "body": "A person will look at it.",
+    "yes": "Yes, complain",
+    "no": "No"
+  },
+  "thanks": {
+    "title": "Thank you.",
+    "body": "This helps us do better.",
+    "complaint_number": "Your complaint number is {{ticketNo}}.",
+    "complaint_body": "We will call you."
+  },
+  "done": "Done",
+  "sent": {
+    "title": "You already told us. Thank you.",
+    "rating": "You gave {{rating}} of 5",
+    "tell_more": "Tell us more"
+  },
+  "not_done": {
+    "title": "The visit is not done yet.",
+    "action": "See where the team is"
+  },
+  "staff_banner": "Staff: record the caller's answers.",
+  "error": {
+    "load": "We could not load this page.",
+    "save": "We could not send it. Please try again.",
+    "complaint": "We could not save your complaint. Please call {{number}}."
+  },
+  "try_again": "Try again"
+}

@@ -1,0 +1,162 @@
+{
+  "page_title": "Payments",
+  "demo_line": "Demo payment data, no money moved.",
+  "cancel": "Cancel",
+  "yes": "Yes",
+  "no": "No",
+  "tab": {
+    "payments": "Payments",
+    "reconciliation": "Reconciliation",
+    "deferred": "Deferred ledger",
+    "cash": "Cash approvals",
+    "subscriptions": "Subscriptions"
+  },
+  "kpi": {
+    "collected_today": "Collected today",
+    "collected_count": "Payments: {{total}}",
+    "by_method": "By method",
+    "none_today": "Nothing collected yet today.",
+    "deferred": "Deferred, still owed",
+    "deferred_people": "People: {{total}}",
+    "cash_pending": "Cash awaiting approval",
+    "cash_count": "Reports: {{total}}",
+    "unreconciled": "Not yet reconciled"
+  },
+  "method": {
+    "upi": "UPI",
+    "card": "Card",
+    "wallet": "Wallet",
+    "cash": "Cash",
+    "deferred": "Pay later"
+  },
+  "status": {
+    "paid": "Paid",
+    "pending": "Pending",
+    "deferred": "Deferred",
+    "cash_reported": "Cash, awaiting approval",
+    "failed": "Failed"
+  },
+  "owner": {
+    "livestock": "Livestock",
+    "pet": "Pet",
+    "stray": "Stray"
+  },
+  "list": {
+    "range": "Dates",
+    "all": "All",
+    "col_date": "Date",
+    "col_receipt": "Receipt no.",
+    "details": "Details",
+    "col_case": "Case",
+    "col_payer": "Paid by",
+    "col_phone": "Phone",
+    "col_owner": "Owner",
+    "col_amount": "Amount (₹)",
+    "col_method": "Method",
+    "col_status": "Status",
+    "col_reconciled": "Reconciled",
+    "search_placeholder": "Case ID or receipt number"
+  },
+  "receipt": {
+    "title": "Receipt",
+    "print": "Print receipt",
+    "number": "Receipt no.",
+    "date": "Date",
+    "payer": "Paid by",
+    "case": "Case",
+    "service": "For",
+    "visit": "Veterinary visit",
+    "amount": "Amount",
+    "method": "Method",
+    "reference": "Reference",
+    "status": "Status",
+    "amount_words": "Rupees {{words}} only",
+    "none_yet": "No receipt until payment is received."
+  },
+  "recon": {
+    "day_label": "Day",
+    "total": "Total",
+    "col_count": "Payments",
+    "col_collected": "Collected (₹)",
+    "col_settled": "Settled, sample (₹)",
+    "col_difference": "Difference (₹)",
+    "matched": "Matched",
+    "check": "Check",
+    "unmatched_title": "Unmatched items",
+    "col_type": "Type",
+    "type_payment": "Payment",
+    "type_settlement": "Settlement line",
+    "col_reference": "Reference",
+    "col_reason": "Why unmatched",
+    "reason_no_settlement": "No settlement line for this payment",
+    "reason_no_payment": "Settlement line with no payment",
+    "reason_amount": "Amounts differ",
+    "mark": "Mark as reconciled",
+    "note_label": "Note",
+    "note_help": "Say how this was checked.",
+    "all_done": "Everything for this day is reconciled.",
+    "saved_toast": "Marked as reconciled."
+  },
+  "deferred": {
+    "total": "{{amount}} owed, people: {{people}}",
+    "age_days": "{{days}} days",
+    "col_district": "District",
+    "col_service": "Service date",
+    "col_age": "Age",
+    "col_band": "Age group",
+    "band_0_7": "0 to 7 days",
+    "band_8_30": "8 to 30 days",
+    "band_over_30": "Over 30 days",
+    "record": "Record payment",
+    "method_label": "How was it paid?",
+    "reference_label": "Reference number",
+    "date_label": "Date received",
+    "saved_toast": "Payment recorded. Receipt {{receiptNo}} created.",
+    "empty": "Nobody owes a deferred payment."
+  },
+  "cash": {
+    "col_reported": "Reported",
+    "col_crew": "Crew member",
+    "col_vehicle": "Vehicle",
+    "col_expected": "Expected (₹)",
+    "col_difference": "Difference (₹)",
+    "differs": "Differs",
+    "differs_help": "The amount differs from the charge. Say why you approve it.",
+    "approve": "Approve",
+    "reject": "Reject",
+    "approve_confirm": "Approve ₹{{amount}} cash for case {{caseId}}?",
+    "reject_reason_label": "Why is it rejected?",
+    "approved_toast": "Cash approved. Receipt {{receiptNo}} created.",
+    "rejected_toast": "Cash report rejected.",
+    "empty": "No cash is waiting for approval."
+  },
+  "subs": {
+    "sold_month": "Sold this month",
+    "active": "Active now",
+    "visits_used": "Visits used this month",
+    "col_farmer": "Farmer",
+    "col_bought": "Bought on",
+    "col_until": "Valid until",
+    "col_visits": "Visits used",
+    "visits_of": "{{used}} of {{total}} visits",
+    "status_active": "Active",
+    "status_used_up": "Used up",
+    "status_expired": "Expired",
+    "empty": "No subscriptions sold yet."
+  },
+  "empty": {
+    "payments": "No payments for these filters."
+  },
+  "errors": {
+    "load": "Could not load payment data.",
+    "retry": "Try again",
+    "note_required": "Write a note of at least 5 characters.",
+    "method_required": "Choose how it was paid.",
+    "reference_required": "Enter the reference number.",
+    "date_invalid": "Choose a date from the service date to today."
+  },
+  "failed": {
+    "save": "Could not save. Nothing was changed. Try again.",
+    "already_done": "Someone else has already handled this item."
+  }
+}

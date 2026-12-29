@@ -1,0 +1,62 @@
+{
+  "_review": "draft-machine-translation",
+  "stage": {
+    "received_title": "ನಿಮ್ಮ ಕರೆ ಸಿಕ್ಕಿದೆ.",
+    "received_body": "ತಂಡವನ್ನು ಹುಡುಕುತ್ತಿದ್ದೇವೆ.",
+    "booked_title": "ಭೇಟಿ ನಿಗದಿಯಾಗಿದೆ.",
+    "booked_body": "ತಂಡ {{date}} {{time}} ನಂತರ ಬರುತ್ತದೆ.",
+    "booked_worse": "ಹದಗೆಟ್ಟರೆ {{number}} ಕರೆ ಮಾಡಿ.",
+    "assigned_title": "ತಂಡ ಸಿದ್ಧವಾಗಿದೆ.",
+    "assigned_body": "ಬೇಗ ಹೊರಡುತ್ತಾರೆ.",
+    "on_the_way_title": "ಸಹಾಯ ಬರುತ್ತಿದೆ.",
+    "nearby_title": "ತಂಡ ತುಂಬಾ ಹತ್ತಿರ ಇದೆ.",
+    "nearby_body": "ಪ್ರಾಣಿಯ ಜೊತೆ ಇರಿ.",
+    "arrived_title": "ತಂಡ ಬಂದಿದೆ.",
+    "done_title": "ಭೇಟಿ ಮುಗಿಯಿತು.",
+    "advice_done_title": "ವೈದ್ಯರು ಫೋನ್‌ನಲ್ಲಿ ಸಲಹೆ ನೀಡಿದರು.",
+    "referred_title": "ಪ್ರಾಣಿಯನ್ನು ಆಸ್ಪತ್ರೆಗೆ ಕರೆದೊಯ್ಯಿರಿ.",
+    "referred_body": "ಇಲ್ಲಿಗೆ ಹೋಗಿ: {{institutionName}}.",
+    "stopped_title": "ಈ ಕೋರಿಕೆ ನಿಲ್ಲಿಸಲಾಗಿದೆ.",
+    "stopped_body": "ಸಹಾಯ ಬೇಕಿದ್ದರೆ {{number}} ಕರೆ ಮಾಡಿ.",
+    "with_doctor_title": "ವೈದ್ಯರು ನಿಮ್ಮ ಪ್ರಕರಣವನ್ನು ನೋಡುತ್ತಿದ್ದಾರೆ.",
+    "with_doctor_body": "ವೈದ್ಯರು ನಿಮ್ಮೊಂದಿಗೆ ಮಾತನಾಡುತ್ತಾರೆ. ಫೋನ್ ಹತ್ತಿರ ಇಡಿ.",
+    "referred_trainer_title": "ದಯವಿಟ್ಟು ತರಬೇತುದಾರರನ್ನು ಭೇಟಿಯಾಗಿ.",
+    "referred_trainer_body": "ಭೇಟಿಯಾಗಿ: {{institutionName}}, ಫೋನ್ {{phone}}."
+  },
+  "eta_minutes": "ಸುಮಾರು {{minutes}} ನಿಮಿಷ",
+  "eta_soon": "ಬಹಳ ಬೇಗ",
+  "team_title": "ನಿಮ್ಮ ತಂಡ",
+  "role_doctor": "ವೈದ್ಯರು",
+  "vehicle_number": "ವಾಹನ: {{vehicleNo}}",
+  "case_number": "ನಿಮ್ಮ ಕೇಸ್ ಸಂಖ್ಯೆ: {{caseId}}",
+  "call_team": "ತಂಡಕ್ಕೆ ಕರೆ ಮಾಡಿ",
+  "call_team_note": "ಕರೆ {{number}} ಮೂಲಕ ಹೋಗುತ್ತದೆ.",
+  "map_label": "ನಕ್ಷೆ. ವಾಹನ {{village}} ಗೆ ಬರುತ್ತಿದೆ.",
+  "summary": {
+    "date": "ಭೇಟಿ: {{date}}",
+    "paid": "ನೀವು ₹{{amount}} ಕೊಟ್ಟಿದ್ದೀರಿ",
+    "due": "ಕೊಡಬೇಕು: ₹{{amount}}",
+    "rate": "ಭೇಟಿಗೆ ಅಂಕ ಕೊಡಿ",
+    "rated": "ನೀವು 5 ರಲ್ಲಿ {{rating}} ಕೊಟ್ಟಿದ್ದೀರಿ",
+    "medicine_list": "ವೈದ್ಯರ ಔಷಧಿ ಪಟ್ಟಿ"
+  },
+  "not_found_title": "ಈ ಲಿಂಕ್ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ.",
+  "not_found_body": "ಇದು ಹಳೆಯದಿರಬಹುದು. {{number}} ಕರೆ ಮಾಡಿ.",
+  "load_error": "ಪುಟ ತೆರೆಯಲಿಲ್ಲ.",
+  "try_again": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+  "module_off": "ಈ ಪುಟ ಲಭ್ಯವಿಲ್ಲ.",
+  "doctor_line": "ನಿಮ್ಮ ವೈದ್ಯರು: {{name}}",
+  "rx": {
+    "title": "ವೈದ್ಯರ ಔಷಧಿ ಚೀಟಿ",
+    "download": "ಔಷಧಿ ಚೀಟಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ (PDF)",
+    "number": "ಚೀಟಿ {{number}}",
+    "failed": "ಫೈಲ್ ಮಾಡಲು ಆಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "breakdown": {
+    "open_title": "Your vehicle has a problem.",
+    "open_body": "We are sending another one.",
+    "replaced_title": "A new vehicle is coming.",
+    "replaced_body": "New vehicle {{vehicleNo}} is on the way, {{distance}}, about {{minutes}} min.",
+    "call": "Call {{number}}"
+  }
+}

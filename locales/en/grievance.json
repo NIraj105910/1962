@@ -1,0 +1,174 @@
+{
+  "page_title": "Grievances and feedback",
+  "page_title_feedback_only": "Feedback",
+  "tab": {
+    "grievances": "Grievances",
+    "feedback": "Feedback",
+    "calls": "Feedback calls"
+  },
+  "queue": {
+    "count_open": "Open",
+    "count_assigned": "Assigned",
+    "count_in_progress": "In progress",
+    "count_overdue": "Overdue",
+    "count_resolved_month": "Resolved this month",
+    "col_ticket": "Ticket",
+    "col_age": "Age",
+    "col_category": "Category",
+    "col_description": "Complaint",
+    "col_case": "Case",
+    "col_raised_by": "Raised by",
+    "col_assigned": "Assigned to",
+    "col_status": "Status",
+    "all": "All",
+    "search_placeholder": "Ticket number, phone or case ID",
+    "assignee_me": "Me",
+    "assignee_nobody": "Nobody",
+    "new": "New grievance",
+    "empty": "No grievances match these filters.",
+    "empty_all": "No grievances have been raised."
+  },
+  "age": {
+    "hours": "{{hours}} h {{minutes}} min",
+    "days": "{{days}} days",
+    "overdue": "Overdue",
+    "resolved_in": "Resolved in {{duration}}"
+  },
+  "status": {
+    "open": "Open",
+    "assigned": "Assigned",
+    "in_progress": "In progress",
+    "resolved": "Resolved"
+  },
+  "category": {
+    "delay": "Team came late",
+    "staff_behaviour": "Staff behaviour",
+    "charge_or_payment": "Charge or payment",
+    "treatment": "Treatment given",
+    "no_visit": "Nobody came",
+    "other": "Other"
+  },
+  "detail": {
+    "complaint": "Complaint",
+    "linked_case": "Linked case",
+    "no_case": "No case linked",
+    "history": "History"
+  },
+  "event": {
+    "raised": "Raised",
+    "assigned": "Assigned",
+    "note": "Note",
+    "resolved": "Resolved",
+    "sms_sent": "SMS sent to the farmer",
+    "reopened": "Reopened",
+    "farmer": "Farmer"
+  },
+  "action": {
+    "assign": "Assign",
+    "assign_me": "Assign to me",
+    "add_note": "Add note",
+    "resolve": "Resolve",
+    "reopen": "Reopen"
+  },
+  "new": {
+    "phone_label": "Caller's mobile number",
+    "category_label": "Category",
+    "description_label": "What is the complaint?",
+    "case_label": "Case ID (if any)",
+    "save": "Create grievance"
+  },
+  "resolve": {
+    "note_label": "What was done?",
+    "sms_preview": "The farmer will get this SMS",
+    "confirm": "Resolve and send SMS"
+  },
+  "reopen": {
+    "reason_label": "Why is it reopened?",
+    "confirm": "Reopen"
+  },
+  "toast": {
+    "created": "Grievance {{ticketNo}} created.",
+    "assigned": "Assigned to {{name}}.",
+    "note_added": "Note added.",
+    "resolved": "Resolved. SMS recorded for the farmer.",
+    "reopened": "Grievance reopened."
+  },
+  "feedback": {
+    "period_today": "Today",
+    "period_7d": "Last 7 days",
+    "period_month": "This month",
+    "kpi_average": "Average rating",
+    "kpi_average_value": "{{rating}} out of 5",
+    "kpi_count": "Ratings received",
+    "kpi_low": "Low ratings (1 or 2)",
+    "target": "Target {{target}}",
+    "met": "Met",
+    "not_met": "Not met",
+    "distribution": "Ratings by stars",
+    "stars": "{{stars}} stars",
+    "window_notice": "Individual ratings are listed for the last 48 hours. The average and the chart cover the whole period.",
+    "col_date": "Date",
+    "col_channel": "Channel",
+    "col_rating": "Rating",
+    "col_comment": "Comment",
+    "channel_sms_link": "SMS link",
+    "channel_ivr": "Phone keypad (IVR)",
+    "channel_sample_call": "Feedback call",
+    "channel_app": "Farmer app",
+    "empty": "No ratings in this period."
+  },
+  "calls": {
+    "coverage": "{{done}} feedback calls on {{closed}} closed cases, {{percent}}%",
+    "coverage_target": "Target: {{target}}%",
+    "day_label": "Which day",
+    "day_yesterday": "Cases closed yesterday",
+    "day_today": "Cases closed today",
+    "day_before": "Cases closed the day before",
+    "sample_line": "{{sample}} of {{closed}} cases closed that day were picked for a call ({{percent}}%).",
+    "col_closed": "Closed at",
+    "col_farmer": "Farmer",
+    "col_phone": "Phone",
+    "col_species": "Animal",
+    "status_to_call": "To call",
+    "status_rated": "Rated {{rating}}",
+    "status_no_answer": "No answer ({{attempts}})",
+    "status_refused": "Refused",
+    "status_wrong_number": "Wrong number",
+    "status_unreachable": "Could not reach",
+    "call": "Call",
+    "record": "Record call",
+    "save": "Save",
+    "outcome_label": "What happened on the call?",
+    "outcome_rated": "Spoke to the farmer",
+    "outcome_no_answer": "No answer",
+    "outcome_refused": "Refused to answer",
+    "outcome_wrong_number": "Wrong number",
+    "rating_label": "How does the farmer rate the service?",
+    "on_time_label": "Did the team arrive when promised?",
+    "on_time_yes": "Yes",
+    "on_time_no": "No",
+    "on_time_unsure": "Not sure",
+    "comment_label": "Farmer's comments",
+    "rating_1": "Very poor",
+    "rating_2": "Poor",
+    "rating_3": "Average",
+    "rating_4": "Good",
+    "rating_5": "Very good",
+    "saved_toast": "Call recorded for case {{caseId}}.",
+    "empty": "No cases were closed on that day, so there is nobody to call."
+  },
+  "errors": {
+    "load": "Could not load this list.",
+    "retry": "Try again",
+    "note_short": "Write at least 10 characters.",
+    "rating_required": "Choose a rating.",
+    "required": "This is required.",
+    "phone": "Enter a 10-digit mobile number."
+  },
+  "failed": {
+    "save": "Could not save. Nothing was changed. Try again.",
+    "case_not_found": "No case with this ID.",
+    "already_recorded": "This call has already been recorded.",
+    "changed": "This grievance has changed. Look again."
+  }
+}

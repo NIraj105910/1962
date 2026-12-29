@@ -1,0 +1,220 @@
+{
+  "index": {
+    "page_title": "Masters",
+    "group_calls": "Calls",
+    "group_animals": "Animals and treatment",
+    "group_places": "Places",
+    "group_fleet": "Fleet",
+    "active_count": "In use: {{count}}",
+    "not_used_here": "Not used in this setup",
+    "medicines_title": "Medicines and supplies",
+    "medicines_body": "Items, units, suppliers and stores are kept under Inventory.",
+    "medicines_link": "Open items",
+    "group_supply": "Medicine supply"
+  },
+  "list": {
+    "back_to_index": "All masters",
+    "unknown_master": "This list does not exist.",
+    "load_error": "Could not load the list.",
+    "add": "Add entry",
+    "import": "Import from CSV",
+    "edit": "Edit",
+    "deactivate": "Deactivate",
+    "activate": "Activate",
+    "active": "Active",
+    "inactive": "Inactive",
+    "all": "All",
+    "search_placeholder": "Search",
+    "col_name_en": "Name (English)",
+    "col_name_locale": "Name ({{language}})",
+    "not_translated": "Not translated",
+    "col_status": "Status",
+    "col_changed": "Last changed",
+    "empty_none": "No entries yet.",
+    "empty_filtered": "No entry matches these filters.",
+    "call-types": {
+      "title": "Call types",
+      "used_by": "Case registration"
+    },
+    "emergency-types": {
+      "title": "Emergency types",
+      "used_by": "Kept for the real system"
+    },
+    "invalid-reasons": {
+      "title": "Invalid call reasons",
+      "used_by": "Marking a call invalid"
+    },
+    "dispositions": {
+      "title": "Dispositions",
+      "used_by": "Closing a case"
+    },
+    "vip-numbers": {
+      "title": "VIP numbers",
+      "used_by": "Incoming calls and case registration"
+    },
+    "emergency-contacts": {
+      "title": "Emergency contacts",
+      "used_by": "Kept for the real system"
+    },
+    "species": {
+      "title": "Species",
+      "used_by": "Case registration and farmer app"
+    },
+    "chief-complaints": {
+      "title": "Chief complaints",
+      "used_by": "Case registration"
+    },
+    "diagnoses": {
+      "title": "Diagnoses",
+      "used_by": "Treatment record"
+    },
+    "advice-templates": {
+      "title": "Advice templates",
+      "used_by": "Advice from the centre"
+    },
+    "districts": {
+      "title": "Districts",
+      "used_by": "Case registration and dashboards"
+    },
+    "sub-districts": {
+      "title": "{{levelPlural}}",
+      "used_by": "Case registration and dashboards"
+    },
+    "villages": {
+      "title": "Villages",
+      "used_by": "Case registration"
+    },
+    "pincodes": {
+      "title": "PIN codes",
+      "used_by": "Looking up a place"
+    },
+    "institutions": {
+      "title": "Veterinary institutions",
+      "used_by": "Referral and transfer"
+    },
+    "trainers": {
+      "title": "Trainers",
+      "used_by": "Doctor referral"
+    },
+    "off-road-reasons": {
+      "title": "Off-road reasons",
+      "used_by": "Vehicles"
+    },
+    "courier-companies": {
+      "title": "Courier companies",
+      "used_by": "Indent dispatch"
+    },
+    "not-treated-reasons": {
+      "title": "Reasons for no treatment",
+      "used_by": "Closing a case without treatment"
+    },
+    "call-dispositions": {
+      "title": "Call dispositions",
+      "used_by": "Call report"
+    }
+  },
+  "form": {
+    "saved_toast": "{{name}} saved.",
+    "all_species": "All species",
+    "name_help": "English is required. Where a name is not translated, screens show the English one.",
+    "used_in": "Used in records: {{count}}"
+  },
+  "field": {
+    "code": "Code",
+    "autoStatus": "Case status set automatically",
+    "phone": "Phone number",
+    "label": "Who it is",
+    "designation": "Designation",
+    "iconKey": "Picture",
+    "order": "Order in lists",
+    "speciesIds": "Species",
+    "body": "Advice text",
+    "coordinates": "Location",
+    "lat": "Latitude",
+    "lng": "Longitude",
+    "pincode": "PIN code",
+    "districtId": "District",
+    "subDistrictId": "Sub-district",
+    "type": "Type",
+    "contactPerson": "Contact person"
+  },
+  "option": {
+    "auto_status": {
+      "none": "No change",
+      "open": "Open",
+      "advisory_closed": "Closed with advice"
+    },
+    "icons": {
+      "cattle": "Cattle",
+      "buffalo": "Buffalo",
+      "sheep": "Sheep",
+      "goat": "Goat",
+      "pig": "Pig",
+      "poultry": "Poultry",
+      "dog": "Dog",
+      "cat": "Cat",
+      "horse": "Horse",
+      "other": "Other"
+    },
+    "trainer_types": {
+      "field_trainer": "Field trainer",
+      "extension_worker": "Extension worker",
+      "other": "Other"
+    },
+    "institution_types": {
+      "veterinary_hospital": "Veterinary hospital",
+      "veterinary_dispensary": "Veterinary dispensary",
+      "polyclinic": "Polyclinic",
+      "other": "Other"
+    }
+  },
+  "call_types": {
+    "auto_status_help": "Registration offers only the call types of this setup. A new type is listed here but not offered there."
+  },
+  "deactivate": {
+    "title": "Deactivate {{name}}?",
+    "body_in_use": "{{name}} is used in records: {{count}}. Those records keep it. It is no longer offered for new ones.",
+    "body_unused": "{{name}} is no longer offered for new records.",
+    "done_toast": "{{name}} deactivated."
+  },
+  "activate": {
+    "done_toast": "{{name}} is active again."
+  },
+  "import": {
+    "title": "Import: {{list}}",
+    "template": "Download template",
+    "ready": "Ready",
+    "col_row": "Row",
+    "col_entry": "Entry",
+    "col_result": "Result",
+    "header_mismatch": "The column names do not match the template.",
+    "too_large": "The file is too large.",
+    "summary": "Ready to import: {{valid}}. Skipped: {{invalid}}.",
+    "confirm": "Import {{valid}} rows",
+    "done_toast": "Entries imported: {{count}}"
+  },
+  "errors": {
+    "required": "This field is required.",
+    "name_length": "The name is too short or too long.",
+    "too_long": "Use 80 characters or fewer.",
+    "advice_length": "Enter 10 to 1,000 characters.",
+    "order": "Enter a whole number from 0 to 999.",
+    "code": "Use 2 to 20 letters, numbers, hyphens or underscores.",
+    "mobile": "Enter a 10-digit mobile number.",
+    "phone": "Enter a 10-digit mobile number or a short code.",
+    "pincode": "Enter a 6-digit PIN code.",
+    "coordinates": "Enter both, inside the map area of {{stateName}}, or leave both empty.",
+    "duplicate": "This entry is already in the list.",
+    "duplicate_inactive": "This entry is in the list but inactive. Activate it instead.",
+    "exists": "Already in the list.",
+    "unknown_species": "Unknown species.",
+    "unknown_district": "Unknown district.",
+    "unknown_sub_district": "Unknown sub-district.",
+    "unknown_option": "Unknown value."
+  },
+  "failed": {
+    "save": "Could not save. Try again.",
+    "children": "Deactivate the places under it first. Active places: {{count}}",
+    "parent_inactive": "Activate {{parentName}} first."
+  }
+}

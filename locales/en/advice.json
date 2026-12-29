@@ -1,0 +1,134 @@
+{
+  "page": {
+    "title": "Advice desk",
+    "subtitle": "{{centreDoctor}}: cases waiting for your decision",
+    "teleconsult_button": "Tele-consultations ({{total}} waiting)"
+  },
+  "queue": {
+    "tab_waiting": "Waiting ({{total}})",
+    "tab_decided": "Decided by me today ({{total}})",
+    "search_placeholder": "Search by case ID or phone",
+    "col_case": "Case",
+    "col_waiting": "Waiting",
+    "col_animal": "Animal and place",
+    "col_outcome": "Decision",
+    "col_time": "Time",
+    "source_call": "Call",
+    "source_farmer_app": "Farmer app",
+    "source_crew": "Crew",
+    "source_tele_consult": "Tele-consult",
+    "outcome_advised_closed": "Advised and closed",
+    "outcome_advice_booked": "Advice given and booked",
+    "outcome_referred": "Referred",
+    "outcome_dispatched": "{{unit}} sent",
+    "empty_title": "No cases are waiting for a decision",
+    "empty_body": "New cases appear here as soon as they are sent to you.",
+    "decided_empty": "You have not decided any case today.",
+    "no_search_result": "No waiting case matches this search."
+  },
+  "summary": {
+    "caller": "Caller",
+    "place": "Place",
+    "animal": "Animal",
+    "notes": "Agent's notes",
+    "owner": "Owner of",
+    "owner_livestock": "Livestock",
+    "owner_pet": "Pet",
+    "owner_stray": "Stray animal",
+    "charge_label": "Charge",
+    "charge_not_applicable": "none",
+    "charge_due": "due",
+    "charge_paid": "paid",
+    "charge_deferred": "pay later",
+    "charge_covered_by_subscription": "covered by subscription",
+    "history": "Earlier cases from this number: {{total}}"
+  },
+  "field_hours": {
+    "notice": "Field teams are off until {{time}}. Give first aid advice now. The visit will be booked for {{time}}."
+  },
+  "choice": {
+    "heading": "What should happen with this case?",
+    "advise_title": "Advise and close",
+    "advise_help": "The problem can be handled with advice. No visit is needed.",
+    "dispatch_title": "Dispatch {{unit}}",
+    "dispatch_help": "The animal needs a doctor at the farm.",
+    "book_title": "Book for {{time}}",
+    "book_help": "Give first aid now. The visit is booked for the next shift.",
+    "keep_booking_title": "Give first aid and keep the booking for {{time}}",
+    "refer_title": "Refer to an institution",
+    "refer_help": "The animal needs a hospital or dispensary.",
+    "no_permission": "Your role cannot do this."
+  },
+  "form": {
+    "template_label": "Advice template",
+    "template_placeholder": "Choose a template or write your own",
+    "template_sample_note": "Templates are sample text for the prototype.",
+    "advice_label": "Advice given to the caller",
+    "first_aid_label": "First aid until the {{unit}} arrives",
+    "sms_advice": "Send this advice to the caller by SMS",
+    "replace_title": "Replace what you have written?",
+    "replace_body": "The template will replace your text.",
+    "replace": "Replace",
+    "keep": "Keep my text",
+    "discard_title": "Leave this case?",
+    "discard_body": "The advice you have written will be lost.",
+    "leave": "Leave"
+  },
+  "follow_up": {
+    "toggle": "Set a follow-up reminder",
+    "in_2_hours": "In 2 hours",
+    "tomorrow_morning": "Tomorrow morning, 09:00",
+    "in_3_days": "In 3 days",
+    "pick": "Pick a date and time",
+    "date": "Date",
+    "time": "Time",
+    "note_label": "Reminder note"
+  },
+  "refer": {
+    "list_title": "Nearest institutions",
+    "search_placeholder": "Search institutions by name",
+    "nearest": "Nearest",
+    "reason_label": "Reason for referring",
+    "reason_facilities": "Needs hospital facilities",
+    "reason_no_unit": "No {{unit}} available",
+    "reason_outside_area": "Outside the service area",
+    "reason_owner": "Owner prefers the institution",
+    "reason_other": "Other",
+    "note_label": "Note for the institution",
+    "sms_caller": "Tell the caller the institution's name and phone by SMS",
+    "empty": "No veterinary institution is listed."
+  },
+  "action": {
+    "advise_close": "Advise and close",
+    "choose_vehicle": "Choose a vehicle",
+    "book": "Book for {{time}}",
+    "save_advice": "Save advice",
+    "refer": "Refer case"
+  },
+  "toast": {
+    "advised_closed": "Case {{caseId}} closed with advice.",
+    "booked": "Case {{caseId}} booked for {{time}}.",
+    "advice_saved": "Advice saved on case {{caseId}}.",
+    "referred": "Case {{caseId}} referred to {{institution}}."
+  },
+  "errors": {
+    "advice_short": "Write the advice, at least 10 characters.",
+    "advice_long": "Keep the advice under 1,000 characters.",
+    "institution": "Choose an institution.",
+    "reason": "Choose a reason.",
+    "note": "Write a short note for the institution.",
+    "follow_up_time": "Choose a time from now up to 30 days ahead.",
+    "follow_up_note": "Keep the note under 200 characters."
+  },
+  "error": {
+    "load": "Could not load the cases waiting for a decision.",
+    "retry": "Try again",
+    "handled": "Case {{caseId}} has just been handled by someone else.",
+    "not_waiting": "Case {{caseId}} is not waiting for a decision."
+  },
+  "failed": {
+    "save": "Could not save the decision. Nothing was lost. Try again.",
+    "taken": "This case has already been handled. The decision was not saved.",
+    "sms": "The decision was saved, but the SMS was not sent."
+  }
+}

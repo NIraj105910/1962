@@ -1,0 +1,87 @@
+{
+  "page_title": "Integrations",
+  "notice": "None of these systems is connected. This prototype simulates each exchange with sample data, so that the screens can be reviewed before integration work starts.",
+  "count_line": "{{count}} systems apply to {{state}}.",
+  "status_simulated": "Simulated in this prototype",
+  "direction_in": "Into this platform",
+  "direction_out": "Out of this platform",
+  "direction_both": "Both ways",
+  "last_exchange": "Last sample exchange: {{time}}, {{what}}",
+  "last_exchange_none": "No sample exchange yet",
+  "open_question": "Still to settle",
+  "who_can_answer": "Who can answer: {{who}}",
+  "see_sample": "See the sample data",
+  "not_used_title": "Not used in {{state}}",
+  "not_used_reason": "{{name}}: switched off by {{configKey}}",
+  "what": {
+    "call": "a call from {{phone}}",
+    "position": "a position from {{id}}",
+    "case": "case {{id}} registered",
+    "treatment": "treatment saved for {{id}}",
+    "ear_tag": "an ear tag on case {{id}}",
+    "order": "purchase order {{id}}",
+    "sms": "a message to {{phone}}",
+    "payment": "a payment for case {{id}}",
+    "video": "consultation {{id}}"
+  },
+  "error": {
+    "load": "Could not load the integration list.",
+    "retry": "Try again"
+  },
+  "telephony": {
+    "name": "Telephony",
+    "exchange": "Every call to 1962 arrives with the caller's number, the agent, start, answer and end times and a link to the recording.",
+    "question": "Which telephony system is live today: Telesoft, or Vodafone with Intalk? Which events does it send, and where are recordings kept?",
+    "who": "Operations, day 1 of the office visit"
+  },
+  "gps_fleet": {
+    "name": "GPS and fleet vendor",
+    "exchange": "Each vehicle's position, {{extra}} and off-road status come in from the vendor's platform.",
+    "question": "Which GPS device is on each vehicle, does the vendor offer an API, and how often does it send a position? What is the exact uptime formula?",
+    "who": "Fleet in-charge and the Department",
+    "extra_basic": "speed",
+    "extra_full": "speed, dash camera, beacon and Mobile Data Terminal status"
+  },
+  "nddb_psk": {
+    "name": "NDDB PSK (national ticketing)",
+    "exchange": "Each registered case would be sent as a ticket so that it is not entered twice.",
+    "question": "Does NDDB offer an API for PSK? What is entered in PSK today, and which of our fields map to it?",
+    "who": "The Department; NDDB"
+  },
+  "inaph": {
+    "name": "INAPH (treatment records)",
+    "exchange": "Each saved treatment would be sent with the animal's reference, diagnosis and medicines.",
+    "question": "What is entered in INAPH today, by whom, and does it accept data from another system?",
+    "who": "The Department; NDDB"
+  },
+  "bharat_pashudhan": {
+    "name": "Bharat Pashudhan (animal ear tags)",
+    "exchange": "An ear-tag number would be checked to fetch the animal and its owner, and the treatment sent back.",
+    "question": "Can ear-tag numbers be looked up from our platform, and for which animals is that feasible?",
+    "who": "The Department; NDDB"
+  },
+  "oracle_erp": {
+    "name": "Oracle ERP (purchase orders)",
+    "exchange": "Purchase orders and item codes raised in Oracle would arrive with their PO number, which is typed in by hand today.",
+    "question": "Will purchase orders still be raised in Oracle? If yes, do they come by API or by typing the PO number?",
+    "who": "Inventory manager; management"
+  },
+  "sms_gateway": {
+    "name": "SMS gateway",
+    "exchange": "Messages to farmers and crews go out: case registered, vehicle assigned, case closed, feedback link.",
+    "question": "Which SMS provider and sender name will be used, and who registers the message templates?",
+    "who": "Management"
+  },
+  "payment_gateway": {
+    "name": "Payment gateway",
+    "exchange": "A charge is sent for payment by UPI, card or wallet; the result and the daily settlement report come back.",
+    "question": "Which payment provider will be used, into whose account is money settled, and in what format is the settlement report?",
+    "who": "The Department; management"
+  },
+  "video_service": {
+    "name": "Video service",
+    "exchange": "A video or audio session is opened between the farmer and the vet, with a low-bandwidth mode.",
+    "question": "Which video service is allowed on government hosting, and must sessions be recorded?",
+    "who": "The Department; management"
+  }
+}

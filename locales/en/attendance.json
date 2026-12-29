@@ -1,0 +1,129 @@
+{
+  "page_title": "Attendance",
+  "tab": {
+    "roster": "Roster",
+    "daily": "Daily attendance",
+    "monthly": "Monthly summary"
+  },
+  "shift": {
+    "field": "Field shift",
+    "centre": "Shift {{n}}",
+    "label": "{{name}} ({{from}} to {{to}})"
+  },
+  "group": {
+    "call_centre": "Call centre",
+    "crew": "{{unit}} crews"
+  },
+  "filter": {
+    "all": "All",
+    "group": "Group",
+    "search": "Name or code",
+    "yes": "Yes",
+    "no": "No",
+    "flag_late": "Late",
+    "flag_absent": "Absent",
+    "flag_not_in": "Not checked in yet",
+    "flag_no_check_out": "No check-out",
+    "flag_corrected": "Corrected",
+    "flag_not_on_roster": "Not on roster"
+  },
+  "flag": {
+    "on_time": "On time",
+    "late": "Late by {{minutes}} min",
+    "absent": "Absent",
+    "not_in": "Not checked in yet",
+    "leave": "On leave",
+    "not_on_roster": "Not on roster",
+    "no_check_out": "No check-out",
+    "corrected": "Corrected"
+  },
+  "source": {
+    "app": "App sign-in",
+    "mdt": "Mobile Data Terminal",
+    "manual": "Manual entry"
+  },
+  "roster": {
+    "previous": "Previous week",
+    "this_week": "This week",
+    "next": "Next week",
+    "show": "Show",
+    "gaps_only": "Only rows with gaps",
+    "gaps": "Gaps this week: {{total}}",
+    "no_gaps": "No gaps this week.",
+    "col_shift": "Shift",
+    "seats": "{{filled}} of {{seats}} seats",
+    "short": "{{short}} short",
+    "type_four_wheeler": "Four-wheeler",
+    "type_bike": "Bike",
+    "cell_full": "Full crew",
+    "cell_missing": "No {{roleLabels}}",
+    "cell_weekly_off": "Weekly off",
+    "cell_off_road": "Off road",
+    "empty": "No roster for this week yet.",
+    "copy": "Copy last week's roster",
+    "remove": "Remove",
+    "on_leave": "On leave",
+    "add": "Add person",
+    "change": "Change for this day",
+    "nobody": "Nobody rostered"
+  },
+  "daily": {
+    "date": "Date",
+    "rostered": "Rostered",
+    "present": "Present",
+    "late": "Late",
+    "absent": "Absent",
+    "col_employee": "Employee",
+    "col_role": "Role",
+    "col_shift": "Shift",
+    "col_in": "Check-in",
+    "col_out": "Check-out",
+    "col_hours": "Hours",
+    "col_source": "Source",
+    "col_flags": "Flags",
+    "correct": "Correct",
+    "original": "Was: in {{checkIn}}, out {{checkOut}}",
+    "empty": "Nobody was rostered on {{date}}.",
+    "empty_filtered": "No entries match these filters."
+  },
+  "correct": {
+    "title": "Correct attendance",
+    "on_duty": "Was this person on duty?",
+    "reason": "Reason",
+    "save": "Save correction"
+  },
+  "monthly": {
+    "month": "Month",
+    "rules": "Late means checked in more than {{grace}} minutes after the shift started. Absent means rostered with no check-in by the end of the shift.",
+    "col_rostered": "Rostered days",
+    "col_present": "Present",
+    "col_late": "Late",
+    "col_absent": "Absent",
+    "col_leave": "On leave",
+    "col_hours": "Hours",
+    "col_percent": "Attendance %",
+    "col_corrections": "Manual corrections",
+    "empty": "No attendance recorded for {{month}}."
+  },
+  "toast": {
+    "roster": "Roster updated.",
+    "copied": "Last week's roster copied.",
+    "corrected": "Attendance corrected."
+  },
+  "errors": {
+    "load": "Could not load attendance.",
+    "retry": "Try again",
+    "required": "This is required.",
+    "reason": "Write a reason of 10 to 200 characters.",
+    "check_in": "Enter a check-in time from 2 hours before the shift to its end.",
+    "check_out": "Enter a check-out time after check-in, within 4 hours of the shift end."
+  },
+  "failed": {
+    "save": "Could not save. Nothing was changed. Try again.",
+    "past": "Past days cannot be changed.",
+    "busy": "This person is already on an overlapping shift.",
+    "full": "All seats of this shift are filled.",
+    "nothing_to_copy": "Last week has no roster to copy.",
+    "self": "You cannot correct your own attendance."
+  }
+}

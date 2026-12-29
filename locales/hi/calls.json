@@ -1,0 +1,59 @@
+{
+  "_review": "draft-machine-translation",
+  "end": {
+    "title": "End call",
+    "disposition": "What came of the call",
+    "remark": "Remark"
+  },
+  "report": {
+    "tab_list": "Call list",
+    "tab_report": "Call report",
+    "tab_takers": "Call takers",
+    "simulated": "Queue, hold, ringing and wrap-up figures are simulated sample values.",
+    "col": {
+      "call_id": "Call ID",
+      "time": "Date and time",
+      "type": "Type",
+      "mobile": "Mobile number",
+      "caller": "Caller name",
+      "campaign": "Campaign",
+      "queue": "Queue",
+      "status": "Status",
+      "queue_wait": "Queue wait",
+      "ringing": "Ringing",
+      "talk": "Talk",
+      "hold": "Hold",
+      "wrap": "Wrap-up",
+      "disconnected": "Disconnected by",
+      "agent": "Agent",
+      "disposition": "Disposition",
+      "remark": "Remark",
+      "case": "Case"
+    },
+    "campaign": {
+      "helpline": "Helpline",
+      "followup": "Follow-up calls"
+    },
+    "queue": {
+      "general": "General",
+      "emergency": "Emergency"
+    },
+    "status": {
+      "connected": "Connected",
+      "abandoned": "Abandoned in queue",
+      "missed": "Missed"
+    },
+    "by": {
+      "caller": "Caller",
+      "agent": "Agent",
+      "system": "System"
+    },
+    "takers": {
+      "handled": "Calls handled",
+      "emergency": "Emergency",
+      "assigned": "Assigned",
+      "handling": "Average handling time",
+      "to_assign": "Call to assign (min)"
+    }
+  }
+}

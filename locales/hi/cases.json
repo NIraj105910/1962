@@ -1,0 +1,22 @@
+{
+  "_review": "draft-machine-translation",
+  "registration": {
+    "address_line_label": "Address line (optional)",
+    "pincode_label": "Pincode (optional)",
+    "alt_phone_label": "Alternate mobile (optional)",
+    "error_pincode": "A pincode has 6 digits."
+  },
+  "detail": {
+    "outcome": "Outcome",
+    "not_treated": "Treatment not given",
+    "not_treated_reason": "Reason",
+    "trip_end": "After the visit",
+    "species": "Species",
+    "notes_label": "Notes",
+    "zoonotic_info": "Zoonotic information",
+    "treatment_entry": "Treatment {{n}}",
+    "age_months_value": "{{months}} months",
+    "sex_male": "Male",
+    "sex_female": "Female"
+  }
+}

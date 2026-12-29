@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+  <rect width="240" height="180" fill="#e2e8f0"/>
+  <g fill="none" stroke="#475569" stroke-width="3" stroke-linejoin="round"><path d="M60 80h100c10 0 18 8 18 18v22H60zM60 80L46 58H24l-6 18 18 12h10l14-8M70 120v34M90 120v34M148 120v34M166 120v34"/></g>
+  <circle cx="110" cy="100" r="14" fill="none" stroke="#b91c1c" stroke-width="3"/>
+  <text x="120" y="22" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Sample photo 1</text>
+</svg>

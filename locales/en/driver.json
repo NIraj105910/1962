@@ -1,0 +1,115 @@
+{
+  "title": "My vehicle",
+  "alerts": {
+    "gate_body": "Tap so your phone can ring for a new case.",
+    "gate_button": "Turn on alerts",
+    "sound_blocked": "Sound is off. The screen will flash for a new case."
+  },
+  "alert": {
+    "title": "New case",
+    "distance": "{{km}} km away",
+    "acknowledge": "OK, going",
+    "taken_back": "The case was taken back.",
+    "failed": "Could not save. Tap again."
+  },
+  "home": {
+    "no_case_title": "No case now",
+    "no_case_body": "Wait here.",
+    "open_trip": "Open trip",
+    "vehicle_problem": "Vehicle problem",
+    "more": "More",
+    "your_vehicle": "Your vehicle"
+  },
+  "trip": {
+    "title": "Trip",
+    "start": "Start trip",
+    "reached": "Reached",
+    "going_back": "Going back",
+    "at_base": "At base",
+    "done_at": "Done at {{time}}",
+    "finished_title": "Trip done.",
+    "home": "Home",
+    "call_farmer": "Call farmer",
+    "show_way": "Show the way",
+    "no_network": "No network",
+    "taken_back": "This case was taken back. Wait for the next case."
+  },
+  "odometer": {
+    "title": "Meter reading (km)",
+    "last": "Last reading: {{value}} km",
+    "save": "Save",
+    "error_empty": "Type the meter reading.",
+    "error_low": "This is less than the last reading ({{last}} km). Check the meter.",
+    "error_high": "This is too high. Check the meter."
+  },
+  "problem": {
+    "title": "What is the problem?",
+    "breakdown": "Breakdown",
+    "accident": "Accident",
+    "tyre": "Tyre",
+    "fuel": "Fuel",
+    "other": "Other",
+    "send": "Tell the office",
+    "sent": "Told the office. Wait for a call.",
+    "pick": "Pick one picture.",
+    "can_move": "Can the vehicle still move?",
+    "can_move_yes": "Yes, can move",
+    "can_move_no": "No, cannot move",
+    "send_cannot_move": "Tell the office: cannot move"
+  },
+  "parts": {
+    "title": "Vehicle parts",
+    "pick": "Which part?",
+    "tap": "Tap the damaged one",
+    "why": "Why?",
+    "number": "Number on the old part",
+    "asked": "Asked",
+    "open_first": "Already asked. Open {{number}}",
+    "cannot_run": "Vehicle cannot run",
+    "sent_toast": "Told the office.",
+    "coming": "{{courier}} {{tracking}}, by {{date}}",
+    "arrival": "{{part}} sent. Tap when fitted",
+    "fit_title": "When it is fitted",
+    "fit_date": "Fitting date",
+    "new_number": "New part number",
+    "fit_confirm": "Fitted",
+    "fitted_toast": "Saved.",
+    "status": {
+      "reported": "Told the office",
+      "approved": "Approved",
+      "sent": "On the way",
+      "fitted": "Fitted",
+      "closed": "Closed",
+      "rejected": "Not approved"
+    },
+    "problem": {
+      "no_position": "Tap a part on the picture.",
+      "duplicate": "This one is already asked for.",
+      "reason": "Say why.",
+      "number": "Type the part number.",
+      "odometer": "Type the meter reading.",
+      "odometer_low": "This is less than the reading when reported ({{last}} km).",
+      "date": "Check the date.",
+      "field": "Fill every box.",
+      "photo": "Take a photo."
+    },
+    "done": "Done",
+    "sent_title": "Request sent",
+    "sent_body": "The office will send your part.",
+    "fitted_title": "Part fitted",
+    "fitted_body": "Thank you. The record is updated."
+  },
+  "address": {
+    "line": "Address: {{value}}",
+    "pincode": "Pincode: {{value}}",
+    "alt_phone": "Other number: {{phone}}"
+  },
+  "breakdown": {
+    "waiting_title": "Please wait.",
+    "waiting_body": "Office is sending another vehicle. Please wait. Call office.",
+    "call_office": "Call office",
+    "replaced_title": "Case given to another vehicle",
+    "replaced_body": "Case {{caseId}} is now with another vehicle. You do not need to go.",
+    "moving_again": "Vehicle moving again"
+  }
+}

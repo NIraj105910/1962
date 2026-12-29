@@ -1,0 +1,245 @@
+{
+  "loading": "Loading…",
+  "terms": {
+    "unit": {
+      "mvu": "MVU",
+      "unit": "Unit"
+    },
+    "units": {
+      "mvu": "MVUs",
+      "unit": "Units"
+    },
+    "paravet": {
+      "paravet": "Paravet",
+      "veterinary_assistant": "Veterinary Assistant"
+    },
+    "driver": {
+      "driver": "Driver",
+      "driver_cum_attendant": "Driver-cum-Attendant"
+    },
+    "centre_doctor": {
+      "doctor_at_centre": "Doctor at Centre",
+      "tele_veterinarian": "Tele-Veterinarian"
+    },
+    "district": "District",
+    "sub_district": {
+      "taluk": "Taluk",
+      "block": "Block"
+    },
+    "village": "Village",
+    "helpline": "Helpline {{number}}"
+  },
+  "sla": {
+    "mvuUptime": "Vehicle uptime",
+    "monthlyCases": "Cases this month",
+    "feedbackCoverage": "Feedback coverage",
+    "callAnswer": "Calls answered in time",
+    "dispatch": "Dispatch within target",
+    "platformUptime": "Platform uptime",
+    "gpsCompliance": "GPS compliance",
+    "satisfaction": "Satisfaction"
+  },
+  "sample_data": {
+    "marker": "Sample data",
+    "long": "Prototype. All people, cases and numbers are invented.",
+    "export_line": "Sample data from a prototype. Not real service figures."
+  },
+  "language": {
+    "label": "Language",
+    "choose_title": "Choose your language",
+    "selected": "Selected",
+    "english_name": {
+      "en": "English",
+      "kn": "Kannada",
+      "or": "Odia",
+      "hi": "Hindi"
+    },
+    "forced_note": "English is switched on for this demo."
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "back": "Back",
+    "retry": "Try again",
+    "confirm": "Confirm",
+    "call_helpline": "Call {{number}}"
+  },
+  "states": {
+    "loading": "Loading…",
+    "no_results": "Nothing found.",
+    "offline": "No network. Your work is saved on this phone."
+  },
+  "kit": {
+    "clear": "Clear",
+    "done": "Done",
+    "search_placeholder": "Search",
+    "select_placeholder": "Select",
+    "page_title": "Mobile components (review page)",
+    "show_targets": "Show touch targets",
+    "frame_phone": "Phone",
+    "frame_tablet": "Tablet"
+  },
+  "duration": {
+    "minutes": "{{m}} min",
+    "hours_minutes": "{{h}} h {{m}} min"
+  },
+  "age": {
+    "just_now": "Just now",
+    "minutes": "{{n}} min ago",
+    "hours": "{{n}} h ago",
+    "days": "{{n}} d ago"
+  },
+  "vehicle_status": {
+    "available": "Available",
+    "assigned": "Assigned",
+    "en_route": "On the way",
+    "on_site": "On site",
+    "returning": "Returning",
+    "off_road": "Off road",
+    "weekly_off": "Weekly off",
+    "off_duty": "Off duty"
+  },
+  "case_status": {
+    "open": "Open",
+    "scheduled": "Scheduled",
+    "assigned": "Assigned",
+    "en_route": "On the way",
+    "on_site": "On site",
+    "resolved": "Resolved",
+    "advisory_closed": "Closed with advice",
+    "transferred": "Transferred",
+    "invalid": "Invalid",
+    "cancelled": "Cancelled",
+    "delayed": "Delayed",
+    "with_doctor": "With doctor"
+  },
+  "case_status_public": {
+    "open": "We have your request",
+    "scheduled": "Visit booked",
+    "assigned": "A team is assigned",
+    "en_route": "The team is on the way",
+    "on_site": "The team has arrived",
+    "resolved": "Treatment done",
+    "advisory_closed": "Advice given",
+    "transferred": "Sent to a veterinary hospital",
+    "invalid": "Closed",
+    "cancelled": "Cancelled",
+    "with_doctor": "A doctor is looking at your case"
+  },
+  "timer": {
+    "on_time": "On time",
+    "due_soon": "Due soon",
+    "late": "Late",
+    "label": "Time passed"
+  },
+  "timeline": {
+    "call_received": "Call received",
+    "registered": "Case registered",
+    "triaged": "Triage set",
+    "assigned": "Vehicle assigned",
+    "reassigned": "Vehicle changed",
+    "alert_acknowledged": "Crew saw the alert",
+    "trip_started": "Trip started",
+    "arrived": "Arrived",
+    "treatment_saved": "Treatment recorded",
+    "closed": "Case closed",
+    "transferred": "Transferred to an institution",
+    "follow_up_set": "Follow-up set",
+    "sms_sent": "SMS sent",
+    "payment_received": "Payment received",
+    "feedback_received": "Feedback received",
+    "marked_invalid": "Marked invalid",
+    "scheduled": "Visit booked",
+    "cancelled": "Case cancelled",
+    "edited": "Case edited",
+    "owner_changed": "Owner changed",
+    "follow_up_done": "Follow-up done",
+    "advice_given": "Advice given",
+    "sent_to_doctor": "Sent to doctor",
+    "return_started": "Return started",
+    "returned_to_base": "Back at base",
+    "offline_conflict": "Offline change needs review",
+    "gap": "+{{minutes}} min",
+    "empty": "Nothing has happened on this case yet.",
+    "video_offered": "Video consultation offered",
+    "video_accepted": "Video consultation accepted",
+    "video_declined": "Video consultation declined",
+    "video_not_possible": "Video consultation not possible",
+    "video_solved": "Solved by video advice",
+    "video_vehicle_needed": "Doctor says a vehicle is needed",
+    "video_reason_no_smartphone": "No smartphone",
+    "video_reason_poor_network": "Poor network",
+    "video_reason_no_doctor": "No doctor free",
+    "video_reason_on_phone": "On the farmer’s phone",
+    "forwarded_to_doctor": "Forwarded to a doctor",
+    "doctor_assigned": "Assigned to a doctor",
+    "doctor_started": "Doctor started the consultation",
+    "prescription_issued": "Prescription issued",
+    "referred_trainer": "Referred to a trainer",
+    "vehicle_needed": "Doctor says a vehicle is needed",
+    "next_case": "Next case",
+    "call_transferring": "Call passed to the doctor",
+    "call_on_hold": "No doctor free: farmer on the line, case waiting",
+    "doctor_joined_call": "Doctor joined the call",
+    "agent_left_call": "Agent left the call",
+    "vehicle_breakdown": "Vehicle cannot move",
+    "vehicle_moving_again": "Vehicle moving again"
+  },
+  "mobile": {
+    "back": "Back",
+    "call_helpline": "Call {{number}}",
+    "frame_caption_phone": "Phone view",
+    "frame_caption_tablet": "Tablet view",
+    "loading": "Please wait",
+    "nav_label": "Main menu",
+    "step_of": "Step {{step}} of {{total}}"
+  },
+  "tile": {
+    "selected": "Selected",
+    "play_sound": "Hear this",
+    "audio_unavailable": "Sound is not available in this preview.",
+    "empty": "Nothing to choose from yet.",
+    "other": "Other"
+  },
+  "otp": {
+    "label": "Enter the {{length}}-digit code",
+    "digit_label": "Digit {{position}} of {{length}}",
+    "resend": "Send the code again",
+    "resend_wait": "You can ask for a new code in {{seconds}} seconds",
+    "error_incomplete": "Enter all {{length}} digits."
+  },
+  "rating": {
+    "label": "How was the service?",
+    "value_1": "Very bad",
+    "value_2": "Bad",
+    "value_3": "Okay",
+    "value_4": "Good",
+    "value_5": "Very good"
+  },
+  "quantity": {
+    "decrease": "Less",
+    "increase": "More",
+    "error_range": "Enter a number from {{min}} to {{max}}."
+  },
+  "network": {
+    "offline_banner": "No network. Your work is saved on this phone.",
+    "back_online": "Back online."
+  },
+  "video_ring": {
+    "title": "Doctor is calling",
+    "body": "A video call about your animal.",
+    "join": "Join",
+    "no_thanks": "No thanks",
+    "title_named": "Dr {{name}} is calling"
+  },
+  "trip_end": {
+    "next_case": "Next case",
+    "returned": "Returned to base"
+  },
+  "model": {
+    "van": "Ambulance, 3D picture",
+    "bike": "Bike ambulance, 3D picture",
+    "turn_hint": "Drag to turn"
+  }
+}

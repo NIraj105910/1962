@@ -1,0 +1,246 @@
+{
+  "_review": "draft-machine-translation",
+  "loading": "ଲୋଡ୍ ହେଉଛି…",
+  "terms": {
+    "unit": {
+      "mvu": "ଏମଭିୟୁ",
+      "unit": "ୟୁନିଟ୍"
+    },
+    "units": {
+      "mvu": "ଏମଭିୟୁଗୁଡ଼ିକ",
+      "unit": "ୟୁନିଟ୍‌ଗୁଡ଼ିକ"
+    },
+    "paravet": {
+      "paravet": "ପ୍ୟାରାଭେଟ୍",
+      "veterinary_assistant": "ପଶୁଚିକିତ୍ସା ସହାୟକ"
+    },
+    "driver": {
+      "driver": "ଡ୍ରାଇଭର",
+      "driver_cum_attendant": "ଡ୍ରାଇଭର ତଥା ଆଟେଣ୍ଡାଣ୍ଟ"
+    },
+    "centre_doctor": {
+      "doctor_at_centre": "କେନ୍ଦ୍ରର ଡାକ୍ତର",
+      "tele_veterinarian": "ଟେଲି ପଶୁଚିକିତ୍ସକ"
+    },
+    "district": "ଜିଲ୍ଲା",
+    "sub_district": {
+      "taluk": "ତାଲୁକା",
+      "block": "ବ୍ଲକ୍"
+    },
+    "village": "ଗ୍ରାମ",
+    "helpline": "ହେଲ୍ପଲାଇନ୍ {{number}}"
+  },
+  "sla": {
+    "mvuUptime": "ଯାନ ଉପଲବ୍ଧତା",
+    "monthlyCases": "ଏହି ମାସର ମାମଲା",
+    "feedbackCoverage": "ମତାମତ ପରିସର",
+    "callAnswer": "ସମୟରେ ଉତ୍ତର ଦିଆଯାଇଥିବା କଲ୍",
+    "dispatch": "ଲକ୍ଷ୍ୟ ମଧ୍ୟରେ ଯାନ ପ୍ରେରଣ",
+    "platformUptime": "ପ୍ଲାଟଫର୍ମ ଉପଲବ୍ଧତା",
+    "gpsCompliance": "ଜିପିଏସ୍ ପାଳନ",
+    "satisfaction": "ସନ୍ତୁଷ୍ଟି"
+  },
+  "sample_data": {
+    "marker": "ନମୁନା ତଥ୍ୟ",
+    "long": "ଏହା ଏକ ପ୍ରୋଟୋଟାଇପ୍। ସମସ୍ତ ବ୍ୟକ୍ତି, ମାମଲା ଓ ସଂଖ୍ୟା କାଳ୍ପନିକ।",
+    "export_line": "ପ୍ରୋଟୋଟାଇପ୍‌ର ନମୁନା ତଥ୍ୟ। ପ୍ରକୃତ ସେବା ପରିସଂଖ୍ୟାନ ନୁହେଁ।"
+  },
+  "language": {
+    "label": "ଭାଷା",
+    "choose_title": "ଆପଣଙ୍କ ଭାଷା ବାଛନ୍ତୁ",
+    "selected": "ବଛାଯାଇଛି",
+    "english_name": {
+      "en": "English",
+      "kn": "Kannada",
+      "or": "Odia",
+      "hi": "Hindi"
+    },
+    "forced_note": "ଏହି ପ୍ରଦର୍ଶନ ପାଇଁ ଇଂରାଜୀ ଚାଲୁ ଅଛି।"
+  },
+  "actions": {
+    "save": "ସଞ୍ଚୟ କରନ୍ତୁ",
+    "cancel": "ବାତିଲ କରନ୍ତୁ",
+    "close": "ବନ୍ଦ କରନ୍ତୁ",
+    "back": "ପଛକୁ",
+    "retry": "ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ",
+    "confirm": "ନିଶ୍ଚିତ କରନ୍ତୁ",
+    "call_helpline": "{{number}} କୁ କଲ୍ କରନ୍ତୁ"
+  },
+  "states": {
+    "loading": "ଲୋଡ୍ ହେଉଛି…",
+    "no_results": "କିଛି ମିଳିଲା ନାହିଁ।",
+    "offline": "ନେଟୱାର୍କ ନାହିଁ। ଆପଣଙ୍କ କାମ ଏହି ଫୋନ୍‌ରେ ସଞ୍ଚିତ ଅଛି।"
+  },
+  "kit": {
+    "clear": "ଖାଲି କରନ୍ତୁ",
+    "done": "ହୋଇଗଲା",
+    "search_placeholder": "ଖୋଜନ୍ତୁ",
+    "select_placeholder": "ବାଛନ୍ତୁ",
+    "page_title": "ମୋବାଇଲ୍ ଉପାଦାନ (ସମୀକ୍ଷା ପୃଷ୍ଠା)",
+    "show_targets": "ସ୍ପର୍ଶ କ୍ଷେତ୍ର ଦେଖାନ୍ତୁ",
+    "frame_phone": "ଫୋନ୍",
+    "frame_tablet": "ଟାବଲେଟ୍"
+  },
+  "duration": {
+    "minutes": "{{m}} ମିନିଟ୍",
+    "hours_minutes": "{{h}} ଘଣ୍ଟା {{m}} ମିନିଟ୍"
+  },
+  "age": {
+    "just_now": "ଏବେ ଏବେ",
+    "minutes": "{{n}} ମିନିଟ୍ ପୂର୍ବେ",
+    "hours": "{{n}} ଘଣ୍ଟା ପୂର୍ବେ",
+    "days": "{{n}} ଦିନ ପୂର୍ବେ"
+  },
+  "vehicle_status": {
+    "available": "ଉପଲବ୍ଧ",
+    "assigned": "ନିଯୁକ୍ତ",
+    "en_route": "ରାସ୍ତାରେ ଅଛି",
+    "on_site": "ସ୍ଥାନରେ ଅଛି",
+    "returning": "ଫେରୁଛି",
+    "off_road": "ସେବାରେ ନାହିଁ",
+    "weekly_off": "ସାପ୍ତାହିକ ଛୁଟି",
+    "off_duty": "ଡ୍ୟୁଟିରେ ନାହିଁ"
+  },
+  "case_status": {
+    "open": "ଖୋଲା ଅଛି",
+    "scheduled": "ନିର୍ଦ୍ଧାରିତ",
+    "assigned": "ନିଯୁକ୍ତ",
+    "en_route": "ବାଟରେ",
+    "on_site": "ସ୍ଥାନରେ",
+    "resolved": "ସମାଧାନ ହୋଇଛି",
+    "advisory_closed": "ପରାମର୍ଶ ସହ ବନ୍ଦ",
+    "transferred": "ସ୍ଥାନାନ୍ତରିତ",
+    "invalid": "ଅବୈଧ",
+    "cancelled": "ବାତିଲ",
+    "delayed": "ବିଳମ୍ବ",
+    "with_doctor": "ଡାକ୍ତରଙ୍କ ପାଖରେ"
+  },
+  "case_status_public": {
+    "open": "ଆପଣଙ୍କ ଅନୁରୋଧ ଆମକୁ ମିଳିଛି",
+    "scheduled": "ପରିଦର୍ଶନ ବୁକ୍ ହୋଇଛି",
+    "assigned": "ଏକ ଦଳ ନିଯୁକ୍ତ ହୋଇଛି",
+    "en_route": "ଦଳ ବାଟରେ ଅଛି",
+    "on_site": "ଦଳ ପହଞ୍ଚିଛି",
+    "resolved": "ଚିକିତ୍ସା ସରିଛି",
+    "advisory_closed": "ପରାମର୍ଶ ଦିଆଯାଇଛି",
+    "transferred": "ପଶୁ ଡାକ୍ତରଖାନାକୁ ପଠାଯାଇଛି",
+    "invalid": "ବନ୍ଦ",
+    "cancelled": "ବାତିଲ",
+    "with_doctor": "ଡାକ୍ତର ଆପଣଙ୍କ ମାମଲା ଦେଖୁଛନ୍ତି"
+  },
+  "timer": {
+    "on_time": "ଠିକ୍ ସମୟରେ",
+    "due_soon": "ଶୀଘ୍ର ଦେୟ",
+    "late": "ବିଳମ୍ବ",
+    "label": "ବିତିଥିବା ସମୟ"
+  },
+  "timeline": {
+    "call_received": "କଲ୍ ମିଳିଲା",
+    "registered": "ମାମଲା ପଞ୍ଜିକୃତ",
+    "triaged": "ପ୍ରାଥମିକତା ସ୍ଥିର",
+    "assigned": "ଗାଡ଼ି ନିଯୁକ୍ତ",
+    "reassigned": "ଗାଡ଼ି ବଦଳାଯାଇଛି",
+    "alert_acknowledged": "ଦଳ ସୂଚନା ଦେଖିଛି",
+    "trip_started": "ଯାତ୍ରା ଆରମ୍ଭ",
+    "arrived": "ପହଞ୍ଚିଲେ",
+    "treatment_saved": "ଚିକିତ୍ସା ଲିପିବଦ୍ଧ",
+    "closed": "ମାମଲା ବନ୍ଦ",
+    "transferred": "ଅନୁଷ୍ଠାନକୁ ସ୍ଥାନାନ୍ତରିତ",
+    "follow_up_set": "ଅନୁସରଣ ସ୍ଥିର",
+    "sms_sent": "ଏସଏମଏସ୍ ପଠାଗଲା",
+    "payment_received": "ପଇଠ ମିଳିଲା",
+    "feedback_received": "ମତାମତ ମିଳିଲା",
+    "marked_invalid": "ଅବୈଧ ଚିହ୍ନିତ",
+    "scheduled": "ପରିଦର୍ଶନ ବୁକ୍",
+    "cancelled": "ମାମଲା ବାତିଲ",
+    "edited": "ମାମଲା ସଂଶୋଧିତ",
+    "owner_changed": "ଦାୟିତ୍ୱ ବଦଳିଲା",
+    "follow_up_done": "ଅନୁସରଣ ସମ୍ପୂର୍ଣ୍ଣ",
+    "advice_given": "ପରାମର୍ଶ ଦିଆଗଲା",
+    "sent_to_doctor": "ଡାକ୍ତରଙ୍କୁ ପଠାଗଲା",
+    "return_started": "ଫେରିବା ଆରମ୍ଭ",
+    "returned_to_base": "ଘାଟିକୁ ଫେରିଲା",
+    "offline_conflict": "ଅଫଲାଇନ୍ ପରିବର୍ତ୍ତନ ଯାଞ୍ଚ କରନ୍ତୁ",
+    "gap": "+{{minutes}} ମିନିଟ୍",
+    "empty": "ଏହି ମାମଲାରେ ଏପର୍ଯ୍ୟନ୍ତ କିଛି ହୋଇନାହିଁ।",
+    "video_offered": "ଭିଡିଓ ପରାମର୍ଶ ପ୍ରସ୍ତାବ ଦିଆଗଲା",
+    "video_accepted": "ଭିଡିଓ ପରାମର୍ଶ ଗ୍ରହଣ କରାଗଲା",
+    "video_declined": "ଭିଡିଓ ପରାମର୍ଶ ମନା କରାଗଲା",
+    "video_not_possible": "ଭିଡିଓ ପରାମର୍ଶ ସମ୍ଭବ ନୁହେଁ",
+    "video_solved": "ଭିଡିଓ ପରାମର୍ଶରେ ସମାଧାନ",
+    "video_vehicle_needed": "ଡାକ୍ତରଙ୍କ ମତରେ ଗାଡ଼ି ଦରକାର",
+    "video_reason_no_smartphone": "ସ୍ମାର୍ଟଫୋନ୍ ନାହିଁ",
+    "video_reason_poor_network": "ଦୁର୍ବଳ ନେଟୱର୍କ",
+    "video_reason_no_doctor": "କୌଣସି ଡାକ୍ତର ଖାଲି ନାହାନ୍ତି",
+    "video_reason_on_phone": "ଚାଷୀଙ୍କ ଫୋନରେ",
+    "forwarded_to_doctor": "ଡାକ୍ତରଙ୍କୁ ପଠାଗଲା",
+    "doctor_assigned": "ଡାକ୍ତରଙ୍କୁ ଦିଆଗଲା",
+    "doctor_started": "ଡାକ୍ତର ପରାମର୍ଶ ଆରମ୍ଭ କଲେ",
+    "prescription_issued": "ଔଷଧ ପର୍ଚ୍ଚା ଦିଆଗଲା",
+    "referred_trainer": "ପ୍ରଶିକ୍ଷକଙ୍କ ପାଖକୁ ପଠାଗଲା",
+    "vehicle_needed": "ଡାକ୍ତର କହୁଛନ୍ତି ଗାଡ଼ି ଦରକାର",
+    "next_case": "Next case",
+    "call_transferring": "Call passed to the doctor",
+    "call_on_hold": "No doctor free: farmer on the line, case waiting",
+    "doctor_joined_call": "Doctor joined the call",
+    "agent_left_call": "Agent left the call",
+    "vehicle_breakdown": "Vehicle cannot move",
+    "vehicle_moving_again": "Vehicle moving again"
+  },
+  "mobile": {
+    "back": "ପଛକୁ",
+    "call_helpline": "{{number}} କୁ କଲ୍ କରନ୍ତୁ",
+    "frame_caption_phone": "ଫୋନ୍ ଦୃଶ୍ୟ",
+    "frame_caption_tablet": "ଟାବଲେଟ୍ ଦୃଶ୍ୟ",
+    "loading": "ଦୟାକରି ଅପେକ୍ଷା କରନ୍ତୁ",
+    "nav_label": "ମୁଖ୍ୟ ମେନୁ",
+    "step_of": "Step {{step}} of {{total}}"
+  },
+  "tile": {
+    "selected": "ବଛାଯାଇଛି",
+    "play_sound": "ଶୁଣନ୍ତୁ",
+    "audio_unavailable": "ଏହି ପ୍ରିଭ୍ୟୁରେ ଶବ୍ଦ ଉପଲବ୍ଧ ନାହିଁ।",
+    "empty": "ବାଛିବା ପାଇଁ ଏପର୍ଯ୍ୟନ୍ତ କିଛି ନାହିଁ।",
+    "other": "ଅନ୍ୟ"
+  },
+  "otp": {
+    "label": "{{length}} ଅଙ୍କ ବିଶିଷ୍ଟ କୋଡ୍ ଦିଅନ୍ତୁ",
+    "digit_label": "{{length}} ମଧ୍ୟରୁ ଅଙ୍କ {{position}}",
+    "resend": "କୋଡ୍ ପୁଣି ପଠାନ୍ତୁ",
+    "resend_wait": "{{seconds}} ସେକେଣ୍ଡ ପରେ ନୂଆ କୋଡ୍ ମାଗିପାରିବେ",
+    "error_incomplete": "ସମସ୍ତ {{length}} ଅଙ୍କ ଦିଅନ୍ତୁ।"
+  },
+  "rating": {
+    "label": "ସେବା କେମିତି ଥିଲା?",
+    "value_1": "ବହୁତ ଖରାପ",
+    "value_2": "ଖରାପ",
+    "value_3": "ଠିକ୍",
+    "value_4": "ଭଲ",
+    "value_5": "ବହୁତ ଭଲ"
+  },
+  "quantity": {
+    "decrease": "କମ୍",
+    "increase": "ଅଧିକ",
+    "error_range": "{{min}} ରୁ {{max}} ମଧ୍ୟରେ ସଂଖ୍ୟା ଦିଅନ୍ତୁ।"
+  },
+  "network": {
+    "offline_banner": "ନେଟୱାର୍କ ନାହିଁ। ଆପଣଙ୍କ କାମ ଏହି ଫୋନରେ ସଞ୍ଚିତ ଅଛି।",
+    "back_online": "ନେଟୱାର୍କ ଫେରି ଆସିଛି।"
+  },
+  "video_ring": {
+    "title": "ଡାକ୍ତର କଲ୍ କରୁଛନ୍ତି",
+    "title_named": "ଡାକ୍ତର {{name}} କଲ୍ କରୁଛନ୍ତି",
+    "body": "ଆପଣଙ୍କ ପଶୁ ବିଷୟରେ ଭିଡିଓ କଲ୍।",
+    "join": "ଯୋଗ ଦିଅନ୍ତୁ",
+    "no_thanks": "ନା, ଧନ୍ୟବାଦ"
+  },
+  "trip_end": {
+    "next_case": "Next case",
+    "returned": "Returned to base"
+  },
+  "model": {
+    "van": "Ambulance, 3D picture",
+    "bike": "Bike ambulance, 3D picture",
+    "turn_hint": "Drag to turn"
+  }
+}

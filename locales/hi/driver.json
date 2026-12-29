@@ -1,0 +1,116 @@
+{
+  "_review": "draft-machine-translation",
+  "title": "मेरा वाहन",
+  "alerts": {
+    "gate_body": "दबाएँ, ताकि नया केस आने पर फ़ोन बजे।",
+    "gate_button": "अलर्ट चालू करें",
+    "sound_blocked": "आवाज़ बंद है। नया केस आने पर स्क्रीन चमकेगी।"
+  },
+  "alert": {
+    "title": "नया केस",
+    "distance": "{{km}} km दूर",
+    "acknowledge": "ठीक है, चलते हैं",
+    "taken_back": "केस वापस ले लिया गया।",
+    "failed": "सहेज नहीं सके। फिर दबाएँ।"
+  },
+  "home": {
+    "no_case_title": "अभी कोई केस नहीं",
+    "no_case_body": "यहीं रुकें।",
+    "open_trip": "यात्रा खोलें",
+    "vehicle_problem": "वाहन में खराबी",
+    "more": "और",
+    "your_vehicle": "Your vehicle"
+  },
+  "trip": {
+    "title": "यात्रा",
+    "start": "यात्रा शुरू करें",
+    "reached": "पहुँच गए",
+    "going_back": "वापस जा रहे हैं",
+    "at_base": "ठिकाने पर",
+    "done_at": "{{time}} पर हुआ",
+    "finished_title": "यात्रा पूरी।",
+    "home": "होम",
+    "call_farmer": "किसान को कॉल करें",
+    "show_way": "रास्ता दिखाएँ",
+    "no_network": "नेटवर्क नहीं",
+    "taken_back": "यह केस वापस ले लिया गया। अगले केस का इंतज़ार करें।"
+  },
+  "odometer": {
+    "title": "मीटर रीडिंग (km)",
+    "last": "पिछली रीडिंग: {{value}} km",
+    "save": "सहेजें",
+    "error_empty": "मीटर रीडिंग लिखें।",
+    "error_low": "यह पिछली रीडिंग ({{last}} km) से कम है। मीटर जाँचें।",
+    "error_high": "यह बहुत ज़्यादा है। मीटर जाँचें।"
+  },
+  "problem": {
+    "title": "क्या खराबी है?",
+    "breakdown": "गाड़ी बंद",
+    "accident": "दुर्घटना",
+    "tyre": "टायर",
+    "fuel": "ईंधन",
+    "other": "अन्य",
+    "send": "ऑफ़िस को बताएँ",
+    "sent": "ऑफ़िस को बता दिया। कॉल का इंतज़ार करें।",
+    "pick": "एक तस्वीर चुनें।",
+    "can_move": "Can the vehicle still move?",
+    "can_move_yes": "Yes, can move",
+    "can_move_no": "No, cannot move",
+    "send_cannot_move": "Tell the office: cannot move"
+  },
+  "parts": {
+    "title": "वाहन के पुर्ज़े",
+    "pick": "कौन सा पुर्ज़ा?",
+    "tap": "खराब वाले को दबाएँ",
+    "why": "क्यों?",
+    "number": "पुराने पुर्ज़े का नंबर",
+    "asked": "माँगा गया",
+    "open_first": "पहले ही माँगा है। {{number}} खोलें",
+    "cannot_run": "वाहन नहीं चल सकता",
+    "sent_toast": "ऑफ़िस को बता दिया।",
+    "coming": "{{courier}} {{tracking}}, {{date}} तक",
+    "arrival": "{{part}} भेजा गया। लगने पर दबाएँ",
+    "fit_title": "जब लग जाए",
+    "fit_date": "लगाने की तारीख",
+    "new_number": "नए पुर्ज़े का नंबर",
+    "fit_confirm": "लग गया",
+    "fitted_toast": "सहेजा गया।",
+    "status": {
+      "reported": "ऑफ़िस को बताया",
+      "approved": "मंज़ूर",
+      "sent": "रास्ते में",
+      "fitted": "लग गया",
+      "closed": "बंद",
+      "rejected": "मंज़ूर नहीं"
+    },
+    "problem": {
+      "no_position": "तस्वीर में पुर्ज़े को दबाएँ।",
+      "duplicate": "यह पहले ही माँगा जा चुका है।",
+      "reason": "कारण बताएँ।",
+      "number": "पुर्ज़े का नंबर लिखें।",
+      "odometer": "मीटर रीडिंग लिखें।",
+      "odometer_low": "यह खबर देते समय की रीडिंग ({{last}} km) से कम है।",
+      "date": "तारीख जाँचें।",
+      "field": "सभी खाने भरें।",
+      "photo": "फ़ोटो लें।"
+    },
+    "done": "Done",
+    "sent_title": "Request sent",
+    "sent_body": "The office will send your part.",
+    "fitted_title": "Part fitted",
+    "fitted_body": "Thank you. The record is updated."
+  },
+  "address": {
+    "line": "Address: {{value}}",
+    "pincode": "Pincode: {{value}}",
+    "alt_phone": "Other number: {{phone}}"
+  },
+  "breakdown": {
+    "waiting_title": "Please wait.",
+    "waiting_body": "Office is sending another vehicle. Please wait. Call office.",
+    "call_office": "Call office",
+    "replaced_title": "Case given to another vehicle",
+    "replaced_body": "Case {{caseId}} is now with another vehicle. You do not need to go.",
+    "moving_again": "Vehicle moving again"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_review": "draft-machine-translation",
+  "call": {
+    "simulated": "ಮಾದರಿ ಕರೆ",
+    "connecting": "ಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ…",
+    "connected": "ಸಂಪರ್ಕವಾಗಿದೆ",
+    "ended": "ಕರೆ ಮುಗಿದಿದೆ",
+    "mute": "ಧ್ವನಿ ನಿಲ್ಲಿಸಿ",
+    "unmute": "ಧ್ವನಿ ಹಾಕಿ",
+    "camera_on": "ಕ್ಯಾಮೆರಾ ಆನ್",
+    "camera_off": "ಕ್ಯಾಮೆರಾ ಆಫ್",
+    "end": "ಕರೆ ಮುಗಿಸಿ",
+    "low_bandwidth_banner": "ಕಡಿಮೆ ನೆಟ್‌ವರ್ಕ್: ಫೋಟೋ ಮತ್ತು ಸಂದೇಶ ಮಾತ್ರ"
+  }
+}

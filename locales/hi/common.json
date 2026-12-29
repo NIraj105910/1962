@@ -1,0 +1,246 @@
+{
+  "_review": "draft-machine-translation",
+  "loading": "लोड हो रहा है…",
+  "terms": {
+    "unit": {
+      "mvu": "एमवीयू",
+      "unit": "यूनिट"
+    },
+    "units": {
+      "mvu": "एमवीयू",
+      "unit": "यूनिट"
+    },
+    "paravet": {
+      "paravet": "पैरावेट",
+      "veterinary_assistant": "पशु चिकित्सा सहायक"
+    },
+    "driver": {
+      "driver": "चालक",
+      "driver_cum_attendant": "चालक सह परिचर"
+    },
+    "centre_doctor": {
+      "doctor_at_centre": "केंद्र के डॉक्टर",
+      "tele_veterinarian": "टेली पशु चिकित्सक"
+    },
+    "district": "ज़िला",
+    "sub_district": {
+      "taluk": "तालुका",
+      "block": "ब्लॉक"
+    },
+    "village": "गाँव",
+    "helpline": "हेल्पलाइन {{number}}"
+  },
+  "sla": {
+    "mvuUptime": "वाहन उपलब्धता",
+    "monthlyCases": "इस महीने के मामले",
+    "feedbackCoverage": "फ़ीडबैक कवरेज",
+    "callAnswer": "समय पर उठाई गई कॉल",
+    "dispatch": "लक्ष्य के भीतर वाहन रवानगी",
+    "platformUptime": "प्लेटफ़ॉर्म उपलब्धता",
+    "gpsCompliance": "जीपीएस अनुपालन",
+    "satisfaction": "संतुष्टि"
+  },
+  "sample_data": {
+    "marker": "नमूना डेटा",
+    "long": "यह प्रोटोटाइप है। सभी लोग, मामले और आँकड़े काल्पनिक हैं।",
+    "export_line": "प्रोटोटाइप का नमूना डेटा। ये वास्तविक सेवा आँकड़े नहीं हैं।"
+  },
+  "language": {
+    "label": "भाषा",
+    "choose_title": "अपनी भाषा चुनें",
+    "selected": "चुनी गई",
+    "english_name": {
+      "en": "English",
+      "kn": "Kannada",
+      "or": "Odia",
+      "hi": "Hindi"
+    },
+    "forced_note": "इस प्रदर्शन के लिए अंग्रेज़ी चालू है।"
+  },
+  "actions": {
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "close": "बंद करें",
+    "back": "वापस",
+    "retry": "फिर कोशिश करें",
+    "confirm": "पुष्टि करें",
+    "call_helpline": "{{number}} पर कॉल करें"
+  },
+  "states": {
+    "loading": "लोड हो रहा है…",
+    "no_results": "कुछ नहीं मिला।",
+    "offline": "नेटवर्क नहीं है। आपका काम इस फ़ोन में सहेजा गया है।"
+  },
+  "kit": {
+    "clear": "साफ़ करें",
+    "done": "हो गया",
+    "search_placeholder": "खोजें",
+    "select_placeholder": "चुनें",
+    "page_title": "मोबाइल घटक (समीक्षा पृष्ठ)",
+    "show_targets": "स्पर्श क्षेत्र दिखाएँ",
+    "frame_phone": "फ़ोन",
+    "frame_tablet": "टैबलेट"
+  },
+  "duration": {
+    "minutes": "{{m}} मिनट",
+    "hours_minutes": "{{h}} घं {{m}} मिनट"
+  },
+  "age": {
+    "just_now": "अभी-अभी",
+    "minutes": "{{n}} मिनट पहले",
+    "hours": "{{n}} घंटे पहले",
+    "days": "{{n}} दिन पहले"
+  },
+  "vehicle_status": {
+    "available": "उपलब्ध",
+    "assigned": "सौंपा गया",
+    "en_route": "रास्ते में",
+    "on_site": "स्थल पर",
+    "returning": "लौट रहा है",
+    "off_road": "सेवा से बाहर",
+    "weekly_off": "साप्ताहिक अवकाश",
+    "off_duty": "ड्यूटी पर नहीं"
+  },
+  "case_status": {
+    "open": "खुला",
+    "scheduled": "निर्धारित",
+    "assigned": "सौंपा गया",
+    "en_route": "रास्ते में",
+    "on_site": "स्थल पर",
+    "resolved": "हल हुआ",
+    "advisory_closed": "सलाह देकर बंद",
+    "transferred": "स्थानांतरित",
+    "invalid": "अमान्य",
+    "cancelled": "रद्द",
+    "delayed": "विलंबित",
+    "with_doctor": "डॉक्टर के पास"
+  },
+  "case_status_public": {
+    "open": "आपका अनुरोध मिल गया है",
+    "scheduled": "विज़िट तय हो गई",
+    "assigned": "एक टीम तय की गई है",
+    "en_route": "टीम रास्ते में है",
+    "on_site": "टीम पहुँच गई है",
+    "resolved": "इलाज हो गया",
+    "advisory_closed": "सलाह दी गई",
+    "transferred": "पशु अस्पताल भेजा गया",
+    "invalid": "बंद",
+    "cancelled": "रद्द",
+    "with_doctor": "डॉक्टर आपका मामला देख रहे हैं"
+  },
+  "timer": {
+    "on_time": "समय पर",
+    "due_soon": "जल्द देय",
+    "late": "देर",
+    "label": "बीता समय"
+  },
+  "timeline": {
+    "call_received": "कॉल मिली",
+    "registered": "मामला दर्ज",
+    "triaged": "प्राथमिकता तय",
+    "assigned": "वाहन सौंपा गया",
+    "reassigned": "वाहन बदला गया",
+    "alert_acknowledged": "टीम ने सूचना देखी",
+    "trip_started": "यात्रा शुरू",
+    "arrived": "पहुँच गए",
+    "treatment_saved": "इलाज दर्ज",
+    "closed": "मामला बंद",
+    "transferred": "संस्थान को भेजा गया",
+    "follow_up_set": "अनुवर्ती तय",
+    "sms_sent": "एसएमएस भेजा गया",
+    "payment_received": "भुगतान मिला",
+    "feedback_received": "प्रतिक्रिया मिली",
+    "marked_invalid": "अमान्य चिह्नित",
+    "scheduled": "विज़िट तय",
+    "cancelled": "मामला रद्द",
+    "edited": "मामला बदला गया",
+    "owner_changed": "ज़िम्मेदार बदला",
+    "follow_up_done": "अनुवर्ती पूरा",
+    "advice_given": "सलाह दी गई",
+    "sent_to_doctor": "डॉक्टर को भेजा",
+    "return_started": "वापसी शुरू",
+    "returned_to_base": "ठिकाने पर वापस",
+    "offline_conflict": "ऑफ़लाइन बदलाव जाँचें",
+    "gap": "+{{minutes}} मिनट",
+    "empty": "इस मामले में अभी कुछ नहीं हुआ।",
+    "video_offered": "वीडियो परामर्श की पेशकश की गई",
+    "video_accepted": "वीडियो परामर्श स्वीकार",
+    "video_declined": "वीडियो परामर्श अस्वीकार",
+    "video_not_possible": "वीडियो परामर्श संभव नहीं",
+    "video_solved": "वीडियो सलाह से समाधान",
+    "video_vehicle_needed": "डॉक्टर के अनुसार वाहन चाहिए",
+    "video_reason_no_smartphone": "स्मार्टफ़ोन नहीं",
+    "video_reason_poor_network": "कमज़ोर नेटवर्क",
+    "video_reason_no_doctor": "कोई डॉक्टर खाली नहीं",
+    "video_reason_on_phone": "किसान के फ़ोन पर",
+    "forwarded_to_doctor": "डॉक्टर को भेजा गया",
+    "doctor_assigned": "डॉक्टर को सौंपा गया",
+    "doctor_started": "डॉक्टर ने परामर्श शुरू किया",
+    "prescription_issued": "पर्चा दिया गया",
+    "referred_trainer": "प्रशिक्षक के पास भेजा गया",
+    "vehicle_needed": "डॉक्टर के अनुसार गाड़ी चाहिए",
+    "next_case": "Next case",
+    "call_transferring": "Call passed to the doctor",
+    "call_on_hold": "No doctor free: farmer on the line, case waiting",
+    "doctor_joined_call": "Doctor joined the call",
+    "agent_left_call": "Agent left the call",
+    "vehicle_breakdown": "Vehicle cannot move",
+    "vehicle_moving_again": "Vehicle moving again"
+  },
+  "mobile": {
+    "back": "वापस",
+    "call_helpline": "{{number}} पर कॉल करें",
+    "frame_caption_phone": "फ़ोन दृश्य",
+    "frame_caption_tablet": "टैबलेट दृश्य",
+    "loading": "कृपया रुकें",
+    "nav_label": "मुख्य मेनू",
+    "step_of": "Step {{step}} of {{total}}"
+  },
+  "tile": {
+    "selected": "चुना गया",
+    "play_sound": "सुनें",
+    "audio_unavailable": "इस पूर्वावलोकन में आवाज़ उपलब्ध नहीं है।",
+    "empty": "चुनने के लिए अभी कुछ नहीं है।",
+    "other": "अन्य"
+  },
+  "otp": {
+    "label": "{{length}} अंकों का कोड डालें",
+    "digit_label": "{{length}} में से अंक {{position}}",
+    "resend": "कोड दोबारा भेजें",
+    "resend_wait": "{{seconds}} सेकंड बाद नया कोड माँग सकते हैं",
+    "error_incomplete": "सभी {{length}} अंक डालें।"
+  },
+  "rating": {
+    "label": "सेवा कैसी रही?",
+    "value_1": "बहुत खराब",
+    "value_2": "खराब",
+    "value_3": "ठीक",
+    "value_4": "अच्छा",
+    "value_5": "बहुत अच्छा"
+  },
+  "quantity": {
+    "decrease": "कम",
+    "increase": "ज़्यादा",
+    "error_range": "{{min}} से {{max}} तक की संख्या डालें।"
+  },
+  "network": {
+    "offline_banner": "नेटवर्क नहीं है। आपका काम इस फ़ोन में सुरक्षित है।",
+    "back_online": "नेटवर्क वापस आ गया।"
+  },
+  "video_ring": {
+    "title": "डॉक्टर कॉल कर रहे हैं",
+    "title_named": "डॉ. {{name}} कॉल कर रहे हैं",
+    "body": "आपके पशु के बारे में वीडियो कॉल।",
+    "join": "जुड़ें",
+    "no_thanks": "नहीं, धन्यवाद"
+  },
+  "trip_end": {
+    "next_case": "Next case",
+    "returned": "Returned to base"
+  },
+  "model": {
+    "van": "Ambulance, 3D picture",
+    "bike": "Bike ambulance, 3D picture",
+    "turn_hint": "Drag to turn"
+  }
+}

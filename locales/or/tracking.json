@@ -1,0 +1,62 @@
+{
+  "_review": "draft-machine-translation",
+  "stage": {
+    "received_title": "ଆପଣଙ୍କ କଲ ମିଳିଲା।",
+    "received_body": "ଆମେ ଦଳ ଖୋଜୁଛୁ।",
+    "booked_title": "ଭିଜିଟ ସ୍ଥିର ହେଲା।",
+    "booked_body": "ଦଳ {{date}} {{time}} ପରେ ଆସିବ।",
+    "booked_worse": "ଅବସ୍ଥା ବିଗିଡିଲେ {{number}} କୁ କଲ କରନ୍ତୁ।",
+    "assigned_title": "ଦଳ ପ୍ରସ୍ତୁତ ଅଛି।",
+    "assigned_body": "ସେମାନେ ଶୀଘ୍ର ବାହାରିବେ।",
+    "on_the_way_title": "ସାହାଯ୍ୟ ଆସୁଛି।",
+    "nearby_title": "ଦଳ ଅତି ପାଖରେ ଅଛି।",
+    "nearby_body": "ପଶୁ ପାଖରେ ରୁହନ୍ତୁ।",
+    "arrived_title": "ଦଳ ପହଞ୍ଚିଗଲା।",
+    "done_title": "ଭିଜିଟ ସରିଲା।",
+    "advice_done_title": "ଡାକ୍ତର ଫୋନରେ ପରାମର୍ଶ ଦେଲେ।",
+    "referred_title": "ପଶୁକୁ ଡାକ୍ତରଖାନା ନିଅନ୍ତୁ।",
+    "referred_body": "ଏଠାକୁ ଯାଆନ୍ତୁ: {{institutionName}}।",
+    "stopped_title": "ଏହି ଅନୁରୋଧ ବନ୍ଦ ହେଲା।",
+    "stopped_body": "ସାହାଯ୍ୟ ଦରକାର ହେଲେ {{number}} କୁ କଲ କରନ୍ତୁ।",
+    "with_doctor_title": "ଡାକ୍ତର ଆପଣଙ୍କ ମାମଲା ଦେଖୁଛନ୍ତି।",
+    "with_doctor_body": "ଡାକ୍ତର ଆପଣଙ୍କ ସହ କଥା ହେବେ। ଫୋନ୍ ପାଖରେ ରଖନ୍ତୁ।",
+    "referred_trainer_title": "ଦୟାକରି ପ୍ରଶିକ୍ଷକଙ୍କୁ ଭେଟନ୍ତୁ।",
+    "referred_trainer_body": "ଭେଟନ୍ତୁ: {{institutionName}}, ଫୋନ୍ {{phone}}।"
+  },
+  "eta_minutes": "ପ୍ରାୟ {{minutes}} ମିନିଟ",
+  "eta_soon": "ଅତି ଶୀଘ୍ର",
+  "team_title": "ଆପଣଙ୍କ ଦଳ",
+  "role_doctor": "ଡାକ୍ତର",
+  "vehicle_number": "ଗାଡି: {{vehicleNo}}",
+  "case_number": "ଆପଣଙ୍କ କେସ ନମ୍ବର: {{caseId}}",
+  "call_team": "ଦଳକୁ କଲ କରନ୍ତୁ",
+  "call_team_note": "କଲ {{number}} ଦେଇ ଯାଏ।",
+  "map_label": "ମ୍ୟାପ। ଗାଡି {{village}} କୁ ଆସୁଛି।",
+  "summary": {
+    "date": "ଭିଜିଟ: {{date}}",
+    "paid": "ଆପଣ ₹{{amount}} ଦେଲେ",
+    "due": "ଦେବାକୁ ଅଛି: ₹{{amount}}",
+    "rate": "ଭିଜିଟକୁ ରେଟିଂ ଦିଅନ୍ତୁ",
+    "rated": "ଆପଣ 5 ରୁ {{rating}} ଦେଲେ",
+    "medicine_list": "ଡାକ୍ତରଙ୍କ ଔଷଧ ତାଲିକା"
+  },
+  "not_found_title": "ଏହି ଲିଙ୍କ କାମ କରୁନାହିଁ।",
+  "not_found_body": "ଏହା ପୁରୁଣା ହୋଇପାରେ। {{number}} କୁ କଲ କରନ୍ତୁ।",
+  "load_error": "ପୃଷ୍ଠା ଖୋଲିଲା ନାହିଁ।",
+  "try_again": "ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ",
+  "module_off": "ଏହି ପୃଷ୍ଠା ଉପଲବ୍ଧ ନାହିଁ।",
+  "doctor_line": "ଆପଣଙ୍କ ଡାକ୍ତର: {{name}}",
+  "rx": {
+    "title": "ଡାକ୍ତରଙ୍କ ପର୍ଚ୍ଚା",
+    "download": "ପର୍ଚ୍ଚା ଡାଉନଲୋଡ୍ କରନ୍ତୁ (PDF)",
+    "number": "ପର୍ଚ୍ଚା {{number}}",
+    "failed": "ଫାଇଲ୍ ତିଆରି ହେଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"
+  },
+  "breakdown": {
+    "open_title": "Your vehicle has a problem.",
+    "open_body": "We are sending another one.",
+    "replaced_title": "A new vehicle is coming.",
+    "replaced_body": "New vehicle {{vehicleNo}} is on the way, {{distance}}, about {{minutes}} min.",
+    "call": "Call {{number}}"
+  }
+}

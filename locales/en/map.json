@@ -1,0 +1,52 @@
+{
+  "legend": {
+    "title": "Vehicles",
+    "bike": "Bike (small mark on the corner)"
+  },
+  "route": {
+    "label": "{{distance}}, about {{minutes}} min"
+  },
+  "tiles": {
+    "unavailable": "Map tiles unavailable. Showing district centres.",
+    "retry": "Try map tiles again"
+  },
+  "empty": {
+    "no_markers": "Nothing to show on the map yet."
+  },
+  "error": {
+    "load_failed": "The map could not load.",
+    "retry": "Try again"
+  },
+  "marker": {
+    "vehicle": "{{registrationNo}}, {{status}}",
+    "case": "Case {{caseId}}, {{status}}"
+  },
+  "live": {
+    "title": "Live map",
+    "open_cases": "Open cases: {{count}}",
+    "stale_count": "{{count}} vehicles have not reported a position in the last {{minutes}} minutes.",
+    "search": "Search by registration number",
+    "district_all": "All districts",
+    "type_all": "All types",
+    "type_four_wheeler": "Four-wheeler",
+    "type_bike": "Bike",
+    "zone_urban": "Urban",
+    "zone_rural": "Rural",
+    "show_cases": "Show cases",
+    "clear": "Clear filters",
+    "shown": "{{shown}} of {{total}} vehicles",
+    "empty": "No vehicles match these filters.",
+    "stale": "Position is old.",
+    "doctor": "Doctor",
+    "base": "Base: {{name}}",
+    "not_mapped": "Not mapped",
+    "current_case": "Current case",
+    "no_case": "No case right now",
+    "last_position": "Last position {{time}} ({{age}})",
+    "off_road": "Off road: {{reason}}, since {{since}}",
+    "open_case": "Open case",
+    "assign": "Assign vehicle",
+    "load_error": "Could not load the map data.",
+    "retry": "Try again"
+  }
+}

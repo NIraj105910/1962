@@ -1,0 +1,88 @@
+{
+  "page_title": "Service performance",
+  "header": {
+    "month": "Month",
+    "month_range": "{{month}}, {{from}} to {{to}}",
+    "data_from": "Data from {{date}}",
+    "cases": "{{count}} cases this month",
+    "download": "Download CSV",
+    "print": "Print",
+    "not_treated": "{{count}} treatment not given"
+  },
+  "score": {
+    "title": "Service levels this month",
+    "target": "Target: {{target}}",
+    "met": "Met",
+    "not_met": "Not met",
+    "on_track": "On track",
+    "behind": "Behind target",
+    "no_data": "No data yet",
+    "mvuUptime": "{{unit}} uptime",
+    "mvuUptime_how": "Hours not off road ÷ scheduled hours, all {{units}}",
+    "monthlyCases": "Cases this month",
+    "monthlyCases_how": "Valid cases registered since the 1st",
+    "projection_badge": "Projection",
+    "projection_line": "About {{projected}} by month end at the current daily rate",
+    "feedbackCoverage": "Feedback calls",
+    "feedbackCoverage_how": "{{done}} feedback calls on {{closed}} closed cases",
+    "callAnswer": "Calls answered within {{seconds}} seconds",
+    "callAnswer_how": "{{answered}} of {{total}} incoming calls",
+    "dispatch": "Dispatch within target",
+    "dispatch_how": "Call to vehicle assignment",
+    "dispatch_row": "{{category}}: within {{minutes}} min, {{percent}}% of {{count}} cases",
+    "cat_red_urban": "Red, urban",
+    "cat_red_rural": "Red, rural",
+    "cat_green": "Green",
+    "platformUptime": "Platform uptime",
+    "platformUptime_how": "A prototype cannot measure platform uptime. This number is an example.",
+    "sample_badge": "Sample figure",
+    "gpsCompliance": "GPS compliance",
+    "gpsCompliance_how": "{{units}} on duty that reported a position",
+    "satisfaction": "Farmer satisfaction",
+    "satisfaction_how": "Average of {{count}} ratings, out of 5"
+  },
+  "response": {
+    "title": "Time from call to arrival",
+    "median": "Median",
+    "p90": "9 in 10 cases reached within",
+    "older": "Older measure: assignment to treatment note",
+    "minutes": "{{minutes}} min",
+    "basis": "{{count}} cases. {{excluded}} without an arrival are not counted.",
+    "trend": "Median time by day",
+    "col_day": "Day",
+    "col_minutes": "Minutes"
+  },
+  "drill": {
+    "title": "By {{level}}",
+    "col_cases": "Cases",
+    "col_urgent": "Urgent cases",
+    "col_median": "Median response (min)",
+    "col_within60": "Reached within 60 min",
+    "col_uptime": "Uptime",
+    "units_title": "{{units}} in this district",
+    "back_to_state": "Back to all districts",
+    "scope_notice": "Your access covers {{place}} only."
+  },
+  "zoonotic": {
+    "title": "Zoonotic cases this month",
+    "count": "{{count}} flagged",
+    "window_note": "Rows shown for the last 48 hours; the count covers the month.",
+    "empty": "No zoonotic cases flagged this month.",
+    "col_date": "Date",
+    "col_case": "Case",
+    "col_species": "Animal",
+    "col_diagnosis": "Diagnosis"
+  },
+  "export": {
+    "measure": "Measure",
+    "actual": "Actual",
+    "target": "Target",
+    "status": "Status"
+  },
+  "empty": {
+    "period": "No cases recorded for this month."
+  },
+  "error": {
+    "load": "Could not load the figures."
+  }
+}

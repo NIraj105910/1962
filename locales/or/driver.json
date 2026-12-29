@@ -1,0 +1,116 @@
+{
+  "_review": "draft-machine-translation",
+  "title": "ମୋ ଗାଡ଼ି",
+  "alerts": {
+    "gate_body": "ନୂଆ କେସ୍ ପାଇଁ ଫୋନ୍ ବାଜିବାକୁ ଦବାନ୍ତୁ।",
+    "gate_button": "ଆଲର୍ଟ ଅନ୍ କରନ୍ତୁ",
+    "sound_blocked": "ଶବ୍ଦ ବନ୍ଦ ଅଛି। ନୂଆ କେସ୍ ପାଇଁ ସ୍କ୍ରିନ୍ ଝଲସିବ।"
+  },
+  "alert": {
+    "title": "ନୂଆ କେସ୍",
+    "distance": "{{km}} କି.ମି. ଦୂର",
+    "acknowledge": "ଠିକ୍, ଯାଉଛି",
+    "taken_back": "କେସ୍ ଫେରାଇ ନିଆଗଲା।",
+    "failed": "ସେଭ୍ ହେଲା ନାହିଁ। ପୁଣି ଦବାନ୍ତୁ।"
+  },
+  "home": {
+    "no_case_title": "ଏବେ କେସ୍ ନାହିଁ",
+    "no_case_body": "ଏଠାରେ ଅପେକ୍ଷା କରନ୍ତୁ।",
+    "open_trip": "ଯାତ୍ରା ଖୋଲନ୍ତୁ",
+    "vehicle_problem": "ଗାଡ଼ି ସମସ୍ୟା",
+    "more": "ଅଧିକ",
+    "your_vehicle": "Your vehicle"
+  },
+  "trip": {
+    "title": "ଯାତ୍ରା",
+    "start": "ଯାତ୍ରା ଆରମ୍ଭ",
+    "reached": "ପହଞ୍ଚିଲି",
+    "going_back": "ଫେରୁଛି",
+    "at_base": "ବେସରେ",
+    "done_at": "{{time}} ରେ ହେଲା",
+    "finished_title": "ଯାତ୍ରା ସରିଲା।",
+    "home": "ମୂଳପୃଷ୍ଠା",
+    "call_farmer": "ଚାଷୀଙ୍କୁ ଫୋନ୍",
+    "show_way": "ରାସ୍ତା ଦେଖାନ୍ତୁ",
+    "no_network": "ନେଟୱର୍କ ନାହିଁ",
+    "taken_back": "ଏହି କେସ୍ ଫେରାଇ ନିଆଗଲା। ପରବର୍ତ୍ତୀ କେସ୍ ପାଇଁ ଅପେକ୍ଷା କରନ୍ତୁ।"
+  },
+  "odometer": {
+    "title": "ମିଟର ରିଡିଂ (କି.ମି.)",
+    "last": "ପୂର୍ବ ରିଡିଂ: {{value}} କି.ମି.",
+    "save": "ସେଭ୍",
+    "error_empty": "ମିଟର ରିଡିଂ ଲେଖନ୍ତୁ।",
+    "error_low": "ଏହା ପୂର୍ବ ରିଡିଂ ({{last}} କି.ମି.) ରୁ କମ୍। ମିଟର ଦେଖନ୍ତୁ।",
+    "error_high": "ଏହା ବହୁତ ଅଧିକ। ମିଟର ଦେଖନ୍ତୁ।"
+  },
+  "problem": {
+    "title": "କ'ଣ ସମସ୍ୟା?",
+    "breakdown": "ଗାଡ଼ି ଖରାପ",
+    "accident": "ଦୁର୍ଘଟଣା",
+    "tyre": "ଟାୟାର",
+    "fuel": "ଇନ୍ଧନ",
+    "other": "ଅନ୍ୟ",
+    "send": "ଅଫିସକୁ ଜଣାନ୍ତୁ",
+    "sent": "ଅଫିସକୁ ଜଣାଗଲା। ଫୋନ୍ ଅପେକ୍ଷା କରନ୍ତୁ।",
+    "pick": "ଗୋଟିଏ ଛବି ବାଛନ୍ତୁ।",
+    "can_move": "Can the vehicle still move?",
+    "can_move_yes": "Yes, can move",
+    "can_move_no": "No, cannot move",
+    "send_cannot_move": "Tell the office: cannot move"
+  },
+  "parts": {
+    "title": "ଗାଡ଼ିର ଅଂଶ",
+    "pick": "କେଉଁ ଅଂଶ?",
+    "tap": "ଖରାପ ଅଂଶକୁ ଦବାନ୍ତୁ",
+    "why": "କାହିଁକି?",
+    "number": "ପୁରୁଣା ଅଂଶର ନମ୍ବର",
+    "asked": "ମଗାଯାଇଛି",
+    "open_first": "ପୂର୍ବରୁ ମଗାଯାଇଛି। {{number}} ଖୋଲନ୍ତୁ",
+    "cannot_run": "ଗାଡ଼ି ଚାଲିପାରୁନାହିଁ",
+    "sent_toast": "ଅଫିସକୁ ଜଣାଗଲା।",
+    "coming": "{{courier}} {{tracking}}, {{date}} ସୁଦ୍ଧା",
+    "arrival": "{{part}} ପଠାଯାଇଛି। ଲଗାଇଲେ ଦବାନ୍ତୁ",
+    "fit_title": "ଲଗାଇବା ପରେ",
+    "fit_date": "ଲଗାଇବା ତାରିଖ",
+    "new_number": "ନୂଆ ଅଂଶର ନମ୍ବର",
+    "fit_confirm": "ଲଗାଗଲା",
+    "fitted_toast": "ସେଭ୍ ହେଲା।",
+    "status": {
+      "reported": "ଅଫିସକୁ ଜଣାଗଲା",
+      "approved": "ଅନୁମୋଦିତ",
+      "sent": "ରାସ୍ତାରେ ଅଛି",
+      "fitted": "ଲଗାଗଲା",
+      "closed": "ବନ୍ଦ",
+      "rejected": "ଅନୁମୋଦନ ହେଲା ନାହିଁ"
+    },
+    "problem": {
+      "no_position": "ଚିତ୍ରରେ ଅଂଶକୁ ଦବାନ୍ତୁ।",
+      "duplicate": "ଏହା ପୂର୍ବରୁ ମଗାଯାଇଛି।",
+      "reason": "କାରଣ କୁହନ୍ତୁ।",
+      "number": "ଅଂଶର ନମ୍ବର ଲେଖନ୍ତୁ।",
+      "odometer": "ମିଟର ରିଡିଂ ଲେଖନ୍ତୁ।",
+      "odometer_low": "ଏହା ଜଣାଇବା ସମୟର ରିଡିଂଠାରୁ କମ୍ ({{last}} କି.ମି.)।",
+      "date": "ତାରିଖ ଯାଞ୍ଚ କରନ୍ତୁ।",
+      "field": "ସବୁ ଘର ପୂରଣ କରନ୍ତୁ।",
+      "photo": "ଫଟୋ ନିଅନ୍ତୁ।"
+    },
+    "done": "Done",
+    "sent_title": "Request sent",
+    "sent_body": "The office will send your part.",
+    "fitted_title": "Part fitted",
+    "fitted_body": "Thank you. The record is updated."
+  },
+  "address": {
+    "line": "Address: {{value}}",
+    "pincode": "Pincode: {{value}}",
+    "alt_phone": "Other number: {{phone}}"
+  },
+  "breakdown": {
+    "waiting_title": "Please wait.",
+    "waiting_body": "Office is sending another vehicle. Please wait. Call office.",
+    "call_office": "Call office",
+    "replaced_title": "Case given to another vehicle",
+    "replaced_body": "Case {{caseId}} is now with another vehicle. You do not need to go.",
+    "moving_again": "Vehicle moving again"
+  }
+}

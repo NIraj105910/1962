@@ -1,0 +1,15 @@
+{
+  "_review": "draft-machine-translation",
+  "call": {
+    "simulated": "नकली कॉल",
+    "connecting": "जोड़ रहे हैं…",
+    "connected": "जुड़ गया",
+    "ended": "कॉल खत्म",
+    "mute": "आवाज़ बंद",
+    "unmute": "आवाज़ चालू",
+    "camera_on": "कैमरा चालू",
+    "camera_off": "कैमरा बंद",
+    "end": "कॉल काटें",
+    "low_bandwidth_banner": "कम नेटवर्क: केवल फोटो और संदेश"
+  }
+}

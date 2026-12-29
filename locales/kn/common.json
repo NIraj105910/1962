@@ -1,0 +1,246 @@
+{
+  "_review": "draft-machine-translation",
+  "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
+  "terms": {
+    "unit": {
+      "mvu": "ಎಂವಿಯು",
+      "unit": "ಘಟಕ"
+    },
+    "units": {
+      "mvu": "ಎಂವಿಯುಗಳು",
+      "unit": "ಘಟಕಗಳು"
+    },
+    "paravet": {
+      "paravet": "ಪಶು ಸಹಾಯಕ",
+      "veterinary_assistant": "ಪಶುವೈದ್ಯಕೀಯ ಸಹಾಯಕ"
+    },
+    "driver": {
+      "driver": "ಚಾಲಕ",
+      "driver_cum_attendant": "ಚಾಲಕ ಮತ್ತು ಸಹಾಯಕ"
+    },
+    "centre_doctor": {
+      "doctor_at_centre": "ಕೇಂದ್ರದ ವೈದ್ಯ",
+      "tele_veterinarian": "ಟೆಲಿ ಪಶುವೈದ್ಯ"
+    },
+    "district": "ಜಿಲ್ಲೆ",
+    "sub_district": {
+      "taluk": "ತಾಲ್ಲೂಕು",
+      "block": "ಬ್ಲಾಕ್"
+    },
+    "village": "ಗ್ರಾಮ",
+    "helpline": "ಸಹಾಯವಾಣಿ {{number}}"
+  },
+  "sla": {
+    "mvuUptime": "ವಾಹನ ಲಭ್ಯತೆ",
+    "monthlyCases": "ಈ ತಿಂಗಳ ಪ್ರಕರಣಗಳು",
+    "feedbackCoverage": "ಪ್ರತಿಕ್ರಿಯೆ ವ್ಯಾಪ್ತಿ",
+    "callAnswer": "ಸಮಯಕ್ಕೆ ಉತ್ತರಿಸಿದ ಕರೆಗಳು",
+    "dispatch": "ಗುರಿಯೊಳಗೆ ವಾಹನ ರವಾನೆ",
+    "platformUptime": "ವ್ಯವಸ್ಥೆಯ ಲಭ್ಯತೆ",
+    "gpsCompliance": "ಜಿಪಿಎಸ್ ಪಾಲನೆ",
+    "satisfaction": "ತೃಪ್ತಿ"
+  },
+  "sample_data": {
+    "marker": "ಮಾದರಿ ದತ್ತಾಂಶ",
+    "long": "ಇದು ಮಾದರಿ ವ್ಯವಸ್ಥೆ. ಎಲ್ಲ ವ್ಯಕ್ತಿಗಳು, ಪ್ರಕರಣಗಳು ಮತ್ತು ಸಂಖ್ಯೆಗಳು ಕಾಲ್ಪನಿಕ.",
+    "export_line": "ಮಾದರಿ ವ್ಯವಸ್ಥೆಯ ದತ್ತಾಂಶ. ನಿಜವಾದ ಸೇವಾ ಅಂಕಿಅಂಶಗಳಲ್ಲ."
+  },
+  "language": {
+    "label": "ಭಾಷೆ",
+    "choose_title": "ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "selected": "ಆಯ್ಕೆಯಾಗಿದೆ",
+    "english_name": {
+      "en": "English",
+      "kn": "Kannada",
+      "or": "Odia",
+      "hi": "Hindi"
+    },
+    "forced_note": "ಈ ಪ್ರದರ್ಶನಕ್ಕೆ ಇಂಗ್ಲಿಷ್ ಆನ್ ಮಾಡಲಾಗಿದೆ."
+  },
+  "actions": {
+    "save": "ಉಳಿಸಿ",
+    "cancel": "ರದ್ದುಮಾಡಿ",
+    "close": "ಮುಚ್ಚಿ",
+    "back": "ಹಿಂದೆ",
+    "retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+    "confirm": "ಖಚಿತಪಡಿಸಿ",
+    "call_helpline": "{{number}} ಗೆ ಕರೆ ಮಾಡಿ"
+  },
+  "states": {
+    "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
+    "no_results": "ಏನೂ ಸಿಗಲಿಲ್ಲ.",
+    "offline": "ನೆಟ್‌ವರ್ಕ್ ಇಲ್ಲ. ನಿಮ್ಮ ಕೆಲಸ ಈ ಫೋನ್‌ನಲ್ಲಿ ಉಳಿದಿದೆ."
+  },
+  "kit": {
+    "clear": "ಅಳಿಸಿ",
+    "done": "ಆಯಿತು",
+    "search_placeholder": "ಹುಡುಕಿ",
+    "select_placeholder": "ಆಯ್ಕೆಮಾಡಿ",
+    "page_title": "ಮೊಬೈಲ್ ಘಟಕಗಳು (ಪರಿಶೀಲನಾ ಪುಟ)",
+    "show_targets": "ಸ್ಪರ್ಶ ಪ್ರದೇಶ ತೋರಿಸಿ",
+    "frame_phone": "ಫೋನ್",
+    "frame_tablet": "ಟ್ಯಾಬ್ಲೆಟ್"
+  },
+  "duration": {
+    "minutes": "{{m}} ನಿಮಿಷ",
+    "hours_minutes": "{{h}} ಗಂ {{m}} ನಿಮಿಷ"
+  },
+  "age": {
+    "just_now": "ಈಗಷ್ಟೇ",
+    "minutes": "{{n}} ನಿಮಿಷದ ಹಿಂದೆ",
+    "hours": "{{n}} ಗಂಟೆಯ ಹಿಂದೆ",
+    "days": "{{n}} ದಿನದ ಹಿಂದೆ"
+  },
+  "vehicle_status": {
+    "available": "ಲಭ್ಯವಿದೆ",
+    "assigned": "ನಿಯೋಜಿಸಲಾಗಿದೆ",
+    "en_route": "ದಾರಿಯಲ್ಲಿದೆ",
+    "on_site": "ಸ್ಥಳದಲ್ಲಿದೆ",
+    "returning": "ಹಿಂತಿರುಗುತ್ತಿದೆ",
+    "off_road": "ಸೇವೆಯಲ್ಲಿಲ್ಲ",
+    "weekly_off": "ವಾರದ ರಜೆ",
+    "off_duty": "ಕರ್ತವ್ಯದಲ್ಲಿಲ್ಲ"
+  },
+  "case_status": {
+    "open": "ತೆರೆದಿದೆ",
+    "scheduled": "ನಿಗದಿಯಾಗಿದೆ",
+    "assigned": "ನಿಯೋಜಿಸಲಾಗಿದೆ",
+    "en_route": "ದಾರಿಯಲ್ಲಿದೆ",
+    "on_site": "ಸ್ಥಳದಲ್ಲಿದೆ",
+    "resolved": "ಪರಿಹರಿಸಲಾಗಿದೆ",
+    "advisory_closed": "ಸಲಹೆಯೊಂದಿಗೆ ಮುಚ್ಚಲಾಗಿದೆ",
+    "transferred": "ವರ್ಗಾಯಿಸಲಾಗಿದೆ",
+    "invalid": "ಅಮಾನ್ಯ",
+    "cancelled": "ರದ್ದಾಗಿದೆ",
+    "delayed": "ವಿಳಂಬವಾಗಿದೆ",
+    "with_doctor": "ವೈದ್ಯರ ಬಳಿ"
+  },
+  "case_status_public": {
+    "open": "ನಿಮ್ಮ ವಿನಂತಿ ನಮಗೆ ಸಿಕ್ಕಿದೆ",
+    "scheduled": "ಭೇಟಿ ನಿಗದಿಯಾಗಿದೆ",
+    "assigned": "ತಂಡವನ್ನು ನಿಯೋಜಿಸಲಾಗಿದೆ",
+    "en_route": "ತಂಡ ದಾರಿಯಲ್ಲಿದೆ",
+    "on_site": "ತಂಡ ತಲುಪಿದೆ",
+    "resolved": "ಚಿಕಿತ್ಸೆ ಮುಗಿದಿದೆ",
+    "advisory_closed": "ಸಲಹೆ ನೀಡಲಾಗಿದೆ",
+    "transferred": "ಪಶು ಆಸ್ಪತ್ರೆಗೆ ಕಳುಹಿಸಲಾಗಿದೆ",
+    "invalid": "ಮುಚ್ಚಲಾಗಿದೆ",
+    "cancelled": "ರದ್ದಾಗಿದೆ",
+    "with_doctor": "ವೈದ್ಯರು ನಿಮ್ಮ ಪ್ರಕರಣವನ್ನು ನೋಡುತ್ತಿದ್ದಾರೆ"
+  },
+  "timer": {
+    "on_time": "ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ",
+    "due_soon": "ಶೀಘ್ರದಲ್ಲೇ ಬಾಕಿ",
+    "late": "ತಡವಾಗಿದೆ",
+    "label": "ಕಳೆದ ಸಮಯ"
+  },
+  "timeline": {
+    "call_received": "ಕರೆ ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+    "registered": "ಪ್ರಕರಣ ದಾಖಲಾಗಿದೆ",
+    "triaged": "ಆದ್ಯತೆ ನಿಗದಿ",
+    "assigned": "ವಾಹನ ನಿಯೋಜಿಸಲಾಗಿದೆ",
+    "reassigned": "ವಾಹನ ಬದಲಾಯಿಸಲಾಗಿದೆ",
+    "alert_acknowledged": "ತಂಡ ಸೂಚನೆ ನೋಡಿದೆ",
+    "trip_started": "ಪ್ರಯಾಣ ಆರಂಭ",
+    "arrived": "ತಲುಪಿದೆ",
+    "treatment_saved": "ಚಿಕಿತ್ಸೆ ದಾಖಲಾಗಿದೆ",
+    "closed": "ಪ್ರಕರಣ ಮುಚ್ಚಲಾಗಿದೆ",
+    "transferred": "ಸಂಸ್ಥೆಗೆ ವರ್ಗಾಯಿಸಲಾಗಿದೆ",
+    "follow_up_set": "ಮರುಪರಿಶೀಲನೆ ನಿಗದಿ",
+    "sms_sent": "ಎಸ್‌ಎಂಎಸ್ ಕಳುಹಿಸಲಾಗಿದೆ",
+    "payment_received": "ಪಾವತಿ ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+    "feedback_received": "ಪ್ರತಿಕ್ರಿಯೆ ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+    "marked_invalid": "ಅಮಾನ್ಯ ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ",
+    "scheduled": "ಭೇಟಿ ನಿಗದಿ",
+    "cancelled": "ಪ್ರಕರಣ ರದ್ದು",
+    "edited": "ಪ್ರಕರಣ ತಿದ್ದಲಾಗಿದೆ",
+    "owner_changed": "ಜವಾಬ್ದಾರರು ಬದಲಾಗಿದ್ದಾರೆ",
+    "follow_up_done": "ಮರುಪರಿಶೀಲನೆ ಮುಗಿದಿದೆ",
+    "advice_given": "ಸಲಹೆ ನೀಡಲಾಗಿದೆ",
+    "sent_to_doctor": "ವೈದ್ಯರಿಗೆ ಕಳುಹಿಸಲಾಗಿದೆ",
+    "return_started": "ಹಿಂತಿರುಗುವಿಕೆ ಆರಂಭ",
+    "returned_to_base": "ನೆಲೆಗೆ ಮರಳಿದೆ",
+    "offline_conflict": "ಆಫ್‌ಲೈನ್ ಬದಲಾವಣೆ ಪರಿಶೀಲಿಸಿ",
+    "gap": "+{{minutes}} ನಿಮಿಷ",
+    "empty": "ಈ ಪ್ರಕರಣದಲ್ಲಿ ಇನ್ನೂ ಏನೂ ನಡೆದಿಲ್ಲ.",
+    "video_offered": "ವೀಡಿಯೊ ಸಮಾಲೋಚನೆ ನೀಡಲಾಗಿದೆ",
+    "video_accepted": "ವೀಡಿಯೊ ಸಮಾಲೋಚನೆ ಒಪ್ಪಲಾಗಿದೆ",
+    "video_declined": "ವೀಡಿಯೊ ಸಮಾಲೋಚನೆ ನಿರಾಕರಿಸಲಾಗಿದೆ",
+    "video_not_possible": "ವೀಡಿಯೊ ಸಮಾಲೋಚನೆ ಸಾಧ್ಯವಿಲ್ಲ",
+    "video_solved": "ವೀಡಿಯೊ ಸಲಹೆಯಿಂದ ಪರಿಹಾರ",
+    "video_vehicle_needed": "ವಾಹನ ಬೇಕು ಎಂದು ವೈದ್ಯರು ಹೇಳಿದ್ದಾರೆ",
+    "video_reason_no_smartphone": "ಸ್ಮಾರ್ಟ್‌ಫೋನ್ ಇಲ್ಲ",
+    "video_reason_poor_network": "ದುರ್ಬಲ ನೆಟ್‌ವರ್ಕ್",
+    "video_reason_no_doctor": "ವೈದ್ಯರು ಲಭ್ಯವಿಲ್ಲ",
+    "video_reason_on_phone": "ರೈತರ ಫೋನ್‌ನಲ್ಲಿ",
+    "forwarded_to_doctor": "ವೈದ್ಯರಿಗೆ ಕಳುಹಿಸಲಾಗಿದೆ",
+    "doctor_assigned": "ವೈದ್ಯರಿಗೆ ನಿಯೋಜಿಸಲಾಗಿದೆ",
+    "doctor_started": "ವೈದ್ಯರು ಸಮಾಲೋಚನೆ ಆರಂಭಿಸಿದರು",
+    "prescription_issued": "ಔಷಧಿ ಚೀಟಿ ನೀಡಲಾಗಿದೆ",
+    "referred_trainer": "ತರಬೇತುದಾರರ ಬಳಿ ಕಳುಹಿಸಲಾಗಿದೆ",
+    "vehicle_needed": "ವೈದ್ಯರು ವಾಹನ ಬೇಕು ಎಂದಿದ್ದಾರೆ",
+    "next_case": "Next case",
+    "call_transferring": "Call passed to the doctor",
+    "call_on_hold": "No doctor free: farmer on the line, case waiting",
+    "doctor_joined_call": "Doctor joined the call",
+    "agent_left_call": "Agent left the call",
+    "vehicle_breakdown": "Vehicle cannot move",
+    "vehicle_moving_again": "Vehicle moving again"
+  },
+  "mobile": {
+    "back": "ಹಿಂದೆ",
+    "call_helpline": "{{number}} ಕರೆ ಮಾಡಿ",
+    "frame_caption_phone": "ಫೋನ್ ನೋಟ",
+    "frame_caption_tablet": "ಟ್ಯಾಬ್ಲೆಟ್ ನೋಟ",
+    "loading": "ದಯವಿಟ್ಟು ಕಾಯಿರಿ",
+    "nav_label": "ಮುಖ್ಯ ಮೆನು",
+    "step_of": "Step {{step}} of {{total}}"
+  },
+  "tile": {
+    "selected": "ಆಯ್ಕೆಯಾಗಿದೆ",
+    "play_sound": "ಕೇಳಿ",
+    "audio_unavailable": "ಈ ಮುನ್ನೋಟದಲ್ಲಿ ಧ್ವನಿ ಲಭ್ಯವಿಲ್ಲ.",
+    "empty": "ಆಯ್ಕೆ ಮಾಡಲು ಇನ್ನೂ ಏನೂ ಇಲ್ಲ.",
+    "other": "ಇತರೆ"
+  },
+  "otp": {
+    "label": "{{length}} ಅಂಕಿಯ ಕೋಡ್ ನಮೂದಿಸಿ",
+    "digit_label": "{{length}} ರಲ್ಲಿ ಅಂಕಿ {{position}}",
+    "resend": "ಕೋಡ್ ಮತ್ತೆ ಕಳುಹಿಸಿ",
+    "resend_wait": "{{seconds}} ಸೆಕೆಂಡುಗಳ ನಂತರ ಹೊಸ ಕೋಡ್ ಕೇಳಬಹುದು",
+    "error_incomplete": "ಎಲ್ಲಾ {{length}} ಅಂಕಿಗಳನ್ನು ನಮೂದಿಸಿ."
+  },
+  "rating": {
+    "label": "ಸೇವೆ ಹೇಗಿತ್ತು?",
+    "value_1": "ತುಂಬಾ ಕೆಟ್ಟದು",
+    "value_2": "ಕೆಟ್ಟದು",
+    "value_3": "ಪರವಾಗಿಲ್ಲ",
+    "value_4": "ಚೆನ್ನಾಗಿದೆ",
+    "value_5": "ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ"
+  },
+  "quantity": {
+    "decrease": "ಕಡಿಮೆ",
+    "increase": "ಹೆಚ್ಚು",
+    "error_range": "{{min}} ರಿಂದ {{max}} ರವರೆಗೆ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ."
+  },
+  "network": {
+    "offline_banner": "ನೆಟ್‌ವರ್ಕ್ ಇಲ್ಲ. ನಿಮ್ಮ ಕೆಲಸ ಈ ಫೋನ್‌ನಲ್ಲಿ ಉಳಿದಿದೆ.",
+    "back_online": "ನೆಟ್‌ವರ್ಕ್ ಮರಳಿದೆ."
+  },
+  "video_ring": {
+    "title": "ವೈದ್ಯರು ಕರೆ ಮಾಡುತ್ತಿದ್ದಾರೆ",
+    "title_named": "ಡಾ. {{name}} ಕರೆ ಮಾಡುತ್ತಿದ್ದಾರೆ",
+    "body": "ನಿಮ್ಮ ಪ್ರಾಣಿಯ ಬಗ್ಗೆ ವೀಡಿಯೊ ಕರೆ.",
+    "join": "ಸೇರಿ",
+    "no_thanks": "ಬೇಡ, ಧನ್ಯವಾದ"
+  },
+  "trip_end": {
+    "next_case": "Next case",
+    "returned": "Returned to base"
+  },
+  "model": {
+    "van": "Ambulance, 3D picture",
+    "bike": "Bike ambulance, 3D picture",
+    "turn_hint": "Drag to turn"
+  }
+}

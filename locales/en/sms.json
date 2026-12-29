@@ -1,0 +1,28 @@
+{
+  "case_registered": "{{number}}: We got your call. Your case number is {{caseId}}. We will send a team soon.",
+  "case_scheduled": "{{number}}: Case {{caseId}}. The team will come after {{time}} on {{date}}. If the animal gets worse, call {{number}}.",
+  "vehicle_assigned": "{{number}}: A team is coming. {{doctorName}}, vehicle {{vehicleNo}}. See it on a map: {{link}}",
+  "vehicle_nearby": "{{number}}: The team is near your village. Please stay with your animal. {{link}}",
+  "case_closed": "{{number}}: Visit done. Case {{caseId}}. How was the visit? Tell us: {{feedbackLink}}",
+  "case_closed_paid": "{{number}}: Visit done. Case {{caseId}}. You paid Rs {{amount}}. How was the visit? Tell us: {{feedbackLink}}",
+  "case_closed_due": "{{number}}: Visit done. Case {{caseId}}. To pay: Rs {{amount}}. How was the visit? Tell us: {{feedbackLink}}",
+  "closure_otp": "{{number}}: Your code is {{otp}}. Give it to the team only after they treat your animal.",
+  "prescription_sent": "{{number}}: The doctor sent your medicine list. See it: {{link}}",
+  "simulator": {
+    "title": "Messages",
+    "demo_banner": "Demo tool. No real SMS is sent.",
+    "phone_label": "Phone number",
+    "empty": "No messages for this number yet.",
+    "no_phones": "No messages yet. Register a case to see one here.",
+    "meta": "{{language}} · {{length}} characters · {{parts}} SMS"
+  },
+  "advice_given": "{{number}}: Case {{caseId}}. Advice: {{advice}}",
+  "case_referred": "{{number}}: Take your animal to {{institution}}, phone {{phone}}. Case {{caseId}}.",
+  "grievance_resolved": "{{number}}: Complaint {{ticketNo}} is resolved. {{note}} Not satisfied? Call {{number}}.",
+  "login_otp": "{{number}}: Your code is {{otp}}. Do not tell it to anyone.",
+  "payment_received": "{{number}}: We got Rs {{amount}}. Receipt {{receiptNo}}. Thank you.",
+  "case_with_doctor": "{{number}}: Case {{caseId}} has gone to our doctor. The doctor will speak to you soon.",
+  "case_referred_trainer": "{{number}}: Please meet {{trainer}}, phone {{phone}}. Case {{caseId}}.",
+  "vehicle_breakdown": "{{number}}: Case {{caseId}}. Your vehicle has a problem. We are sending another one.",
+  "vehicle_replaced": "{{number}}: New vehicle {{vehicleNo}} is on the way, {{distance}}, about {{minutes}} min. See it on a map: {{link}}"
+}

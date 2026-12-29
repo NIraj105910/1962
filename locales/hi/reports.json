@@ -1,0 +1,119 @@
+{
+  "_review": "draft-machine-translation",
+  "tab": {
+    "daily": "Daily MIS",
+    "grid": "Hour by hour",
+    "vehicles": "Vehicle-wise",
+    "register": "Case register",
+    "unavailed": "Un-availed cases"
+  },
+  "mis": {
+    "note": "Days older than the case rows come from daily totals; unattended, outgoing, mortality and feedback calls on those days are simulated. With a district chosen, calls without a case are left out.",
+    "rows_note": "Built from case rows. The sample data holds case rows for the last 48 hours.",
+    "month_to_date": "Month to date",
+    "measure": "Measure",
+    "shift": "Shift",
+    "shift_total": "Shift total",
+    "total": "Total",
+    "col": {
+      "date": "Date",
+      "offered": "Calls offered",
+      "answered": "Answered",
+      "answerPct": "Answer %",
+      "unattended": "Unattended",
+      "outgoing": "Outgoing",
+      "emergency": "Emergency",
+      "dispatches": "Dispatches",
+      "treated": "Animals treated",
+      "advisory": "Advisory",
+      "notAttended": "Not attended",
+      "mortality": "Mortality",
+      "transferred": "Transferred",
+      "appreciation": "Appreciation",
+      "concern": "Caller concern",
+      "turnaroundHours": "Average turnaround (hours)"
+    }
+  },
+  "vehicle_day": {
+    "vehicle": "Vehicle",
+    "dispatches": "Dispatches",
+    "treated": "Animals treated",
+    "trip_km": "Average trip (km)",
+    "turnaround": "Turnaround (min)"
+  },
+  "unavailed": {
+    "kind": "Why not availed",
+    "reason": "Reason",
+    "not_treated": "Treatment not given",
+    "cancelled": "Cancelled",
+    "transferred": "Transferred"
+  },
+  "register": {
+    "col": {
+      "callTime": "Call time",
+      "agent": "Agent",
+      "caseId": "Case ID",
+      "status": "Status",
+      "callType": "Call type",
+      "caller": "Caller",
+      "mobile": "Mobile",
+      "alternate": "Alternate mobile",
+      "address": "Address",
+      "village": "Village",
+      "pincode": "Pincode",
+      "landmark": "Landmark",
+      "species": "Species",
+      "complaint": "Complaint",
+      "remarks": "Remarks",
+      "treatmentStatus": "Treatment status",
+      "notTreatedReason": "Not-given reason",
+      "notTreatedNotes": "Not-given notes",
+      "transferredTo": "Transferred to",
+      "vehicle": "Vehicle",
+      "vehicleStatus": "Vehicle status",
+      "paravet": "Paravet",
+      "assignedDoctor": "Assigned doctor",
+      "treatingDoctor": "Treating doctor",
+      "economic": "Economic status",
+      "social": "Social category",
+      "herd": "Animals in herd",
+      "affected": "Animals affected",
+      "treated": "Animals treated",
+      "zoonotic": "Zoonotic",
+      "zoonoticInfo": "Zoonotic information",
+      "breed": "Breed",
+      "age": "Age (months)",
+      "gender": "Gender",
+      "diagnosis": "Diagnosis",
+      "treatment": "Treatment",
+      "advice": "Advice",
+      "note": "Note",
+      "assigned": "Assigned at",
+      "trip_started": "Trip started at",
+      "arrived": "Arrived at",
+      "closed": "Closed at",
+      "returned": "Returned at",
+      "odometerStart": "Odometer at start",
+      "odometerArrival": "Odometer at arrival",
+      "odometerReturn": "Odometer on return"
+    },
+    "call_type": {
+      "advisory": "Advisory",
+      "treatment": "Treatment",
+      "refer": "Refer to vet institution"
+    },
+    "treatment_status": {
+      "given": "Treatment given",
+      "not_given": "Treatment not given",
+      "pending": "Pending"
+    },
+    "yes_no": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "gender": {
+      "male": "Male",
+      "female": "Female"
+    }
+  }
+}

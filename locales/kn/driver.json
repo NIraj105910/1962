@@ -1,0 +1,116 @@
+{
+  "_review": "draft-machine-translation",
+  "title": "ನನ್ನ ವಾಹನ",
+  "alerts": {
+    "gate_body": "ಹೊಸ ಪ್ರಕರಣಕ್ಕೆ ಫೋನ್ ರಿಂಗ್ ಆಗಲು ಒತ್ತಿ.",
+    "gate_button": "ಎಚ್ಚರಿಕೆ ಆನ್ ಮಾಡಿ",
+    "sound_blocked": "ಶಬ್ದ ಬಂದ್ ಇದೆ. ಹೊಸ ಪ್ರಕರಣಕ್ಕೆ ಪರದೆ ಮಿನುಗುತ್ತದೆ."
+  },
+  "alert": {
+    "title": "ಹೊಸ ಪ್ರಕರಣ",
+    "distance": "{{km}} ಕಿ.ಮೀ ದೂರ",
+    "acknowledge": "ಸರಿ, ಹೊರಟೆ",
+    "taken_back": "ಪ್ರಕರಣ ಹಿಂಪಡೆಯಲಾಗಿದೆ.",
+    "failed": "ಉಳಿಸಲು ಆಗಲಿಲ್ಲ. ಮತ್ತೆ ಒತ್ತಿ."
+  },
+  "home": {
+    "no_case_title": "ಈಗ ಪ್ರಕರಣ ಇಲ್ಲ",
+    "no_case_body": "ಇಲ್ಲೇ ಕಾಯಿರಿ.",
+    "open_trip": "ಪ್ರಯಾಣ ತೆರೆಯಿರಿ",
+    "vehicle_problem": "ವಾಹನ ಸಮಸ್ಯೆ",
+    "more": "ಇನ್ನಷ್ಟು",
+    "your_vehicle": "Your vehicle"
+  },
+  "trip": {
+    "title": "ಪ್ರಯಾಣ",
+    "start": "ಪ್ರಯಾಣ ಆರಂಭ",
+    "reached": "ತಲುಪಿದೆ",
+    "going_back": "ಹಿಂತಿರುಗುತ್ತಿದ್ದೇನೆ",
+    "at_base": "ಕೇಂದ್ರದಲ್ಲಿ",
+    "done_at": "{{time}} ಕ್ಕೆ ಆಯಿತು",
+    "finished_title": "ಪ್ರಯಾಣ ಮುಗಿಯಿತು.",
+    "home": "ಮುಖಪುಟ",
+    "call_farmer": "ರೈತರಿಗೆ ಕರೆ",
+    "show_way": "ದಾರಿ ತೋರಿಸಿ",
+    "no_network": "ನೆಟ್‌ವರ್ಕ್ ಇಲ್ಲ",
+    "taken_back": "ಈ ಪ್ರಕರಣ ಹಿಂಪಡೆಯಲಾಗಿದೆ. ಮುಂದಿನದಕ್ಕೆ ಕಾಯಿರಿ."
+  },
+  "odometer": {
+    "title": "ಮೀಟರ್ ರೀಡಿಂಗ್ (ಕಿ.ಮೀ)",
+    "last": "ಹಿಂದಿನ ರೀಡಿಂಗ್: {{value}} ಕಿ.ಮೀ",
+    "save": "ಉಳಿಸಿ",
+    "error_empty": "ಮೀಟರ್ ರೀಡಿಂಗ್ ಹಾಕಿ.",
+    "error_low": "ಇದು ಹಿಂದಿನ ರೀಡಿಂಗ್‌ಗಿಂತ ({{last}} ಕಿ.ಮೀ) ಕಡಿಮೆ. ಮೀಟರ್ ನೋಡಿ.",
+    "error_high": "ಇದು ತುಂಬಾ ಹೆಚ್ಚು. ಮೀಟರ್ ನೋಡಿ."
+  },
+  "problem": {
+    "title": "ಏನು ಸಮಸ್ಯೆ?",
+    "breakdown": "ಕೆಟ್ಟು ನಿಂತಿದೆ",
+    "accident": "ಅಪಘಾತ",
+    "tyre": "ಟೈರ್",
+    "fuel": "ಇಂಧನ",
+    "other": "ಇತರೆ",
+    "send": "ಕಚೇರಿಗೆ ತಿಳಿಸಿ",
+    "sent": "ಕಚೇರಿಗೆ ತಿಳಿಸಲಾಗಿದೆ. ಕರೆಗೆ ಕಾಯಿರಿ.",
+    "pick": "ಒಂದು ಚಿತ್ರ ಆರಿಸಿ.",
+    "can_move": "Can the vehicle still move?",
+    "can_move_yes": "Yes, can move",
+    "can_move_no": "No, cannot move",
+    "send_cannot_move": "Tell the office: cannot move"
+  },
+  "parts": {
+    "title": "ವಾಹನದ ಭಾಗಗಳು",
+    "pick": "ಯಾವ ಭಾಗ?",
+    "tap": "ಹಾಳಾದದ್ದನ್ನು ಒತ್ತಿ",
+    "why": "ಏಕೆ?",
+    "number": "ಹಳೆಯ ಭಾಗದ ಸಂಖ್ಯೆ",
+    "asked": "ಕೇಳಲಾಗಿದೆ",
+    "open_first": "ಈಗಾಗಲೇ ಕೇಳಲಾಗಿದೆ. {{number}} ತೆರೆಯಿರಿ",
+    "cannot_run": "ವಾಹನ ಓಡುವುದಿಲ್ಲ",
+    "sent_toast": "ಕಚೇರಿಗೆ ತಿಳಿಸಲಾಗಿದೆ.",
+    "coming": "{{courier}} {{tracking}}, {{date}} ಒಳಗೆ",
+    "arrival": "{{part}} ಕಳುಹಿಸಲಾಗಿದೆ. ಅಳವಡಿಸಿದಾಗ ಒತ್ತಿ",
+    "fit_title": "ಅಳವಡಿಸಿದಾಗ",
+    "fit_date": "ಅಳವಡಿಸಿದ ದಿನಾಂಕ",
+    "new_number": "ಹೊಸ ಭಾಗದ ಸಂಖ್ಯೆ",
+    "fit_confirm": "ಅಳವಡಿಸಲಾಗಿದೆ",
+    "fitted_toast": "ಉಳಿಸಲಾಗಿದೆ.",
+    "status": {
+      "reported": "ಕಚೇರಿಗೆ ತಿಳಿಸಲಾಗಿದೆ",
+      "approved": "ಒಪ್ಪಿಗೆ ಆಗಿದೆ",
+      "sent": "ದಾರಿಯಲ್ಲಿದೆ",
+      "fitted": "ಅಳವಡಿಸಲಾಗಿದೆ",
+      "closed": "ಮುಗಿದಿದೆ",
+      "rejected": "ಒಪ್ಪಿಗೆ ಇಲ್ಲ"
+    },
+    "problem": {
+      "no_position": "ಚಿತ್ರದಲ್ಲಿ ಭಾಗವನ್ನು ಒತ್ತಿ.",
+      "duplicate": "ಇದನ್ನು ಈಗಾಗಲೇ ಕೇಳಲಾಗಿದೆ.",
+      "reason": "ಕಾರಣ ತಿಳಿಸಿ.",
+      "number": "ಭಾಗದ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ.",
+      "odometer": "ಮೀಟರ್ ರೀಡಿಂಗ್ ಬರೆಯಿರಿ.",
+      "odometer_low": "ಇದು ವರದಿ ಮಾಡಿದಾಗಿನ ರೀಡಿಂಗ್‌ಗಿಂತ ಕಡಿಮೆ ({{last}} ಕಿ.ಮೀ).",
+      "date": "ದಿನಾಂಕ ಪರಿಶೀಲಿಸಿ.",
+      "field": "ಎಲ್ಲ ಚೌಕಗಳನ್ನು ತುಂಬಿ.",
+      "photo": "ಫೋಟೋ ತೆಗೆಯಿರಿ."
+    },
+    "done": "Done",
+    "sent_title": "Request sent",
+    "sent_body": "The office will send your part.",
+    "fitted_title": "Part fitted",
+    "fitted_body": "Thank you. The record is updated."
+  },
+  "address": {
+    "line": "Address: {{value}}",
+    "pincode": "Pincode: {{value}}",
+    "alt_phone": "Other number: {{phone}}"
+  },
+  "breakdown": {
+    "waiting_title": "Please wait.",
+    "waiting_body": "Office is sending another vehicle. Please wait. Call office.",
+    "call_office": "Call office",
+    "replaced_title": "Case given to another vehicle",
+    "replaced_body": "Case {{caseId}} is now with another vehicle. You do not need to go.",
+    "moving_again": "Vehicle moving again"
+  }
+}
