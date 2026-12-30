@@ -75,7 +75,14 @@
     "section_fleet_setup": "ଯାନ ସେଟଅପ୍",
     "section_people": "କର୍ମଚାରୀ",
     "section_setup": "ସେଟଅପ୍",
-    "section_pages": "ଏହି ବିଭାଗର ପୃଷ୍ଠା"
+    "section_pages": "ଏହି ବିଭାଗର ପୃଷ୍ଠା",
+    "section_command": "କମାଣ୍ଡ ସେଣ୍ଟର",
+    "command_overview": "ସମୀକ୍ଷା",
+    "command_vehicles": "ଯାନ",
+    "command_recordings": "ରେକର୍ଡିଂ",
+    "command_alerts": "ସତର୍କତା",
+    "command_setup": "ସେଟଅପ୍",
+    "animals": "ପଶୁ ଇତିହାସ"
   },
   "placeholder": {
     "home_title": "1962 ଜରୁରୀକାଳୀନ ପଶୁଚିକିତ୍ସା ସେବା",
@@ -88,14 +95,22 @@
     "action": "ଆରମ୍ଭ ପୃଷ୍ଠାକୁ ଯାଆନ୍ତୁ"
   },
   "roles": {
-    "super_admin": "ସୁପର ଆଡମିନ୍",
-    "admin": "ଆଡମିନ୍",
+    "farmer": "କୃଷକ ବା ପଶୁ ମାଲିକ",
     "call_agent": "କଲ୍ ସେଣ୍ଟର ଏଜେଣ୍ଟ",
-    "field_doctor": "କ୍ଷେତ୍ର ଡାକ୍ତର",
-    "department_user": "ବିଭାଗୀୟ ବ୍ୟବହାରକାରୀ",
-    "inventory_manager": "ଭଣ୍ଡାର ପରିଚାଳକ",
+    "centre_doctor": "ଟେଲି-ପଶୁଚିକିତ୍ସକ",
+    "centre_manager": "କେନ୍ଦ୍ର ପରିଚାଳକ",
+    "field_doctor": "ପଶୁଚିକିତ୍ସକ (କ୍ଷେତ୍ର)",
+    "paravet": "ପଶୁଚିକିତ୍ସା ସହାୟକ",
+    "driver": "ଚାଳକ-ସହ-ସହାୟକ",
+    "regional_coordinator": "ଆଞ୍ଚଳିକ ସମନ୍ୱୟକାରୀ",
     "grievance_officer": "ଅଭିଯୋଗ ଅଧିକାରୀ",
-    "farmer": "କୃଷକ"
+    "inventory_manager": "ଭଣ୍ଡାର ପରିଚାଳକ",
+    "finance_mis_lead": "ଅର୍ଥ ଓ ଏମଆଇଏସ୍ ମୁଖ୍ୟ",
+    "admin": "ବୈଷୟିକ / ଆଇଟି ମୁଖ୍ୟ (ଆଡମିନ୍)",
+    "agency_management": "ଏଜେନ୍ସି ପରିଚାଳନା",
+    "department_user": "ବିଭାଗ: ରାଜ୍ୟ ଓ ନିର୍ଦ୍ଦେଶାଳୟ",
+    "dept_district_block": "ବିଭାଗ: ଜିଲ୍ଲା ଓ ବ୍ଲକ୍",
+    "super_admin": "ସୁପର ଆଡମିନ୍"
   },
   "guard": {
     "no_access_title": "ଏହି ପରଦାକୁ ଆପଣଙ୍କର ପ୍ରବେଶାଧିକାର ନାହିଁ",

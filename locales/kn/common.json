@@ -38,7 +38,15 @@
     "dispatch": "ಗುರಿಯೊಳಗೆ ವಾಹನ ರವಾನೆ",
     "platformUptime": "ವ್ಯವಸ್ಥೆಯ ಲಭ್ಯತೆ",
     "gpsCompliance": "ಜಿಪಿಎಸ್ ಪಾಲನೆ",
-    "satisfaction": "ತೃಪ್ತಿ"
+    "satisfaction": "ತೃಪ್ತಿ",
+    "complaintAcknowledge": "Complaints acknowledged in time",
+    "complaintResolution": "Complaints resolved in time",
+    "callAbandoned": "ಕೈಬಿಟ್ಟ ಕರೆಗಳು",
+    "callAttended": "ಸ್ವೀಕರಿಸಿದ ಕರೆಗಳು",
+    "confirmTime": "ತುರ್ತು ಬುಕಿಂಗ್ ಸಮಯಕ್ಕೆ ದೃಢೀಕರಣ",
+    "videoConnect": "ವಿಡಿಯೋ ಸಮಾಲೋಚನೆ ಸಮಯಕ್ಕೆ ಸಂಪರ್ಕ",
+    "seatAvailability": "ಆಸನ ಲಭ್ಯತೆ",
+    "recordAccuracy": "ಚಿಕಿತ್ಸಾ ದಾಖಲೆ ನಿಖರತೆ"
   },
   "sample_data": {
     "marker": "ಮಾದರಿ ದತ್ತಾಂಶ",
@@ -55,7 +63,8 @@
       "or": "Odia",
       "hi": "Hindi"
     },
-    "forced_note": "ಈ ಪ್ರದರ್ಶನಕ್ಕೆ ಇಂಗ್ಲಿಷ್ ಆನ್ ಮಾಡಲಾಗಿದೆ."
+    "forced_note": "ಈ ಪ್ರದರ್ಶನಕ್ಕೆ ಇಂಗ್ಲಿಷ್ ಆನ್ ಮಾಡಲಾಗಿದೆ.",
+    "fallback_notice": "{{language}} is not available now. The screen is showing another language."
   },
   "actions": {
     "save": "ಉಳಿಸಿ",
@@ -185,7 +194,21 @@
     "doctor_joined_call": "Doctor joined the call",
     "agent_left_call": "Agent left the call",
     "vehicle_breakdown": "Vehicle cannot move",
-    "vehicle_moving_again": "Vehicle moving again"
+    "vehicle_moving_again": "Vehicle moving again",
+    "night_decision": "Night decision",
+    "released": "Released for dispatch",
+    "farmer_confirmed": "Farmer confirmed treatment is complete",
+    "farmer_not_complete": "Farmer says treatment is not complete",
+    "confirmation_expired": "Farmer did not answer",
+    "reopened": "Case reopened",
+    "backup_requested": "Backup requested",
+    "backup_added": "Backup unit added",
+    "backup_cancelled": "Backup request closed",
+    "rating_by_phone": "Rating given on a phone call",
+    "captured_offline": "ಫೋನ್‌ನಲ್ಲಿ {{phone}} ಕ್ಕೆ ಮಾಡಿದ್ದು, ಕಚೇರಿಗೆ {{synced}} ಕ್ಕೆ ತಲುಪಿತು",
+    "late_sync": "{{hours}} ಗಂಟೆ ನೆಟ್‌ವರ್ಕ್ ಇಲ್ಲದೆ ನಂತರ ಕಳುಹಿಸಲಾಗಿದೆ",
+    "clock_skew": "ಫೋನ್ ಗಡಿಯಾರ ತಪ್ಪಾಗಿ ಕಂಡಿತು, ಆದ್ದರಿಂದ ಕಚೇರಿ ಸಮಯ ಬಳಸಲಾಗಿದೆ",
+    "captured_offline_icon": "ನೆಟ್‌ವರ್ಕ್ ಇಲ್ಲದೆ ದಾಖಲಾಗಿದೆ"
   },
   "mobile": {
     "back": "ಹಿಂದೆ",
@@ -242,5 +265,13 @@
     "van": "Ambulance, 3D picture",
     "bike": "Bike ambulance, 3D picture",
     "turn_hint": "Drag to turn"
+  },
+  "export": {
+    "not_recorded": "The download could not be recorded, so it was not started. Try again."
+  },
+  "area": {
+    "urban": "ನಗರ",
+    "rural": "ಗ್ರಾಮೀಣ",
+    "remote": "ದೂರದ"
   }
 }

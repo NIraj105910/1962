@@ -1,3 +1,60 @@
 {
-  "_review": "draft-machine-translation"
+  "_review": "draft-machine-translation",
+  "roster": {
+    "target": "Target {{percent}}%"
+  },
+  "place": {
+    "at_base": "At base",
+    "from_base": "{{distance}} m from base",
+    "far": "Far from base ({{distance}} km)",
+    "none": "No place recorded",
+    "source_phone": "From the phone",
+    "source_vehicle": "From the vehicle position",
+    "approx": "approx.",
+    "map_note": "The line runs from the base of the unit to where the check-in happened."
+  },
+  "flag": {
+    "far_from_base": "Far from base",
+    "no_place": "No place"
+  },
+  "filter": {
+    "flag_far_from_base": "Far from base",
+    "flag_no_place": "No place"
+  },
+  "daily": {
+    "col_place": "Place",
+    "place_out": "Out:",
+    "exceptions": "Exceptions"
+  },
+  "seatplan": {
+    "title": "ಆಸನ ಯೋಜನೆ",
+    "plan": "ಯೋಜನೆ",
+    "rostered": "ರೋಸ್ಟರ್‌ನಲ್ಲಿ",
+    "present": "ಹಾಜರು",
+    "peak": "ಗರಿಷ್ಠ ಬಳಕೆ",
+    "edit": "ಆಸನ ಯೋಜನೆ ಬದಲಿಸಿ",
+    "old_plan": "ಈ ದಿನ ಹಿಂದಿನ ಆಸನ ಯೋಜನೆ ಇದೆ",
+    "hint": "ಈ ತಿಂಗಳು ಉತ್ತರ ಸಮಯದ ಗುರಿ ತಲುಪಿಲ್ಲ: ಹೆಚ್ಚು ಆಸನಗಳನ್ನು ಪರಿಗಣಿಸಿ ({{shift}} ನಲ್ಲಿ ಯೋಜನೆಯ ಶೇ {{percent}} ಗರಿಷ್ಠ ಬಳಕೆ)."
+  },
+  "cover": {
+    "view": "ನೋಟ",
+    "by_shift": "ಪಾಳಿಯ ಪ್ರಕಾರ",
+    "by_hours": "24 ಗಂಟೆ",
+    "title": "24 ಗಂಟೆಗಳ ವ್ಯಾಪ್ತಿ",
+    "hour": "ಗಂಟೆ",
+    "col_cover": "ಯೋಜನೆಗೆ ಹೋಲಿಸಿ ಭರ್ತಿ ಆಸನಗಳು",
+    "col_shifts": "ಪಾಳಿಗಳು",
+    "hour_full": "ಪೂರ್ಣ",
+    "hour_short": "ಕಡಿಮೆ",
+    "hour_gap": "ಖಾಲಿ",
+    "planned": "ಯೋಜಿತ",
+    "extra": "ಹೆಚ್ಚುವರಿ",
+    "of": "{{plan}} ರಲ್ಲಿ {{staffed}}",
+    "gaps_title": "ಖಾಲಿ ಗಂಟೆಗಳು",
+    "no_gaps": "ಇಂದು ಖಾಲಿ ಗಂಟೆ ಇಲ್ಲ",
+    "gap_line": "{{plan}} ರಲ್ಲಿ {{staffed}} ಆಸನ (ಶೇ {{percent}})",
+    "min_note": "ಯೋಜನೆಯ ಶೇ {{percent}} ಕ್ಕಿಂತ ಕಡಿಮೆ ಇರುವ ಗಂಟೆ \"ಖಾಲಿ\".",
+    "print": "ಮುದ್ರಿಸಿ",
+    "heat_title": "ಮುಂದಿನ {{days}} ದಿನಗಳು"
+  }
 }

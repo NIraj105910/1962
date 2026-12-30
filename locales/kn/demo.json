@@ -1,3 +1,23 @@
 {
-  "_review": "draft-machine-translation"
+  "_review": "draft-machine-translation",
+  "launcher": {
+    "persona_department_user": "Reviews service levels, complaints, availability and reports; watches the operations dashboard and payments (view only)."
+  },
+  "sim": {
+    "force_payment_result": "Next online payment result",
+    "force_payment_auto": "Automatic",
+    "force_payment_success": "Success",
+    "force_payment_failed": "Failed",
+    "force_payment_pending": "Pending",
+    "force_payment_help": "Applies to the next sample online payment only.",
+    "call_dialled_label": "ಡಯಲ್ ಮಾಡಿದ ಸಂಖ್ಯೆ",
+    "call_dialled_random": "ಯಾದೃಚ್ಛಿಕ (ಹೆಚ್ಚಾಗಿ ಮುಖ್ಯ)",
+    "call_via_ivr": "IVR ಕೀಪ್ಯಾಡ್ ಮೂಲಕ",
+    "ivr_sent": "ಕರೆ IVR ಮೂಲಕ ಸರದಿಗೆ ಬಂದಿತು",
+    "ivr_hung_up": "ಕರೆ ಮಾಡಿದವರು IVR ಒಳಗೆ ಕರೆ ಕಡಿತಗೊಳಿಸಿದರು (ಕೈಬಿಟ್ಟ)"
+  },
+  "presenter_code": {
+    "label": "ಸಿಬ್ಬಂದಿ ಡೆಮೊ ಕೋಡ್",
+    "help": "ಸಿಬ್ಬಂದಿ ಡೆಮೊ ಲಿಂಕ್ ಅಥವಾ ಡೆಮೊ ಸೈನ್-ಇನ್ ಬಟನ್ ಕೇಳಿದಾಗ ಈ ಕೋಡ್ ಬರೆಯಿರಿ. ಪ್ರಸ್ತುತಪಡಿಸುವವರಿಗೆ ಮಾತ್ರ ಕಾಣುತ್ತದೆ."
+  }
 }

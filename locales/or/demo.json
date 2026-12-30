@@ -1,3 +1,23 @@
 {
-  "_review": "draft-machine-translation"
+  "_review": "draft-machine-translation",
+  "launcher": {
+    "persona_department_user": "Reviews service levels, complaints, availability and reports; watches the operations dashboard and payments (view only)."
+  },
+  "sim": {
+    "force_payment_result": "Next online payment result",
+    "force_payment_auto": "Automatic",
+    "force_payment_success": "Success",
+    "force_payment_failed": "Failed",
+    "force_payment_pending": "Pending",
+    "force_payment_help": "Applies to the next sample online payment only.",
+    "call_dialled_label": "ଡାଏଲ୍ ହୋଇଥିବା ନମ୍ବର",
+    "call_dialled_random": "ଯାଦୃଚ୍ଛିକ (ପ୍ରାୟତଃ ମୁଖ୍ୟ)",
+    "call_via_ivr": "IVR କିପ୍ୟାଡ୍ ଦ୍ୱାରା",
+    "ivr_sent": "କଲ୍ IVR ଦ୍ୱାରା ଧାଡ଼ିରେ ପହଞ୍ଚିଲା",
+    "ivr_hung_up": "କଲ୍ କରିଥିବା ବ୍ୟକ୍ତି IVR ଭିତରେ ଫୋନ୍ ରଖିଲେ (ପରିତ୍ୟକ୍ତ)"
+  },
+  "presenter_code": {
+    "label": "କ୍ରୁ ଡେମୋ କୋଡ୍",
+    "help": "କ୍ରୁ ଡେମୋ ଲିଙ୍କ୍ କିମ୍ବା ଡେମୋ ସାଇନ୍-ଇନ୍ ବଟନ୍ ମାଗିଲେ ଏହି କୋଡ୍ ଲେଖନ୍ତୁ। କେବଳ ପ୍ରଦର୍ଶକ ଦେଖନ୍ତି।"
+  }
 }

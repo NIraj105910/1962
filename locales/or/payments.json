@@ -1,3 +1,70 @@
 {
-  "_review": "draft-machine-translation"
+  "_review": "draft-machine-translation",
+  "view_only_note": "View only: you can see payments and receipts, but not change them.",
+  "masked_phone_hint": "Phone numbers show the last four digits only.",
+  "receipt": {
+    "col_item": "Item",
+    "col_qty": "Qty",
+    "col_amount": "Amount (₹)",
+    "total": "Total",
+    "line_visit": "Veterinary visit, {{species}} ({{category}})",
+    "line_visit_plain": "Veterinary visit",
+    "line_free_stray": "Veterinary visit, free for stray animals",
+    "line_discount": "Discount",
+    "line_subscription_used": "Subscription visit used ({{left}} left)",
+    "line_subscription_used_plain": "Subscription visit used",
+    "line_medicine_included": "{{name}} {{quantity}} {{unit}}, included",
+    "line_plan": "Subscription plan, {{visits}} visits in {{months}} months",
+    "valid_between": "Valid {{from}} to {{to}}",
+    "paid_later_note": "Paid later, on {{date}}.",
+    "cash_note": "Paid in cash to the team.",
+    "lines_unchecked": "The lines could not be checked against the amount paid.",
+    "plan_service": "Subscription plan"
+  },
+  "status": {
+    "pending_age": "Pending {{minutes}} min",
+    "failed_upi": "Failed (UPI)",
+    "failed_card": "Failed (card)",
+    "failed_wallet": "Failed (wallet)"
+  },
+  "headline": {
+    "pending": "Pending"
+  },
+  "recon": {
+    "not_settled_title": "Not settled",
+    "not_settled_none": "No pending online payments.",
+    "not_settled": "Not settled for {{minutes}} min"
+  },
+  "tab": {
+    "statement": "ରାଜସ୍ୱ ବିବରଣୀ"
+  },
+  "statement": {
+    "title": "{{month}} ର ରାଜସ୍ୱ ବିବରଣୀ",
+    "month": "ମାସ",
+    "district": "ଜିଲ୍ଲା",
+    "all_districts": "ସମସ୍ତ ଜିଲ୍ଲା",
+    "print": "ପ୍ରିଣ୍ଟ",
+    "finalised_on": "ଅନ୍ତିମ ହେଲା {{date}}",
+    "draft": "ଅନ୍ତିମ ହୋଇନି",
+    "no_collections": "ଏହି ମାସରେ କୌଣସି ସଂଗ୍ରହ ନାହିଁ।",
+    "by_method": "କୃଷକଙ୍କଠାରୁ ସଂଗ୍ରହ, ପଦ୍ଧତି ଅନୁସାରେ",
+    "by_kind": "ଶୁଳ୍କ ପ୍ରକାର ଅନୁସାରେ",
+    "by_district": "ଜିଲ୍ଲା ଅନୁସାରେ",
+    "method_card": "କାର୍ଡ",
+    "method_wallet": "ୱାଲେଟ୍",
+    "method_cash": "ନଗଦ",
+    "method_deferred_later": "ବାକି ପରେ ଆଦାୟ",
+    "kind_visit": "ଭ୍ରମଣ ଶୁଳ୍କ",
+    "kind_subscription": "ବିକ୍ରି ସଦସ୍ୟତା ଯୋଜନା",
+    "collected": "କୃଷକଙ୍କଠାରୁ ସଂଗ୍ରହ",
+    "refunds": "ଫେରସ୍ତ ଓ ଛାଡ",
+    "net": "ନିଟ୍ ସଂଗ୍ରହ",
+    "owed": "ବାକି ଅଛି",
+    "netting": "ଏଜେନ୍ସି ଇନଭଏସ୍ ସମନ୍ୱୟ",
+    "invoice_amount": "ମାସର ଏଜେନ୍ସି ଇନଭଏସ୍ ରାଶି",
+    "payable": "ଏଜେନ୍ସିକୁ ଦେୟ ରାଶି",
+    "save_invoice": "ଇନଭଏସ୍ ସଞ୍ଚୟ କରନ୍ତୁ",
+    "finalise": "ବିବରଣୀ ଅନ୍ତିମ କରନ୍ତୁ",
+    "reopen": "ପୁନଃ ଖୋଲନ୍ତୁ"
+  }
 }

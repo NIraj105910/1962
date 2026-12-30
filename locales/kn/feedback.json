@@ -20,7 +20,8 @@
     "question": "ದೂರು ನೀಡಬೇಕೇ?",
     "body": "ಒಬ್ಬರು ಇದನ್ನು ನೋಡುತ್ತಾರೆ.",
     "yes": "ಹೌದು, ದೂರು ನೀಡಿ",
-    "no": "ಬೇಡ"
+    "no": "ಬೇಡ",
+    "already_open": "Your complaint {{ticketNo}} is already open"
   },
   "thanks": {
     "title": "ಧನ್ಯವಾದ.",

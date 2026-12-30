@@ -136,7 +136,9 @@
     "districtId": "District",
     "subDistrictId": "Sub-district",
     "type": "Type",
-    "contactPerson": "Contact person"
+    "contactPerson": "Contact person",
+    "areaType": "Area type",
+    "region": "Region"
   },
   "option": {
     "auto_status": {
@@ -166,6 +168,11 @@
       "veterinary_dispensary": "Veterinary dispensary",
       "polyclinic": "Polyclinic",
       "other": "Other"
+    },
+    "area_types": {
+      "urban": "Urban",
+      "rural": "Rural",
+      "remote": "Remote"
     }
   },
   "call_types": {

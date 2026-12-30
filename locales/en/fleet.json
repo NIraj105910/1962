@@ -641,7 +641,8 @@
       "uptime": "Uptime by cause",
       "manpower": "Manpower",
       "bills": "Bills register",
-      "alerts": "Alerts sent"
+      "alerts": "Alerts sent",
+      "stops": "Idle and stoppage"
     },
     "run": {
       "odometer": "Odometer km",
@@ -770,5 +771,40 @@
         "evs_dashboard_view_ops": "see the operations dashboard"
       }
     }
+  },
+  "stops": {
+    "on_road": "On the road",
+    "ign_unknown": "Not reported",
+    "ign_on": "Engine on",
+    "ign_off": "Engine off",
+    "col_place": "Place",
+    "col_start": "From",
+    "col_end": "To",
+    "col_minutes": "Minutes",
+    "col_kind": "Kind",
+    "col_case": "Case",
+    "col_ignition": "Engine",
+    "kind_idle": "Idle",
+    "kind_stopped": "Stopped",
+    "at_case": "At a case",
+    "sample_visit": "Sample visit",
+    "summary_count": "Stops",
+    "summary_stopped": "Stopped (min)",
+    "summary_idle": "Idle (min)",
+    "summary_longest": "Longest (min)",
+    "summary_title": "By vehicle and day",
+    "list_title": "Each stop",
+    "card_count": "Stops",
+    "card_stopped": "Minutes stopped",
+    "card_idle": "Minutes idle",
+    "card_longest": "Longest stop (min)",
+    "note": "A stop is a vehicle that stayed within {{metres}} m for {{minutes}} minutes or more. Time at base is not listed. Positions of older days are sample data.",
+    "note_no_ignition": "A stop is a vehicle that stayed within {{metres}} m for {{minutes}} minutes or more. This device does not report the engine, so idle time is not shown. Positions of older days are sample data.",
+    "no_data": "{{count}} vehicles have no position readings in this period.",
+    "empty": "No stops in this period.",
+    "min_minutes": "Shortest stop to list",
+    "minutes_value": "{{count}} minutes",
+    "include_case_stops": "Include stops at a case",
+    "print": "Print"
   }
 }

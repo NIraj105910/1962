@@ -1,3 +1,13 @@
 {
-  "_review": "draft-machine-translation"
+  "_review": "draft-machine-translation",
+  "field": {
+    "areaType": "ಪ್ರದೇಶದ ಪ್ರಕಾರ"
+  },
+  "option": {
+    "area_types": {
+      "urban": "ನಗರ",
+      "rural": "ಗ್ರಾಮೀಣ",
+      "remote": "ದೂರದ"
+    }
+  }
 }

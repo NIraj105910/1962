@@ -1,3 +1,43 @@
 {
-  "_review": "draft-machine-translation"
+  "_review": "draft-machine-translation",
+  "stops": {
+    "on_road": "सड़क पर",
+    "ign_unknown": "रिपोर्ट नहीं",
+    "ign_on": "इंजन चालू",
+    "ign_off": "इंजन बंद",
+    "col_place": "स्थान",
+    "col_start": "से",
+    "col_end": "तक",
+    "col_minutes": "मिनट",
+    "col_kind": "प्रकार",
+    "col_case": "केस",
+    "col_ignition": "इंजन",
+    "kind_idle": "निष्क्रिय",
+    "kind_stopped": "रुका हुआ",
+    "at_case": "केस पर",
+    "sample_visit": "नमूना दौरा",
+    "summary_count": "रुकाव",
+    "summary_stopped": "रुका (मिनट)",
+    "summary_idle": "निष्क्रिय (मिनट)",
+    "summary_longest": "सबसे लंबा (मिनट)",
+    "summary_title": "वाहन और दिन के अनुसार",
+    "list_title": "हर रुकाव",
+    "card_count": "रुकाव",
+    "card_stopped": "रुकने के मिनट",
+    "card_idle": "निष्क्रिय मिनट",
+    "card_longest": "सबसे लंबा रुकाव (मिनट)",
+    "note": "रुकाव वह है जब वाहन {{metres}} मी के भीतर {{minutes}} मिनट या अधिक रहा। बेस पर समय नहीं गिना जाता। पुराने दिनों की स्थितियाँ नमूना डेटा हैं।",
+    "note_no_ignition": "रुकाव वह है जब वाहन {{metres}} मी के भीतर {{minutes}} मिनट या अधिक रहा। यह उपकरण इंजन की स्थिति नहीं बताता, इसलिए निष्क्रिय समय नहीं दिखता। पुराने दिनों की स्थितियाँ नमूना डेटा हैं।",
+    "no_data": "{{count}} वाहनों की इस अवधि में कोई स्थिति नहीं मिली।",
+    "empty": "इस अवधि में कोई रुकाव नहीं।",
+    "min_minutes": "सूची में कम से कम रुकाव",
+    "minutes_value": "{{count}} मिनट",
+    "include_case_stops": "केस पर रुकाव शामिल करें",
+    "print": "प्रिंट"
+  },
+  "rep": {
+    "tab": {
+      "stops": "निष्क्रिय और रुकाव"
+    }
+  }
 }

@@ -1,3 +1,60 @@
 {
-  "_review": "draft-machine-translation"
+  "_review": "draft-machine-translation",
+  "roster": {
+    "target": "Target {{percent}}%"
+  },
+  "place": {
+    "at_base": "At base",
+    "from_base": "{{distance}} m from base",
+    "far": "Far from base ({{distance}} km)",
+    "none": "No place recorded",
+    "source_phone": "From the phone",
+    "source_vehicle": "From the vehicle position",
+    "approx": "approx.",
+    "map_note": "The line runs from the base of the unit to where the check-in happened."
+  },
+  "flag": {
+    "far_from_base": "Far from base",
+    "no_place": "No place"
+  },
+  "filter": {
+    "flag_far_from_base": "Far from base",
+    "flag_no_place": "No place"
+  },
+  "daily": {
+    "col_place": "Place",
+    "place_out": "Out:",
+    "exceptions": "Exceptions"
+  },
+  "seatplan": {
+    "title": "सीट योजना",
+    "plan": "योजना",
+    "rostered": "रोस्टर में",
+    "present": "उपस्थित",
+    "peak": "अधिकतम उपयोग",
+    "edit": "सीट योजना बदलें",
+    "old_plan": "इस दिन की पुरानी सीट योजना है",
+    "hint": "इस महीने उत्तर-समय लक्ष्य पूरा नहीं हुआ: अधिक सीटों पर विचार करें ({{shift}} में योजना का {{percent}} प्रतिशत अधिकतम उपयोग)।"
+  },
+  "cover": {
+    "view": "दृश्य",
+    "by_shift": "शिफ्ट के अनुसार",
+    "by_hours": "24 घंटे",
+    "title": "24 घंटे की कवरेज",
+    "hour": "घंटा",
+    "col_cover": "योजना के मुकाबले भरी सीटें",
+    "col_shifts": "शिफ्ट",
+    "hour_full": "पूर्ण",
+    "hour_short": "कम",
+    "hour_gap": "खाली",
+    "planned": "योजित",
+    "extra": "अतिरिक्त",
+    "of": "{{plan}} में से {{staffed}}",
+    "gaps_title": "खाली घंटे",
+    "no_gaps": "आज कोई खाली घंटा नहीं",
+    "gap_line": "{{plan}} में से {{staffed}} सीटें ({{percent}} प्रतिशत)",
+    "min_note": "योजना के {{percent}} प्रतिशत से कम घंटा \"खाली\" है।",
+    "print": "प्रिंट",
+    "heat_title": "अगले {{days}} दिन"
+  }
 }

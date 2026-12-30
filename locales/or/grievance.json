@@ -1,3 +1,149 @@
 {
-  "_review": "draft-machine-translation"
+  "_review": "draft-machine-translation",
+  "tag": {
+    "auto_raised": "Auto-raised"
+  },
+  "desc": {
+    "low_rating": "Low rating {{rating}} of 5 given after the visit"
+  },
+  "timer": {
+    "ack_left": "Acknowledge: {{duration}} left",
+    "ack_overdue": "Acknowledge: overdue by {{duration}}",
+    "acked_on": "Acknowledged on {{date}} by {{name}}",
+    "resolve_left": "Resolve: {{duration}} left",
+    "resolve_overdue": "Resolve: overdue by {{duration}}",
+    "resolved_on": "Resolved on {{date}}",
+    "resolved_late": "Resolved late, on {{date}}",
+    "due_soon": "Due soon",
+    "overdue": "Overdue",
+    "escalated": "Escalated to administrator",
+    "reopened_on": "Reopened on {{date}}",
+    "dur_days": "{{days}} d {{hours}} h",
+    "dur_hours": "{{hours}} h {{minutes}} min",
+    "done_on_time": "Done in time",
+    "done_late": "Done late"
+  },
+  "action": {
+    "acknowledge": "Acknowledge"
+  },
+  "toast": {
+    "acknowledged": "Complaint acknowledged.",
+    "case_linked": "Case linked to this complaint."
+  },
+  "filter": {
+    "label": "Show",
+    "all": "All",
+    "to_acknowledge": "To acknowledge",
+    "due_soon": "Due soon",
+    "overdue": "Overdue",
+    "resolved": "Resolved"
+  },
+  "strip": {
+    "to_acknowledge": "To acknowledge",
+    "due_soon": "Due soon",
+    "overdue": "Overdue"
+  },
+  "banner": {
+    "overdue": "Complaint {{ticketNo}} is overdue",
+    "more": "and {{count}} more overdue"
+  },
+  "event": {
+    "acknowledged": "Acknowledged",
+    "reminder_sent": "Reminder sent to the officer",
+    "escalated": "Escalated to administrator"
+  },
+  "queue": {
+    "col_ack_by": "Acknowledge by",
+    "col_resolve_by": "Resolve by"
+  },
+  "detail": {
+    "case_not_found": "Case not found",
+    "no_phone": "No phone on the case"
+  },
+  "card": {
+    "title": "Complaints",
+    "open": "Open the complaints desk"
+  },
+  "evidence": {
+    "title": "Evidence",
+    "timeline": "Case timeline",
+    "recordings": "Call recordings",
+    "trail": "Trip trail",
+    "no_case": "No case is linked to this complaint. Evidence needs a case.",
+    "case_number": "Case number",
+    "add_case": "Add case number",
+    "no_calls": "No calls are recorded for this case.",
+    "no_recording": "No recording kept for this call",
+    "not_kept": "No recording kept for this call",
+    "live": "This call is still going on.",
+    "removed": "Recording removed after {{days}} days",
+    "kind_call": "Call",
+    "kind_video": "Video consultation",
+    "kind_follow_up": "Follow-up call",
+    "play": "Play",
+    "pause": "Pause",
+    "restart": "Back to start",
+    "speed": "Replay speed",
+    "speed_value": "{{n}}x",
+    "scrub": "Move through the trip",
+    "summary": "Distance {{km}} km, time on road {{minutes}} min, stops {{stops}}",
+    "stops": "Stops longer than {{minutes}} min",
+    "stops_none": "No stop on the way.",
+    "stop_line": "Stopped {{minutes}} min",
+    "gap_line": "No position received for {{minutes}} min",
+    "legend_vehicle": "Vehicle {{registration}}",
+    "marker_assigned": "Assigned",
+    "marker_start": "Trip started",
+    "marker_arrival": "Arrived",
+    "marker_closure": "Closed",
+    "no_trip": "No vehicle trip is recorded for this case.",
+    "trail_removed": "The trail was removed after {{days}} days.",
+    "worked_out_note": "Sample data: this route is worked out from the times of the case, not from readings the vehicle sent.",
+    "load_error": "The evidence could not be loaded."
+  },
+  "failed": {
+    "case_not_found": "No case has that number.",
+    "nothing_queued": "No call is waiting to be run."
+  },
+  "tab": {
+    "ivr": "IVR calls"
+  },
+  "ivr": {
+    "tab": "IVR calls",
+    "col_phone": "Phone",
+    "col_language": "Language",
+    "col_attempts": "Attempts",
+    "col_status": "Status",
+    "col_next": "Next call",
+    "col_rating": "Rating",
+    "col_note": "Note",
+    "language_en": "English",
+    "language_hi": "Hindi",
+    "language_kn": "Kannada",
+    "language_or": "Odia",
+    "status_queued": "Queued",
+    "status_ringing": "Ringing",
+    "status_answered": "On the call",
+    "status_rated": "Rated",
+    "status_no_answer": "No answer",
+    "status_gave_up": "Gave up",
+    "status_skipped": "Skipped",
+    "status_declined": "Declined",
+    "skip_rated_by_sms": "Rated by text link first",
+    "skip_cancelled": "Cancelled",
+    "skip_no_phone": "No phone number",
+    "simulated": "Simulated call",
+    "simulated_note": "These calls are simulated in the demo. No real phone rings.",
+    "strip": "{{queued}} queued · {{rated}} rated · {{noAnswer}} no answer · {{gaveUp}} gave up",
+    "count_queued": "Queued",
+    "count_rated": "Rated",
+    "count_no_answer": "No answer",
+    "count_gave_up": "Gave up",
+    "run_now": "Run IVR now",
+    "run_toast": "The farmer phone is ringing.",
+    "empty": "No IVR calls yet."
+  },
+  "feedback": {
+    "by_channel": "By channel: {{list}}"
+  }
 }

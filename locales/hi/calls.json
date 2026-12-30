@@ -28,7 +28,9 @@
       "agent": "Agent",
       "disposition": "Disposition",
       "remark": "Remark",
-      "case": "Case"
+      "case": "Case",
+      "dialled": "डायल किया गया नंबर",
+      "ivr": "IVR चयन"
     },
     "campaign": {
       "helpline": "Helpline",
@@ -55,5 +57,56 @@
       "handling": "Average handling time",
       "to_assign": "Call to assign (min)"
     }
+  },
+  "backup": {
+    "title": "{{count}} crew asked for backup",
+    "line": "{{vehicle}} · case {{caseId}} · {{place}} · needs {{count}} more unit(s) · {{reason}}",
+    "waiting": "Waiting {{minutes}} min",
+    "overdue": "Waiting {{minutes}} min, over the {{limit}} min target",
+    "add_unit": "Add unit",
+    "open_case": "Open case",
+    "more": "And {{count}} more",
+    "needs_unit": "Crew needs another unit",
+    "reason_more_animals": "more animals",
+    "reason_need_doctor": "needs a doctor",
+    "reason_bigger_vehicle": "needs a bigger vehicle",
+    "reason_dangerous": "unsafe place",
+    "reason_other": "other"
+  },
+  "list": {
+    "col_dialled": "डायल किया गया नंबर",
+    "col_ivr": "IVR चयन",
+    "tag_unmapped": "अमैप्ड नंबर",
+    "filter_dialled": "डायल किया गया नंबर",
+    "filter_dialled_all": "कोई भी नंबर",
+    "filter_ivr": "IVR चयन",
+    "filter_ivr_all": "कोई भी IVR चयन",
+    "ivr_left": "IVR में छोड़ा: {{step}}",
+    "ivr_step_language": "भाषा चरण",
+    "ivr_step_menu": "मुख्य मेन्यू",
+    "ivr_choice": "{{choice}}, {{language}}",
+    "ivr_none": "उपयोग नहीं",
+    "outcome_abandoned_ivr": "IVR में छोड़ी गई"
+  },
+  "ivr": {
+    "choice": {
+      "none": "IVR का उपयोग नहीं किया",
+      "abandoned": "IVR में छोड़ा",
+      "timeout": "कोई कुंजी नहीं दबाई (एजेंट को भेजा)",
+      "emergency_queue": "आपातकाल",
+      "advice_queue": "सलाह",
+      "grievance_line": "शिकायत या प्रतिक्रिया",
+      "agent": "एजेंट"
+    },
+    "language": {
+      "en": "अंग्रेज़ी",
+      "hi": "हिंदी",
+      "kn": "कन्नड़",
+      "or": "ओड़िया"
+    }
+  },
+  "incoming": {
+    "dialled": "डायल किया: {{number}}",
+    "ivr": "IVR: {{choice}}, भाषा {{language}}"
   }
 }

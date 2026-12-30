@@ -5,7 +5,8 @@
     "grid": "Hour by hour",
     "vehicles": "Vehicle-wise",
     "register": "Case register",
-    "unavailed": "Un-availed cases"
+    "unavailed": "Un-availed cases",
+    "audit": "ದಾಖಲೆ ಆಡಿಟ್"
   },
   "mis": {
     "note": "Days older than the case rows come from daily totals; unattended, outgoing, mortality and feedback calls on those days are simulated. With a district chosen, calls without a case are left out.",
@@ -115,5 +116,64 @@
       "male": "Male",
       "female": "Female"
     }
+  },
+  "pack": {
+    "section_complaints": "Complaints",
+    "col": {
+      "measure": "Measure",
+      "value": "Value",
+      "target": "Target",
+      "result": "Result"
+    },
+    "met": "Met",
+    "not_met": "Not met",
+    "not_applicable": "Not applicable",
+    "complaints_raised": "Complaints raised",
+    "complaints_ack_in_time": "Acknowledged in time",
+    "complaints_resolve_in_time": "Resolved in time",
+    "complaints_resolved_late": "Resolved late",
+    "complaints_still_open": "Still open",
+    "complaints_overdue_now": "Overdue now",
+    "complaints_median_ack": "Median hours to acknowledge",
+    "complaints_median_resolve": "Median days to resolve",
+    "section_indicators": "ಸೇವಾ-ಮಟ್ಟ ಸೂಚಕಗಳು",
+    "indicator_callAbandoned": "ಕೈಬಿಟ್ಟ ಕರೆಗಳು",
+    "indicator_callAttended": "ಸ್ವೀಕರಿಸಿದ ಕರೆಗಳು",
+    "indicator_confirmTime": "ತುರ್ತು ಬುಕಿಂಗ್ ಸಮಯಕ್ಕೆ ದೃಢೀಕರಣ",
+    "indicator_videoConnect": "ವಿಡಿಯೋ ಸಮಾಲೋಚನೆ ಸಮಯಕ್ಕೆ ಸಂಪರ್ಕ",
+    "indicator_seatAvailability": "ಆಸನ ಲಭ್ಯತೆ",
+    "indicator_recordAccuracy": "ಚಿಕಿತ್ಸಾ ದಾಖಲೆ ನಿಖರತೆ"
+  },
+  "audit": {
+    "col_case": "ಪ್ರಕರಣ",
+    "col_record": "ಚಿಕಿತ್ಸಾ ದಾಖಲೆ",
+    "col_status": "ಸ್ಥಿತಿ",
+    "sample_record": "ಮಾದರಿ ದಾಖಲೆ",
+    "medicines": "{{count}} ಔಷಧಗಳು",
+    "photos": "{{count}} ಫೋಟೋಗಳು",
+    "status_pending": "ಪರಿಶೀಲಿಸಿಲ್ಲ",
+    "status_correct": "ಸರಿ",
+    "status_incorrect": "ಸರಿಯಲ್ಲ",
+    "cannot_own": "ಈ ಪ್ರಕರಣವನ್ನು ನೀವು ನಿರ್ವಹಿಸಿದ್ದೀರಿ, ಆದ್ದರಿಂದ ಬೇರೆ ಪರಿಶೀಲಕರು ಪರಿಶೀಲಿಸಬೇಕು.",
+    "mark_correct": "ಸರಿ ಎಂದು ಗುರುತಿಸಿ",
+    "mark_incorrect": "ಸರಿಯಲ್ಲ ಎಂದು ಗುರುತಿಸಿ",
+    "month": "ತಿಂಗಳು",
+    "closed": "ತಿಂಗಳು ಮುಚ್ಚಲಾಗಿದೆ",
+    "closed_toast": "ತಿಂಗಳು ಮುಚ್ಚಲಾಗಿದೆ. ನಿಖರತೆ ಅಂಕಿ ಅಂತಿಮ.",
+    "close_month": "ತಿಂಗಳು ಮುಚ್ಚಿ",
+    "sample_line": "ಮಾದರಿ: ತಿಂಗಳಲ್ಲಿ ಮುಚ್ಚಿದ ಪ್ರಕರಣಗಳ {{percent}}%.",
+    "sum_sampled": "ಮಾದರಿಯಲ್ಲಿ",
+    "sum_checked": "ಪರಿಶೀಲಿಸಿದ",
+    "sum_correct": "ಸರಿ",
+    "sum_incorrect": "ಸರಿಯಲ್ಲ",
+    "sum_accuracy": "ನಿಖರತೆ",
+    "empty": "ಈ ತಿಂಗಳು ಮಾದರಿಗೆ ಮುಚ್ಚಿದ ಪ್ರಕರಣಗಳಿಲ್ಲ.",
+    "draw_again": "ಮಾದರಿಯನ್ನು ಮತ್ತೆ ಆರಿಸಿ",
+    "cancel": "ರದ್ದುಮಾಡಿ",
+    "save_mark": "ಗುರುತು ಉಳಿಸಿ",
+    "reasons_label": "ಕಾರಣಗಳು",
+    "note_label": "ಟಿಪ್ಪಣಿ",
+    "error_reason": "ಕನಿಷ್ಠ ಒಂದು ಕಾರಣ ಆರಿಸಿ.",
+    "error_note": "ಚಿಕ್ಕ ಟಿಪ್ಪಣಿ ಸೇರಿಸಿ."
   }
 }

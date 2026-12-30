@@ -1,3 +1,60 @@
 {
-  "_review": "draft-machine-translation"
+  "_review": "draft-machine-translation",
+  "roster": {
+    "target": "Target {{percent}}%"
+  },
+  "place": {
+    "at_base": "At base",
+    "from_base": "{{distance}} m from base",
+    "far": "Far from base ({{distance}} km)",
+    "none": "No place recorded",
+    "source_phone": "From the phone",
+    "source_vehicle": "From the vehicle position",
+    "approx": "approx.",
+    "map_note": "The line runs from the base of the unit to where the check-in happened."
+  },
+  "flag": {
+    "far_from_base": "Far from base",
+    "no_place": "No place"
+  },
+  "filter": {
+    "flag_far_from_base": "Far from base",
+    "flag_no_place": "No place"
+  },
+  "daily": {
+    "col_place": "Place",
+    "place_out": "Out:",
+    "exceptions": "Exceptions"
+  },
+  "seatplan": {
+    "title": "ଆସନ ଯୋଜନା",
+    "plan": "ଯୋଜନା",
+    "rostered": "ରୋଷ୍ଟରରେ",
+    "present": "ଉପସ୍ଥିତ",
+    "peak": "ସର୍ବାଧିକ ବ୍ୟବହାର",
+    "edit": "ଆସନ ଯୋଜନା ବଦଳାନ୍ତୁ",
+    "old_plan": "ଏହି ଦିନ ପୂର୍ବ ଆସନ ଯୋଜନା ରହିଛି",
+    "hint": "ଏହି ମାସ ଉତ୍ତର-ସମୟ ଲକ୍ଷ୍ୟ ପୂରଣ ହୋଇନି: ଅଧିକ ଆସନ ବିଚାର କରନ୍ତୁ ({{shift}} ରେ ଯୋଜନାର {{percent}} ପ୍ରତିଶତ ସର୍ବାଧିକ ବ୍ୟବହାର)।"
+  },
+  "cover": {
+    "view": "ଦୃଶ୍ୟ",
+    "by_shift": "ପାଳି ଅନୁସାରେ",
+    "by_hours": "24 ଘଣ୍ଟା",
+    "title": "24 ଘଣ୍ଟା କଭର୍",
+    "hour": "ଘଣ୍ଟା",
+    "col_cover": "ଯୋଜନା ତୁଳନାରେ ଭରା ଆସନ",
+    "col_shifts": "ପାଳିଗୁଡ଼ିକ",
+    "hour_full": "ପୂର୍ଣ୍ଣ",
+    "hour_short": "କମ୍",
+    "hour_gap": "ଖାଲି",
+    "planned": "ଯୋଜିତ",
+    "extra": "ଅତିରିକ୍ତ",
+    "of": "{{plan}} ମଧ୍ୟରୁ {{staffed}}",
+    "gaps_title": "ଖାଲି ଘଣ୍ଟା",
+    "no_gaps": "ଆଜି କୌଣସି ଖାଲି ଘଣ୍ଟା ନାହିଁ",
+    "gap_line": "{{plan}} ମଧ୍ୟରୁ {{staffed}} ଆସନ ({{percent}} ପ୍ରତିଶତ)",
+    "min_note": "ଯୋଜନାର {{percent}} ପ୍ରତିଶତରୁ କମ୍ ଘଣ୍ଟା \"ଖାଲି\"।",
+    "print": "ପ୍ରିଣ୍ଟ",
+    "heat_title": "ପରବର୍ତ୍ତୀ {{days}} ଦିନ"
+  }
 }

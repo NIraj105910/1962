@@ -75,7 +75,14 @@
     "section_fleet_setup": "ವಾಹನ ಪಡೆ ಸೆಟಪ್",
     "section_people": "ಸಿಬ್ಬಂದಿ",
     "section_setup": "ಸೆಟಪ್",
-    "section_pages": "ಈ ವಿಭಾಗದ ಪುಟಗಳು"
+    "section_pages": "ಈ ವಿಭಾಗದ ಪುಟಗಳು",
+    "section_command": "ಕಮಾಂಡ್ ಸೆಂಟರ್",
+    "command_overview": "ಅವಲೋಕನ",
+    "command_vehicles": "ವಾಹನಗಳು",
+    "command_recordings": "ರೆಕಾರ್ಡಿಂಗ್‌ಗಳು",
+    "command_alerts": "ಎಚ್ಚರಿಕೆಗಳು",
+    "command_setup": "ಸೆಟಪ್",
+    "animals": "ಪ್ರಾಣಿ ಇತಿಹಾಸ"
   },
   "placeholder": {
     "home_title": "1962 ತುರ್ತು ಪಶುವೈದ್ಯಕೀಯ ಸೇವೆ",
@@ -88,14 +95,22 @@
     "action": "ಆರಂಭ ಪುಟಕ್ಕೆ ಹೋಗಿ"
   },
   "roles": {
-    "super_admin": "ಸೂಪರ್ ನಿರ್ವಾಹಕ",
-    "admin": "ನಿರ್ವಾಹಕ",
-    "call_agent": "ಕರೆ ಕೇಂದ್ರದ ಪ್ರತಿನಿಧಿ",
-    "field_doctor": "ಕ್ಷೇತ್ರ ವೈದ್ಯ",
-    "department_user": "ಇಲಾಖೆಯ ಬಳಕೆದಾರ",
-    "inventory_manager": "ದಾಸ್ತಾನು ವ್ಯವಸ್ಥಾಪಕ",
+    "farmer": "ರೈತ ಅಥವಾ ಪ್ರಾಣಿ ಮಾಲೀಕ",
+    "call_agent": "ಕರೆ ಕೇಂದ್ರದ ಏಜೆಂಟ್",
+    "centre_doctor": "ಟೆಲಿ-ಪಶುವೈದ್ಯ",
+    "centre_manager": "ಕೇಂದ್ರ ವ್ಯವಸ್ಥಾಪಕ",
+    "field_doctor": "ಪಶುವೈದ್ಯ (ಕ್ಷೇತ್ರ)",
+    "paravet": "ಪಶುವೈದ್ಯ ಸಹಾಯಕ",
+    "driver": "ಚಾಲಕ-ಸಹ-ಸಹಾಯಕ",
+    "regional_coordinator": "ಪ್ರಾದೇಶಿಕ ಸಂಯೋಜಕ",
     "grievance_officer": "ಕುಂದುಕೊರತೆ ಅಧಿಕಾರಿ",
-    "farmer": "ರೈತ"
+    "inventory_manager": "ದಾಸ್ತಾನು ವ್ಯವಸ್ಥಾಪಕ",
+    "finance_mis_lead": "ಹಣಕಾಸು ಮತ್ತು ಎಂಐಎಸ್ ಮುಖ್ಯಸ್ಥ",
+    "admin": "ತಾಂತ್ರಿಕ / ಐಟಿ ಮುಖ್ಯಸ್ಥ (ನಿರ್ವಾಹಕ)",
+    "agency_management": "ಏಜೆನ್ಸಿ ನಿರ್ವಹಣೆ",
+    "department_user": "ಇಲಾಖೆ: ರಾಜ್ಯ ಮತ್ತು ನಿರ್ದೇಶನಾಲಯ",
+    "dept_district_block": "ಇಲಾಖೆ: ಜಿಲ್ಲೆ ಮತ್ತು ಬ್ಲಾಕ್",
+    "super_admin": "ಸೂಪರ್ ನಿರ್ವಾಹಕ"
   },
   "guard": {
     "no_access_title": "ಈ ಪರದೆಗೆ ನಿಮಗೆ ಪ್ರವೇಶವಿಲ್ಲ",

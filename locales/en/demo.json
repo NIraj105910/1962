@@ -146,7 +146,18 @@
     "chip_offline": "Offline",
     "error_phone": "Enter a sample number that starts with 90000 0.",
     "error_time": "Enter a time between 00:00 and 23:59.",
-    "error_action": "That did not work. Try again."
+    "error_action": "That did not work. Try again.",
+    "force_payment_result": "Next online payment result",
+    "force_payment_auto": "Automatic",
+    "force_payment_success": "Success",
+    "force_payment_failed": "Failed",
+    "force_payment_pending": "Pending",
+    "force_payment_help": "Applies to the next sample online payment only.",
+    "call_dialled_label": "Number dialled",
+    "call_dialled_random": "Random (mostly the primary)",
+    "call_via_ivr": "Via IVR keypad",
+    "ivr_sent": "Call entered the queue through the IVR",
+    "ivr_hung_up": "Caller hung up inside the IVR (abandoned)"
   },
   "launcher": {
     "title": "1962 Emergency Veterinary Service",
@@ -185,9 +196,9 @@
     "persona_farmer_sms_label": "Farmer SMS and tracking",
     "persona_farmer_app_label": "Farmer app",
     "persona_inventory_manager": "Buys medicines, issues them to vehicles and audits stock.",
-    "persona_admin": "Runs daily operations: vehicles, staff, master lists and reports.",
+    "persona_admin": "Manages users, roles, masters and integrations; reviews the audit log.",
     "persona_super_admin": "Everything an admin does, plus the settings of the setup.",
-    "persona_department_user": "Reviews service levels and reports for the department.",
+    "persona_department_user": "Monitors the service state-wide against targets; downloads reports; reviews the audit log (view only).",
     "device_desktop": "Desktop",
     "device_phone": "Phone",
     "open_new_window": "Open in a new window",
@@ -197,7 +208,12 @@
     "kit_link": "Mobile components (review page)",
     "states_empty": "No setup is configured.",
     "build_label": "Build {{label}}",
-    "module_doctorHandover": "agent and doctor hand-over"
+    "module_doctorHandover": "agent and doctor hand-over",
+    "persona_centre_manager": "Supervises the call centre and tele-veterinary centre, rosters both and steps in on delayed cases.",
+    "persona_regional_coordinator": "Oversees the units of one region: roster, attendance, off-road approvals and delays.",
+    "persona_finance_mis_lead": "Sets charges, approves cash, reconciles payments and prepares the monthly report.",
+    "persona_agency_management": "Watches operations, service levels and payments (view only).",
+    "persona_dept_district_block": "Monitors the service in one district or block (view only)."
   },
   "sbs": {
     "title": "Side-by-side demo",
@@ -220,7 +236,8 @@
   "farmer": {
     "label": "Demo only: whose phone is this?",
     "registered": "Registered farmer",
-    "new": "New farmer"
+    "new": "New farmer",
+    "live": "Visit on the way"
   },
   "scenario": {
     "open_button": "Scenarios",
@@ -305,5 +322,9 @@
     "step_close": "Add the medicines used and close the case.",
     "step_feedback": "On the farmer's phone, give a rating.",
     "step_dashboard": "Open the government dashboard and find the case counted."
+  },
+  "presenter_code": {
+    "label": "Crew demo code",
+    "help": "Type this code when a crew demo link or the demo sign-in button asks for it. Only the presenter sees it."
   }
 }

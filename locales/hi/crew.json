@@ -41,7 +41,16 @@
     "otp_sent_to": "{{phone}} पर भेजा गया",
     "change_number": "नंबर बदलें",
     "sign_in": "साइन इन करें",
-    "needs_network": "साइन इन के लिए नेटवर्क चाहिए।"
+    "needs_network": "साइन इन के लिए नेटवर्क चाहिए।",
+    "demo_continue": "Continue as demo crew",
+    "demo_code_hint": "Demo code: {{code}}",
+    "demo_no_crew": "No sample crew is available. Sign in with a number.",
+    "demo_access_label": "डेमो कोड",
+    "demo_access_help": "प्रस्तुतकर्ता से डेमो कोड माँगें।",
+    "demo_code_wrong": "यह डेमो कोड सही नहीं है। प्रस्तुतकर्ता से जाँचकर फिर कोशिश करें।",
+    "demo_gate_title": "डेमो खोलें",
+    "demo_gate_body": "इस क्रू फ़ोन को खोलने के लिए डेमो कोड लिखें।",
+    "demo_gate_open": "डेमो खोलें"
   },
   "home": {
     "greeting": "नमस्ते, {{name}}",
@@ -168,7 +177,8 @@
     "far_title": "आप जगह से दूर लग रहे हैं।",
     "far_body": "नक्शे के हिसाब से फ़ार्म {{distance}} दूर है।",
     "confirm": "हम पहुँच गए",
-    "not_yet": "अभी नहीं"
+    "not_yet": "अभी नहीं",
+    "village_note": "केवल गाँव पता है, इसलिए जाँच पिन से {{distance}} तक की दूरी मानती है।"
   },
   "treatment": {
     "title": "इलाज",
@@ -393,5 +403,42 @@
     "to": "To date",
     "clear": "Clear dates",
     "none": "No cases in these dates."
+  },
+  "duty": {
+    "place_note": "Position saved with your check-in",
+    "place_vehicle": "Your phone gave no position. The vehicle position was saved.",
+    "place_none": "No position could be saved."
+  },
+  "backup": {
+    "request": "Request backup",
+    "ask_again": "Ask again",
+    "cancel": "No longer needed",
+    "title": "Request backup",
+    "why": "Why do you need more help?",
+    "reason_more_animals": "More animals",
+    "reason_need_doctor": "Need a doctor",
+    "reason_bigger_vehicle": "Need a bigger vehicle",
+    "reason_dangerous": "Unsafe place",
+    "reason_other": "Other",
+    "units": "Units needed",
+    "fewer": "Fewer units",
+    "more": "More units",
+    "note": "Note (optional)",
+    "send": "Send request",
+    "sent": "Request sent to the call centre.",
+    "waiting": "Waiting for {{count}} more unit(s)",
+    "added": "{{count}} extra unit(s) on the way"
+  },
+  "offline": {
+    "warn": "{{hours}} घंटे से नेटवर्क नहीं है। आपका काम इस फ़ोन में रखा है। जल्दी जुड़ें।",
+    "limit": "{{hours}} घंटे से नेटवर्क नहीं है। यह सीमा है। काम भेजने के लिए नेटवर्क से जुड़ें।",
+    "last_updated": "कार्यालय का डेटा {{time}} तक का",
+    "retry": "फिर कोशिश करें",
+    "discard": "हटाएँ",
+    "discard_confirm": "यह कार्य हटाएँ? यह कार्यालय को नहीं भेजा जाएगा।",
+    "keep": "रहने दें",
+    "discarded": "कार्य हटा दिया गया।",
+    "cannot_discard": "यह कार्य हटाया नहीं जा सकता।",
+    "failed_reason": "कार्यालय ने इसे स्वीकार नहीं किया: {{reason}}"
   }
 }

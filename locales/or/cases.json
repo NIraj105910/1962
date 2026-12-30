@@ -17,6 +17,121 @@
     "treatment_entry": "Treatment {{n}}",
     "age_months_value": "{{months}} months",
     "sex_male": "Male",
-    "sex_female": "Female"
+    "sex_female": "Female",
+    "action_reopen": "Reopen case",
+    "reopen_title": "Reopen this case",
+    "reopen_reason": "Why is it being opened again?",
+    "reopen_save": "Reopen",
+    "toast_reopened": "The case is open again.",
+    "cancel": "Cancel",
+    "confirmed_in_label": "ବୁକିଂ ନିଶ୍ଚିତ",
+    "confirmed_in": "{{minutes}} ମିନିଟରେ ନିଶ୍ଚିତ (ଲକ୍ଷ୍ୟ {{target}})",
+    "area_urban": "ସହରୀ ଅଞ୍ଚଳ",
+    "area_rural": "ଗ୍ରାମାଞ୍ଚଳ",
+    "area_remote": "ଦୁର୍ଗମ ଅଞ୍ଚଳ"
+  },
+  "shift": {
+    "start": "Start shift",
+    "end": "End shift",
+    "since": "On shift since {{time}} ({{name}})",
+    "on": "On shift",
+    "off": "You are off shift",
+    "part_morning": "Morning shift",
+    "part_afternoon": "Afternoon shift",
+    "part_night": "Night shift",
+    "part_current": "Current shift",
+    "started_toast": "Your shift has started.",
+    "start_failed": "Could not start the shift. Try again.",
+    "handover_title": "Hand over your open cases",
+    "handover_to": "Hand over to",
+    "next_shift": "Next shift (anyone who starts)",
+    "colleague_option": "{{name}} ({{count}} open)",
+    "not_handed": "Not handed over",
+    "loading": "Loading your open cases...",
+    "note_label": "Message for the next person",
+    "note_required": "Write a message for the next person.",
+    "call_in_progress": "Call in progress, end the call first.",
+    "call_in_progress_row": "Call in progress, end the call first",
+    "call_in_progress_toast": "A call is in progress. End the call first.",
+    "confirm_end": "Confirm and end shift",
+    "confirm_end_empty": "End shift now",
+    "end_now": "You have no open cases. End your shift now?",
+    "keep_on": "Stay on shift",
+    "follow_up_due": "Follow-up due",
+    "waiting_consults": "{{count}} waiting consultations will go to the same person.",
+    "problem_unassigned": "Choose who gets each case.",
+    "problem_note": "Write a message for the next person.",
+    "warn_off_shift_owner": "These cases will show as Owner not on shift.",
+    "ended_toast": "Shift ended. {{count}} cases handed over.",
+    "end_failed": "Could not end the shift. Try again.",
+    "case_gone": "Case {{caseId}} changed while you were handing over. Check the list and try again.",
+    "notice": "{{name}} handed over {{count}} cases to you. Message: {{note}}",
+    "accept": "Accept",
+    "open_list": "Open list",
+    "accepted_toast": "Hand-over accepted.",
+    "accept_failed": "Someone else already took these cases.",
+    "pool_notice": "{{count}} cases are waiting from the last shift.",
+    "take_all": "Take all",
+    "choose": "Choose cases",
+    "take_chosen": "Take {{count}} cases",
+    "pool_from": "from {{name}}",
+    "pool_taken_toast": "{{count}} cases are now yours.",
+    "not_accepted": "Handed over to {{name}}, not accepted",
+    "pool_waiting": "Waiting for the next shift, nobody has taken it",
+    "take_over": "Take over"
+  },
+  "attention": {
+    "handed_over_not_accepted": "Handed over, not accepted ({{count}})",
+    "needs_backup": "Needs backup ({{count}})",
+    "needs_backup_row": "Unit {{vehicle}} asked for backup",
+    "farmer_not_complete": "Farmer says treatment is not complete ({{count}})",
+    "farmer_not_complete_row": "Farmer says treatment is not complete. Phone {{phone}}",
+    "call_farmer": "Call farmer",
+    "crew_not_checked_in_title": "Crew not checked in ({{count}})",
+    "crew_not_checked_in": "Unit {{vehicle}}: crew not checked in"
+  },
+  "field": {
+    "critical": "Critical case"
+  },
+  "badge": {
+    "critical": "Critical"
+  },
+  "release": {
+    "banner": "Morning release: {{count}} night cases are ready for dispatch",
+    "title": "Morning release",
+    "dispatch": "Dispatch",
+    "waiting_since": "Waiting since release: {{minutes}} min",
+    "open_list": "Open list",
+    "empty": "No night cases are waiting.",
+    "first_aid": "First aid given",
+    "first_aid_no": "No first aid recorded",
+    "col_case": "Case",
+    "col_village": "Village",
+    "col_species": "Species",
+    "col_aid": "Night first aid",
+    "tab": "Morning release",
+    "critical": "Critical"
+  },
+  "units": {
+    "title": "Units on this case",
+    "main": "Main unit",
+    "backup": "Backup",
+    "add": "Add unit",
+    "none": "No extra units."
+  },
+  "review": {
+    "farmer_not_complete": "The farmer says the treatment is not complete."
+  },
+  "arrival": {
+    "verified": "ପହଞ୍ଚିବା ଯାଞ୍ଚ ହୋଇଛି",
+    "outside": "କେସ୍ ସ୍ଥାନରୁ {{metres}} ମି ଦୂରରେ ପହଞ୍ଚିଲେ",
+    "not_checked": "ପହଞ୍ଚିବା ଯାଞ୍ଚ ହୋଇନାହିଁ",
+    "crew_confirmed": "ଦଳ ନିଶ୍ଚିତ କଲା"
+  },
+  "filter": {
+    "outside_area": "କେସ୍ ଅଞ୍ଚଳ ବାହାରେ"
+  },
+  "queue": {
+    "sent_after_offline": "{{minutes}} ମିନିଟ୍ ନେଟୱାର୍କ ବିନା ପରେ ପଠାଗଲା ({{time}} ରେ ହୋଇଥିଲା)"
   }
 }

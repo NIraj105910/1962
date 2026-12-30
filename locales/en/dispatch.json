@@ -45,7 +45,9 @@
     "no_position": "No position",
     "out_of_area": "Outside the area",
     "out_of_range": "Out of range",
-    "insurance_expired": "Insurance expired"
+    "insurance_expired": "Insurance expired",
+    "crew_not_checked_in": "Crew not checked in ({{detail}})",
+    "already_on_case": "Already on this case"
   },
   "blocked": "A vehicle cannot be assigned to this case in its present status.",
   "confirm_assign": "Assign {{vehicle}}",
@@ -69,5 +71,20 @@
   "breakdown_other_zone": "Ask another zone",
   "breakdown_wait": "Wait",
   "breakdown_hospital": "Refer to hospital",
-  "breakdown_grey": "Breakdown"
+  "breakdown_grey": "Breakdown",
+  "crew": {
+    "not_checked_in": "Crew not checked in",
+    "missing_roles": "Not checked in: {{roles}}",
+    "confirm_assign": "Crew has not checked in. Assign anyway?",
+    "blocked": "Crew not checked in",
+    "assign_anyway": "Assign anyway"
+  },
+  "add_unit": {
+    "title": "Add a unit to this case",
+    "already_on_case": "Already on this case",
+    "assign": "Add {{vehicle}}",
+    "toast": "{{vehicle}} added to case {{caseId}}.",
+    "bike_warning": "A bike has no doctor on board.",
+    "more_than_asked": "More units than the crew asked for."
+  }
 }

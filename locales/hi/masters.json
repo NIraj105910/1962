@@ -1,3 +1,13 @@
 {
-  "_review": "draft-machine-translation"
+  "_review": "draft-machine-translation",
+  "field": {
+    "areaType": "क्षेत्र का प्रकार"
+  },
+  "option": {
+    "area_types": {
+      "urban": "शहरी",
+      "rural": "ग्रामीण",
+      "remote": "दूरस्थ"
+    }
+  }
 }

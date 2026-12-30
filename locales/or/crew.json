@@ -41,7 +41,16 @@
     "otp_sent_to": "{{phone}} କୁ ପଠାଗଲା",
     "change_number": "ନମ୍ବର ବଦଳାନ୍ତୁ",
     "sign_in": "ସାଇନ୍ ଇନ୍",
-    "needs_network": "ସାଇନ୍ ଇନ୍ ପାଇଁ ନେଟୱର୍କ ଦରକାର।"
+    "needs_network": "ସାଇନ୍ ଇନ୍ ପାଇଁ ନେଟୱର୍କ ଦରକାର।",
+    "demo_continue": "Continue as demo crew",
+    "demo_code_hint": "Demo code: {{code}}",
+    "demo_no_crew": "No sample crew is available. Sign in with a number.",
+    "demo_access_label": "ଡେମୋ କୋଡ୍",
+    "demo_access_help": "ପ୍ରଦର୍ଶକଙ୍କଠାରୁ ଡେମୋ କୋଡ୍ ମାଗନ୍ତୁ।",
+    "demo_code_wrong": "ଏହି ଡେମୋ କୋଡ୍ ଠିକ୍ ନୁହେଁ। ପ୍ରଦର୍ଶକଙ୍କ ସହ ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
+    "demo_gate_title": "ଡେମୋ ଖୋଲନ୍ତୁ",
+    "demo_gate_body": "ଏହି କ୍ରୁ ଫୋନ୍ ଖୋଲିବାକୁ ଡେମୋ କୋଡ୍ ଲେଖନ୍ତୁ।",
+    "demo_gate_open": "ଡେମୋ ଖୋଲନ୍ତୁ"
   },
   "home": {
     "greeting": "ନମସ୍କାର, {{name}}",
@@ -168,7 +177,8 @@
     "far_title": "ଆପଣ ସ୍ଥାନରୁ ଦୂରରେ ଥିବା ପରି ଲାଗୁଛି।",
     "far_body": "ମାନଚିତ୍ରରେ ଫାର୍ମରୁ {{distance}} ଦେଖାଉଛି।",
     "confirm": "ଆମେ ଏଠାରେ ଅଛୁ",
-    "not_yet": "ଏପର୍ଯ୍ୟନ୍ତ ନୁହେଁ"
+    "not_yet": "ଏପର୍ଯ୍ୟନ୍ତ ନୁହେଁ",
+    "village_note": "କେବଳ ଗାଁ ଜଣାଅଛି, ତେଣୁ ପିନ୍ ଠାରୁ {{distance}} ପର୍ଯ୍ୟନ୍ତ ଅନୁମତି।"
   },
   "treatment": {
     "title": "ଚିକିତ୍ସା",
@@ -393,5 +403,42 @@
     "to": "To date",
     "clear": "Clear dates",
     "none": "No cases in these dates."
+  },
+  "duty": {
+    "place_note": "Position saved with your check-in",
+    "place_vehicle": "Your phone gave no position. The vehicle position was saved.",
+    "place_none": "No position could be saved."
+  },
+  "backup": {
+    "request": "Request backup",
+    "ask_again": "Ask again",
+    "cancel": "No longer needed",
+    "title": "Request backup",
+    "why": "Why do you need more help?",
+    "reason_more_animals": "More animals",
+    "reason_need_doctor": "Need a doctor",
+    "reason_bigger_vehicle": "Need a bigger vehicle",
+    "reason_dangerous": "Unsafe place",
+    "reason_other": "Other",
+    "units": "Units needed",
+    "fewer": "Fewer units",
+    "more": "More units",
+    "note": "Note (optional)",
+    "send": "Send request",
+    "sent": "Request sent to the call centre.",
+    "waiting": "Waiting for {{count}} more unit(s)",
+    "added": "{{count}} extra unit(s) on the way"
+  },
+  "offline": {
+    "warn": "{{hours}} ଘଣ୍ଟା ହେଲା ନେଟୱାର୍କ ନାହିଁ। ଆପଣଙ୍କ କାମ ଏହି ଫୋନରେ ରହିଛି। ଶୀଘ୍ର ସଂଯୁକ୍ତ ହୁଅନ୍ତୁ।",
+    "limit": "{{hours}} ଘଣ୍ଟା ହେଲା ନେଟୱାର୍କ ନାହିଁ। ଏହା ସୀମା। କାମ ପଠାଇବାକୁ ସଂଯୁକ୍ତ ହୁଅନ୍ତୁ।",
+    "last_updated": "କାର୍ଯ୍ୟାଳୟ ତଥ୍ୟ {{time}} ପର୍ଯ୍ୟନ୍ତ",
+    "retry": "ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ",
+    "discard": "ବାଦ୍ ଦିଅନ୍ତୁ",
+    "discard_confirm": "ଏହି କାମ ବାଦ୍ ଦେବେ? ଏହା କାର୍ଯ୍ୟାଳୟକୁ ପଠାଯିବ ନାହିଁ।",
+    "keep": "ରଖନ୍ତୁ",
+    "discarded": "କାମ ବାଦ୍ ଦିଆଗଲା।",
+    "cannot_discard": "ଏହି କାମ ବାଦ୍ ଦେଇ ହେବ ନାହିଁ।",
+    "failed_reason": "କାର୍ଯ୍ୟାଳୟ ଏହାକୁ ଗ୍ରହଣ କଲା ନାହିଁ: {{reason}}"
   }
 }

@@ -28,7 +28,9 @@
       "agent": "Agent",
       "disposition": "Disposition",
       "remark": "Remark",
-      "case": "Case"
+      "case": "Case",
+      "dialled": "ଡାଏଲ୍ ହୋଇଥିବା ନମ୍ବର",
+      "ivr": "IVR ପସନ୍ଦ"
     },
     "campaign": {
       "helpline": "Helpline",
@@ -55,5 +57,56 @@
       "handling": "Average handling time",
       "to_assign": "Call to assign (min)"
     }
+  },
+  "backup": {
+    "title": "{{count}} crew asked for backup",
+    "line": "{{vehicle}} · case {{caseId}} · {{place}} · needs {{count}} more unit(s) · {{reason}}",
+    "waiting": "Waiting {{minutes}} min",
+    "overdue": "Waiting {{minutes}} min, over the {{limit}} min target",
+    "add_unit": "Add unit",
+    "open_case": "Open case",
+    "more": "And {{count}} more",
+    "needs_unit": "Crew needs another unit",
+    "reason_more_animals": "more animals",
+    "reason_need_doctor": "needs a doctor",
+    "reason_bigger_vehicle": "needs a bigger vehicle",
+    "reason_dangerous": "unsafe place",
+    "reason_other": "other"
+  },
+  "list": {
+    "col_dialled": "ଡାଏଲ୍ ହୋଇଥିବା ନମ୍ବର",
+    "col_ivr": "IVR ପସନ୍ଦ",
+    "tag_unmapped": "ମ୍ୟାପ୍ ହୋଇନଥିବା ନମ୍ବର",
+    "filter_dialled": "ଡାଏଲ୍ ହୋଇଥିବା ନମ୍ବର",
+    "filter_dialled_all": "ଯେକୌଣସି ନମ୍ବର",
+    "filter_ivr": "IVR ପସନ୍ଦ",
+    "filter_ivr_all": "ଯେକୌଣସି IVR ପସନ୍ଦ",
+    "ivr_left": "IVR ରେ ଛାଡ଼ିଲେ: {{step}}",
+    "ivr_step_language": "ଭାଷା ପଦକ୍ଷେପ",
+    "ivr_step_menu": "ମୁଖ୍ୟ ମେନୁ",
+    "ivr_choice": "{{choice}}, {{language}}",
+    "ivr_none": "ବ୍ୟବହୃତ ହୋଇନାହିଁ",
+    "outcome_abandoned_ivr": "IVR ରେ ପରିତ୍ୟକ୍ତ"
+  },
+  "ivr": {
+    "choice": {
+      "none": "IVR ବ୍ୟବହାର କରିନାହାନ୍ତି",
+      "abandoned": "IVR ରେ ଛାଡ଼ିଲେ",
+      "timeout": "କୌଣସି କି ଚାପିଲେ ନାହିଁ (ଏଜେଣ୍ଟଙ୍କୁ ପଠାଗଲା)",
+      "emergency_queue": "ଜରୁରୀ",
+      "advice_queue": "ପରାମର୍ଶ",
+      "grievance_line": "ଅଭିଯୋଗ କିମ୍ବା ମତାମତ",
+      "agent": "ଏଜେଣ୍ଟ"
+    },
+    "language": {
+      "en": "ଇଂରାଜୀ",
+      "hi": "ହିନ୍ଦୀ",
+      "kn": "କନ୍ନଡ଼",
+      "or": "ଓଡ଼ିଆ"
+    }
+  },
+  "incoming": {
+    "dialled": "ଡାଏଲ୍: {{number}}",
+    "ivr": "IVR: {{choice}}, ଭାଷା {{language}}"
   }
 }

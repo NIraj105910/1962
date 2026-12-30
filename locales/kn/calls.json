@@ -28,7 +28,9 @@
       "agent": "Agent",
       "disposition": "Disposition",
       "remark": "Remark",
-      "case": "Case"
+      "case": "Case",
+      "dialled": "ಡಯಲ್ ಮಾಡಿದ ಸಂಖ್ಯೆ",
+      "ivr": "IVR ಆಯ್ಕೆ"
     },
     "campaign": {
       "helpline": "Helpline",
@@ -55,5 +57,56 @@
       "handling": "Average handling time",
       "to_assign": "Call to assign (min)"
     }
+  },
+  "backup": {
+    "title": "{{count}} crew asked for backup",
+    "line": "{{vehicle}} · case {{caseId}} · {{place}} · needs {{count}} more unit(s) · {{reason}}",
+    "waiting": "Waiting {{minutes}} min",
+    "overdue": "Waiting {{minutes}} min, over the {{limit}} min target",
+    "add_unit": "Add unit",
+    "open_case": "Open case",
+    "more": "And {{count}} more",
+    "needs_unit": "Crew needs another unit",
+    "reason_more_animals": "more animals",
+    "reason_need_doctor": "needs a doctor",
+    "reason_bigger_vehicle": "needs a bigger vehicle",
+    "reason_dangerous": "unsafe place",
+    "reason_other": "other"
+  },
+  "list": {
+    "col_dialled": "ಡಯಲ್ ಮಾಡಿದ ಸಂಖ್ಯೆ",
+    "col_ivr": "IVR ಆಯ್ಕೆ",
+    "tag_unmapped": "ನಕ್ಷೆ ಮಾಡದ ಸಂಖ್ಯೆ",
+    "filter_dialled": "ಡಯಲ್ ಮಾಡಿದ ಸಂಖ್ಯೆ",
+    "filter_dialled_all": "ಯಾವುದೇ ಸಂಖ್ಯೆ",
+    "filter_ivr": "IVR ಆಯ್ಕೆ",
+    "filter_ivr_all": "ಯಾವುದೇ IVR ಆಯ್ಕೆ",
+    "ivr_left": "IVR ನಲ್ಲಿ ಕೈಬಿಟ್ಟರು: {{step}}",
+    "ivr_step_language": "ಭಾಷೆಯ ಹಂತ",
+    "ivr_step_menu": "ಮುಖ್ಯ ಮೆನು",
+    "ivr_choice": "{{choice}}, {{language}}",
+    "ivr_none": "ಬಳಸಿಲ್ಲ",
+    "outcome_abandoned_ivr": "IVR ನಲ್ಲಿ ಕೈಬಿಟ್ಟ"
+  },
+  "ivr": {
+    "choice": {
+      "none": "IVR ಬಳಸಿಲ್ಲ",
+      "abandoned": "IVR ನಲ್ಲಿ ಕೈಬಿಟ್ಟರು",
+      "timeout": "ಯಾವ ಕೀಲಿಯೂ ಒತ್ತಿಲ್ಲ (ಏಜೆಂಟ್‌ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ)",
+      "emergency_queue": "ತುರ್ತು",
+      "advice_queue": "ಸಲಹೆ",
+      "grievance_line": "ದೂರು ಅಥವಾ ಅಭಿಪ್ರಾಯ",
+      "agent": "ಏಜೆಂಟ್"
+    },
+    "language": {
+      "en": "ಇಂಗ್ಲಿಷ್",
+      "hi": "ಹಿಂದಿ",
+      "kn": "ಕನ್ನಡ",
+      "or": "ಒಡಿಯಾ"
+    }
+  },
+  "incoming": {
+    "dialled": "ಡಯಲ್: {{number}}",
+    "ivr": "IVR: {{choice}}, ಭಾಷೆ {{language}}"
   }
 }

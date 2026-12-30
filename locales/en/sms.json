@@ -24,5 +24,11 @@
   "case_with_doctor": "{{number}}: Case {{caseId}} has gone to our doctor. The doctor will speak to you soon.",
   "case_referred_trainer": "{{number}}: Please meet {{trainer}}, phone {{phone}}. Case {{caseId}}.",
   "vehicle_breakdown": "{{number}}: Case {{caseId}}. Your vehicle has a problem. We are sending another one.",
-  "vehicle_replaced": "{{number}}: New vehicle {{vehicleNo}} is on the way, {{distance}}, about {{minutes}} min. See it on a map: {{link}}"
+  "vehicle_replaced": "{{number}}: New vehicle {{vehicleNo}} is on the way, {{distance}}, about {{minutes}} min. See it on a map: {{link}}",
+  "grievance_officer_reminder": "{{number}}: Complaint {{ticketNo}} {{status}}: {{action}} it. {{hours}} h.",
+  "grievance_auto_raised": "{{number}}: We are sorry your visit was not good. Complaint {{ticketNo}} is open. An officer will reply within {{hours}} hours.",
+  "backup_assigned": "{{number}}: A second vehicle {{vehicleNo}} is on the way for case {{caseId}}, about {{minutes}} min. See it on a map: {{link}}",
+  "completion_ask": "{{number}}: Was the treatment for case {{caseId}} complete? Tell us here: {{link}}",
+  "follow_up_due": "{{number}}: Your animal is due for a follow-up on {{date}}. Talk to the doctor here: {{link}}",
+  "prescription_sent_followup": "{{number}}: The doctor sent your medicine list. Follow-up on {{date}}. See it: {{link}}"
 }

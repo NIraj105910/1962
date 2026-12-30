@@ -10,7 +10,8 @@
     "grid": "Hour by hour",
     "vehicles": "Vehicle-wise",
     "register": "Case register",
-    "unavailed": "Un-availed cases"
+    "unavailed": "Un-availed cases",
+    "audit": "Record audit"
   },
   "filter": {
     "date_range": "Dates",
@@ -144,8 +145,31 @@
       "item": "Item",
       "unit": "Unit",
       "quantity": "Quantity consumed",
-      "cases": "Cases"
-    }
+      "cases": "Cases",
+      "measure": "Measure",
+      "value": "Value",
+      "target": "Target",
+      "result": "Result"
+    },
+    "section_complaints": "Complaints",
+    "met": "Met",
+    "not_met": "Not met",
+    "not_applicable": "Not applicable",
+    "complaints_raised": "Complaints raised",
+    "complaints_ack_in_time": "Acknowledged in time",
+    "complaints_resolve_in_time": "Resolved in time",
+    "complaints_resolved_late": "Resolved late",
+    "complaints_still_open": "Still open",
+    "complaints_overdue_now": "Overdue now",
+    "complaints_median_ack": "Median hours to acknowledge",
+    "complaints_median_resolve": "Median days to resolve",
+    "section_indicators": "Service-level indicators",
+    "indicator_callAbandoned": "Abandoned calls",
+    "indicator_callAttended": "Calls attended",
+    "indicator_confirmTime": "Emergency booking confirmed in time",
+    "indicator_videoConnect": "Video consultation connected in time",
+    "indicator_seatAvailability": "Seat availability",
+    "indicator_recordAccuracy": "Treatment-record accuracy"
   },
   "combo_window_notice": "This filter combination covers the last 48 hours only.",
   "empty": "No records for these filters.",
@@ -265,5 +289,37 @@
       "male": "Male",
       "female": "Female"
     }
+  },
+  "audit": {
+    "col_case": "Case",
+    "col_record": "Treatment record",
+    "col_status": "Status",
+    "sample_record": "Sample record",
+    "medicines": "{{count}} medicines",
+    "photos": "{{count}} photos",
+    "status_pending": "Not checked",
+    "status_correct": "Correct",
+    "status_incorrect": "Not correct",
+    "cannot_own": "You handled this case, so another reviewer must check it.",
+    "mark_correct": "Mark correct",
+    "mark_incorrect": "Mark not correct",
+    "month": "Month",
+    "closed": "Month closed",
+    "closed_toast": "Month closed. The accuracy figure is final.",
+    "close_month": "Close the month",
+    "sample_line": "Sample: {{percent}}% of the cases closed in the month.",
+    "sum_sampled": "Sampled",
+    "sum_checked": "Checked",
+    "sum_correct": "Correct",
+    "sum_incorrect": "Not correct",
+    "sum_accuracy": "Accuracy",
+    "empty": "No closed cases to sample for this month.",
+    "draw_again": "Draw the sample again",
+    "cancel": "Cancel",
+    "save_mark": "Save mark",
+    "reasons_label": "Reasons",
+    "note_label": "Note",
+    "error_reason": "Choose at least one reason.",
+    "error_note": "Add a short note."
   }
 }

@@ -38,7 +38,15 @@
     "dispatch": "ଲକ୍ଷ୍ୟ ମଧ୍ୟରେ ଯାନ ପ୍ରେରଣ",
     "platformUptime": "ପ୍ଲାଟଫର୍ମ ଉପଲବ୍ଧତା",
     "gpsCompliance": "ଜିପିଏସ୍ ପାଳନ",
-    "satisfaction": "ସନ୍ତୁଷ୍ଟି"
+    "satisfaction": "ସନ୍ତୁଷ୍ଟି",
+    "complaintAcknowledge": "Complaints acknowledged in time",
+    "complaintResolution": "Complaints resolved in time",
+    "callAbandoned": "ପରିତ୍ୟକ୍ତ କଲ୍",
+    "callAttended": "ଗ୍ରହଣ କରାଯାଇଥିବା କଲ୍",
+    "confirmTime": "ଜରୁରୀ ବୁକିଂ ସମୟରେ ନିଶ୍ଚିତ",
+    "videoConnect": "ଭିଡିଓ ପରାମର୍ଶ ସମୟରେ ଯୋଡ଼ାଗଲା",
+    "seatAvailability": "ସିଟ୍ ଉପଲବ୍ଧତା",
+    "recordAccuracy": "ଚିକିତ୍ସା ରେକର୍ଡ ସଠିକତା"
   },
   "sample_data": {
     "marker": "ନମୁନା ତଥ୍ୟ",
@@ -55,7 +63,8 @@
       "or": "Odia",
       "hi": "Hindi"
     },
-    "forced_note": "ଏହି ପ୍ରଦର୍ଶନ ପାଇଁ ଇଂରାଜୀ ଚାଲୁ ଅଛି।"
+    "forced_note": "ଏହି ପ୍ରଦର୍ଶନ ପାଇଁ ଇଂରାଜୀ ଚାଲୁ ଅଛି।",
+    "fallback_notice": "{{language}} is not available now. The screen is showing another language."
   },
   "actions": {
     "save": "ସଞ୍ଚୟ କରନ୍ତୁ",
@@ -185,7 +194,21 @@
     "doctor_joined_call": "Doctor joined the call",
     "agent_left_call": "Agent left the call",
     "vehicle_breakdown": "Vehicle cannot move",
-    "vehicle_moving_again": "Vehicle moving again"
+    "vehicle_moving_again": "Vehicle moving again",
+    "night_decision": "Night decision",
+    "released": "Released for dispatch",
+    "farmer_confirmed": "Farmer confirmed treatment is complete",
+    "farmer_not_complete": "Farmer says treatment is not complete",
+    "confirmation_expired": "Farmer did not answer",
+    "reopened": "Case reopened",
+    "backup_requested": "Backup requested",
+    "backup_added": "Backup unit added",
+    "backup_cancelled": "Backup request closed",
+    "rating_by_phone": "Rating given on a phone call",
+    "captured_offline": "ଫୋନରେ {{phone}} ରେ ହୋଇଥିଲା, କାର୍ଯ୍ୟାଳୟରେ {{synced}} ରେ ପହଞ୍ଚିଲା",
+    "late_sync": "{{hours}} ଘଣ୍ଟା ନେଟୱାର୍କ ବିନା ପରେ ପଠାଗଲା",
+    "clock_skew": "ଫୋନ୍ ଘଡ଼ି ଭୁଲ ଲାଗିଲା, ତେଣୁ କାର୍ଯ୍ୟାଳୟ ସମୟ ବ୍ୟବହୃତ ହେଲା",
+    "captured_offline_icon": "ନେଟୱାର୍କ ବିନା ଦର୍ଜ"
   },
   "mobile": {
     "back": "ପଛକୁ",
@@ -242,5 +265,13 @@
     "van": "Ambulance, 3D picture",
     "bike": "Bike ambulance, 3D picture",
     "turn_hint": "Drag to turn"
+  },
+  "export": {
+    "not_recorded": "The download could not be recorded, so it was not started. Try again."
+  },
+  "area": {
+    "urban": "ସହରୀ",
+    "rural": "ଗ୍ରାମାଞ୍ଚଳ",
+    "remote": "ଦୁର୍ଗମ"
   }
 }

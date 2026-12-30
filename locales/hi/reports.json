@@ -5,7 +5,8 @@
     "grid": "Hour by hour",
     "vehicles": "Vehicle-wise",
     "register": "Case register",
-    "unavailed": "Un-availed cases"
+    "unavailed": "Un-availed cases",
+    "audit": "रिकॉर्ड ऑडिट"
   },
   "mis": {
     "note": "Days older than the case rows come from daily totals; unattended, outgoing, mortality and feedback calls on those days are simulated. With a district chosen, calls without a case are left out.",
@@ -115,5 +116,64 @@
       "male": "Male",
       "female": "Female"
     }
+  },
+  "pack": {
+    "section_complaints": "Complaints",
+    "col": {
+      "measure": "Measure",
+      "value": "Value",
+      "target": "Target",
+      "result": "Result"
+    },
+    "met": "Met",
+    "not_met": "Not met",
+    "not_applicable": "Not applicable",
+    "complaints_raised": "Complaints raised",
+    "complaints_ack_in_time": "Acknowledged in time",
+    "complaints_resolve_in_time": "Resolved in time",
+    "complaints_resolved_late": "Resolved late",
+    "complaints_still_open": "Still open",
+    "complaints_overdue_now": "Overdue now",
+    "complaints_median_ack": "Median hours to acknowledge",
+    "complaints_median_resolve": "Median days to resolve",
+    "section_indicators": "सेवा-स्तर संकेतक",
+    "indicator_callAbandoned": "छोड़ी गई कॉल",
+    "indicator_callAttended": "उठाई गई कॉल",
+    "indicator_confirmTime": "आपातकालीन बुकिंग समय पर पक्की",
+    "indicator_videoConnect": "वीडियो परामर्श समय पर जुड़ा",
+    "indicator_seatAvailability": "सीट उपलब्धता",
+    "indicator_recordAccuracy": "उपचार रिकॉर्ड की शुद्धता"
+  },
+  "audit": {
+    "col_case": "मामला",
+    "col_record": "उपचार रिकॉर्ड",
+    "col_status": "स्थिति",
+    "sample_record": "नमूना रिकॉर्ड",
+    "medicines": "{{count}} दवाइयाँ",
+    "photos": "{{count}} फ़ोटो",
+    "status_pending": "जाँच बाकी",
+    "status_correct": "सही",
+    "status_incorrect": "सही नहीं",
+    "cannot_own": "यह मामला आपने संभाला था, इसलिए दूसरा समीक्षक जाँचेगा।",
+    "mark_correct": "सही चिह्नित करें",
+    "mark_incorrect": "सही नहीं चिह्नित करें",
+    "month": "माह",
+    "closed": "माह बंद",
+    "closed_toast": "माह बंद। शुद्धता का आँकड़ा अंतिम है।",
+    "close_month": "माह बंद करें",
+    "sample_line": "नमूना: माह में बंद हुए मामलों का {{percent}}%।",
+    "sum_sampled": "नमूने में",
+    "sum_checked": "जाँचे गए",
+    "sum_correct": "सही",
+    "sum_incorrect": "सही नहीं",
+    "sum_accuracy": "शुद्धता",
+    "empty": "इस माह नमूने के लिए कोई बंद मामला नहीं।",
+    "draw_again": "नमूना दोबारा चुनें",
+    "cancel": "रद्द करें",
+    "save_mark": "चिह्न सहेजें",
+    "reasons_label": "कारण",
+    "note_label": "टिप्पणी",
+    "error_reason": "कम से कम एक कारण चुनें।",
+    "error_note": "एक छोटी टिप्पणी जोड़ें।"
   }
 }

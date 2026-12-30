@@ -130,5 +130,20 @@
     "save": "Could not save the decision. Nothing was lost. Try again.",
     "taken": "This case has already been handled. The decision was not saved.",
     "sms": "The decision was saved, but the SMS was not sent."
+  },
+  "night": {
+    "refer_first": "Refer to nearest hospital",
+    "nearest": "Nearest: {{name}}, {{distance}}",
+    "nearest_district": "Nearest by district: {{name}}",
+    "rule_line": "Night rule: critical cases are referred first",
+    "not_critical": "Not critical: booked for the morning",
+    "critical_switch": "Critical case",
+    "send_now": "Send a {{unit}} now",
+    "send_help": "Choose a vehicle although field hours are over",
+    "reason_title": "Why is this critical case not referred?",
+    "reason_refuses": "Farmer refuses",
+    "reason_no_hospital": "No hospital reachable",
+    "reason_doctor": "Doctor advises",
+    "reason_other": "Other"
   }
 }

@@ -1,3 +1,13 @@
 {
-  "_review": "draft-machine-translation"
+  "_review": "draft-machine-translation",
+  "field": {
+    "areaType": "ଅଞ୍ଚଳ ପ୍ରକାର"
+  },
+  "option": {
+    "area_types": {
+      "urban": "ସହରୀ",
+      "rural": "ଗ୍ରାମାଞ୍ଚଳ",
+      "remote": "ଦୁର୍ଗମ"
+    }
+  }
 }

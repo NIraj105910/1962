@@ -40,7 +40,16 @@
     "otp_sent_to": "Sent to {{phone}}",
     "change_number": "Change number",
     "sign_in": "Sign in",
-    "needs_network": "You need network to sign in."
+    "needs_network": "You need network to sign in.",
+    "demo_continue": "Continue as demo crew",
+    "demo_code_hint": "Demo code: {{code}}",
+    "demo_no_crew": "No sample crew is available. Sign in with a number.",
+    "demo_access_label": "Demo code",
+    "demo_access_help": "Ask the presenter for the demo code.",
+    "demo_code_wrong": "That demo code is not right. Check it with the presenter and try again.",
+    "demo_gate_title": "Open the demo",
+    "demo_gate_body": "Type the demo code to open this crew phone.",
+    "demo_gate_open": "Open demo"
   },
   "home": {
     "greeting": "Hello, {{name}}",
@@ -167,7 +176,8 @@
     "far_title": "You look far from the place.",
     "far_body": "The map shows {{distance}} from the farm.",
     "confirm": "We are here",
-    "not_yet": "Not yet"
+    "not_yet": "Not yet",
+    "village_note": "Only the village is known, so the check allows up to {{distance}} from the pin."
   },
   "treatment": {
     "title": "Treatment",
@@ -392,5 +402,42 @@
     "to": "To date",
     "clear": "Clear dates",
     "none": "No cases in these dates."
+  },
+  "duty": {
+    "place_note": "Position saved with your check-in",
+    "place_vehicle": "Your phone gave no position. The vehicle position was saved.",
+    "place_none": "No position could be saved."
+  },
+  "backup": {
+    "request": "Request backup",
+    "ask_again": "Ask again",
+    "cancel": "No longer needed",
+    "title": "Request backup",
+    "why": "Why do you need more help?",
+    "reason_more_animals": "More animals",
+    "reason_need_doctor": "Need a doctor",
+    "reason_bigger_vehicle": "Need a bigger vehicle",
+    "reason_dangerous": "Unsafe place",
+    "reason_other": "Other",
+    "units": "Units needed",
+    "fewer": "Fewer units",
+    "more": "More units",
+    "note": "Note (optional)",
+    "send": "Send request",
+    "sent": "Request sent to the call centre.",
+    "waiting": "Waiting for {{count}} more unit(s)",
+    "added": "{{count}} extra unit(s) on the way"
+  },
+  "offline": {
+    "warn": "No network for {{hours}} hours. Your work is kept on this phone. Reconnect soon.",
+    "limit": "No network for {{hours}} hours. This is the limit. Reconnect to send your work.",
+    "last_updated": "Office data as of {{time}}",
+    "retry": "Try again",
+    "discard": "Discard",
+    "discard_confirm": "Discard this action? It will not be sent to the office.",
+    "keep": "Keep it",
+    "discarded": "Action discarded.",
+    "cannot_discard": "This action cannot be discarded.",
+    "failed_reason": "The office did not accept this: {{reason}}"
   }
 }

@@ -74,7 +74,14 @@
     "section_fleet_setup": "Fleet setup",
     "section_people": "People",
     "section_setup": "Setup",
-    "section_pages": "Pages in this section"
+    "section_pages": "Pages in this section",
+    "section_command": "Command centre",
+    "command_overview": "Overview",
+    "command_vehicles": "Vehicles",
+    "command_recordings": "Recordings",
+    "command_alerts": "Alerts",
+    "command_setup": "Setup",
+    "animals": "Animal history"
   },
   "placeholder": {
     "home_title": "1962 Emergency Veterinary Service",
@@ -87,14 +94,22 @@
     "action": "Go to the start page"
   },
   "roles": {
-    "super_admin": "Super Admin",
-    "admin": "Admin",
+    "farmer": "Farmer or animal owner",
     "call_agent": "Call Centre Agent",
-    "field_doctor": "Doctor on Field",
-    "department_user": "Department User",
-    "inventory_manager": "Inventory Manager",
+    "centre_doctor": "Tele-Veterinarian",
+    "centre_manager": "Centre Manager",
+    "field_doctor": "Veterinary Doctor (field)",
+    "paravet": "Veterinary Assistant",
+    "driver": "Driver-cum-Attendant",
+    "regional_coordinator": "Regional Coordinator",
     "grievance_officer": "Grievance Officer",
-    "farmer": "Farmer"
+    "inventory_manager": "Inventory Manager",
+    "finance_mis_lead": "Finance and MIS Lead",
+    "admin": "Technical / IT Lead (Admin)",
+    "agency_management": "Agency management",
+    "department_user": "Department: State and Directorate",
+    "dept_district_block": "Department: district and block",
+    "super_admin": "Super Admin"
   },
   "guard": {
     "no_access_title": "You do not have access to this screen",

@@ -37,7 +37,15 @@
     "dispatch": "Dispatch within target",
     "platformUptime": "Platform uptime",
     "gpsCompliance": "GPS compliance",
-    "satisfaction": "Satisfaction"
+    "satisfaction": "Satisfaction",
+    "complaintAcknowledge": "Complaints acknowledged in time",
+    "complaintResolution": "Complaints resolved in time",
+    "callAbandoned": "Abandoned calls",
+    "callAttended": "Calls attended",
+    "confirmTime": "Emergency booking confirmed in time",
+    "videoConnect": "Video consultation connected in time",
+    "seatAvailability": "Seat availability",
+    "recordAccuracy": "Treatment-record accuracy"
   },
   "sample_data": {
     "marker": "Sample data",
@@ -54,7 +62,8 @@
       "or": "Odia",
       "hi": "Hindi"
     },
-    "forced_note": "English is switched on for this demo."
+    "forced_note": "English is switched on for this demo.",
+    "fallback_notice": "{{language}} is not available now. The screen is showing another language."
   },
   "actions": {
     "save": "Save",
@@ -184,7 +193,21 @@
     "doctor_joined_call": "Doctor joined the call",
     "agent_left_call": "Agent left the call",
     "vehicle_breakdown": "Vehicle cannot move",
-    "vehicle_moving_again": "Vehicle moving again"
+    "vehicle_moving_again": "Vehicle moving again",
+    "night_decision": "Night decision",
+    "released": "Released for dispatch",
+    "farmer_confirmed": "Farmer confirmed treatment is complete",
+    "farmer_not_complete": "Farmer says treatment is not complete",
+    "confirmation_expired": "Farmer did not answer",
+    "reopened": "Case reopened",
+    "backup_requested": "Backup requested",
+    "backup_added": "Backup unit added",
+    "backup_cancelled": "Backup request closed",
+    "rating_by_phone": "Rating given on a phone call",
+    "captured_offline": "Done on the phone at {{phone}}, reached the office at {{synced}}",
+    "late_sync": "Sent after {{hours}} hours without network",
+    "clock_skew": "The phone clock looked wrong, so the office time was used",
+    "captured_offline_icon": "Captured offline"
   },
   "mobile": {
     "back": "Back",
@@ -241,5 +264,13 @@
     "van": "Ambulance, 3D picture",
     "bike": "Bike ambulance, 3D picture",
     "turn_hint": "Drag to turn"
+  },
+  "export": {
+    "not_recorded": "The download could not be recorded, so it was not started. Try again."
+  },
+  "area": {
+    "urban": "Urban",
+    "rural": "Rural",
+    "remote": "Remote"
   }
 }

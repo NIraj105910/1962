@@ -15,7 +15,9 @@
     "open_existing": "Open existing case",
     "dismiss": "Dismiss",
     "missed_toast": "Missed call from {{phone}}.",
-    "answer_failed": "Could not attach the call. Try again."
+    "answer_failed": "Could not attach the call. Try again.",
+    "dialled": "Dialled: {{number}}",
+    "ivr": "IVR: {{choice}}, language {{language}}"
   },
   "list": {
     "page_title": "Call logs",
@@ -70,7 +72,20 @@
     "search_invalid": "Enter digits only.",
     "date_invalid": "The end date must be on or after the start date.",
     "date_too_long": "Choose 31 days or fewer.",
-    "end_failed": "Could not end the call. Try again."
+    "end_failed": "Could not end the call. Try again.",
+    "col_dialled": "Dialled number",
+    "col_ivr": "IVR choice",
+    "tag_unmapped": "Unmapped number",
+    "filter_dialled": "Dialled number",
+    "filter_dialled_all": "Any dialled number",
+    "filter_ivr": "IVR choice",
+    "filter_ivr_all": "Any IVR choice",
+    "ivr_left": "Left in the IVR: {{step}}",
+    "ivr_step_language": "language step",
+    "ivr_step_menu": "main menu",
+    "ivr_choice": "{{choice}}, {{language}}",
+    "ivr_none": "Not used",
+    "outcome_abandoned_ivr": "Abandoned in the IVR"
   },
   "live": {
     "title": "On a call",
@@ -112,7 +127,9 @@
       "agent": "Agent",
       "disposition": "Disposition",
       "remark": "Remark",
-      "case": "Case"
+      "case": "Case",
+      "dialled": "Dialled number",
+      "ivr": "IVR choice"
     },
     "campaign": {
       "helpline": "Helpline",
@@ -157,5 +174,37 @@
     "fleet_record": "Off-road record",
     "more": "+{{count}} more",
     "needs_vehicle": "Needs new vehicle"
+  },
+  "backup": {
+    "title": "{{count}} crew asked for backup",
+    "line": "{{vehicle}} · case {{caseId}} · {{place}} · needs {{count}} more unit(s) · {{reason}}",
+    "waiting": "Waiting {{minutes}} min",
+    "overdue": "Waiting {{minutes}} min, over the {{limit}} min target",
+    "add_unit": "Add unit",
+    "open_case": "Open case",
+    "more": "And {{count}} more",
+    "needs_unit": "Crew needs another unit",
+    "reason_more_animals": "more animals",
+    "reason_need_doctor": "needs a doctor",
+    "reason_bigger_vehicle": "needs a bigger vehicle",
+    "reason_dangerous": "unsafe place",
+    "reason_other": "other"
+  },
+  "ivr": {
+    "choice": {
+      "none": "Did not use the IVR",
+      "abandoned": "Left in the IVR",
+      "timeout": "No key pressed (sent to an agent)",
+      "emergency_queue": "Emergency",
+      "advice_queue": "Advice",
+      "grievance_line": "Complaint or feedback",
+      "agent": "Agent"
+    },
+    "language": {
+      "en": "English",
+      "hi": "Hindi",
+      "kn": "Kannada",
+      "or": "Odia"
+    }
   }
 }

@@ -11,5 +11,33 @@
     "camera_off": "କ୍ୟାମେରା ବନ୍ଦ",
     "end": "କଲ୍ କାଟନ୍ତୁ",
     "low_bandwidth_banner": "କମ୍ ନେଟୱାର୍କ: କେବଳ ଫଟୋ ଓ ବାର୍ତ୍ତା"
+  },
+  "rx": {
+    "follow_up_title": "Follow-up",
+    "follow_up_days": "In {{count}} days",
+    "follow_up_none": "No follow-up",
+    "follow_up_date": "Follow-up date",
+    "follow_up_note": "Note for the follow-up (optional)",
+    "follow_up_error_past": "Choose a date after today.",
+    "follow_up_error_too_far": "Choose a date within {{count}} days.",
+    "follow_up_error_invalid": "Enter a valid date.",
+    "follow_up_line": "Follow-up on {{date}}"
+  },
+  "mode": {
+    "phone_fallback": "Phone (weak network)"
+  },
+  "phone": {
+    "call_farmer": "Call farmer on phone",
+    "banner_title": "{{name}} has a weak connection",
+    "banner_body": "Call {{number}} on the phone now.",
+    "ringing": "Calling {{number}}. Waiting for the farmer to answer.",
+    "on_call": "On the phone with {{number}}.",
+    "call_now": "Call now",
+    "calling_toast": "Calling the farmer.",
+    "drops": "The link dropped {{count}} time(s) in this call."
+  },
+  "queue": {
+    "waiting_chip": "ଅପେକ୍ଷା {{minutes}} ମି (ସୀମା {{limit}})",
+    "waiting_chip_over": "ଅପେକ୍ଷା {{minutes}} ମି, {{limit}} ସୀମା ଅତିକ୍ରମ"
   }
 }

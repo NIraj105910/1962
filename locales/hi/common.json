@@ -38,7 +38,15 @@
     "dispatch": "लक्ष्य के भीतर वाहन रवानगी",
     "platformUptime": "प्लेटफ़ॉर्म उपलब्धता",
     "gpsCompliance": "जीपीएस अनुपालन",
-    "satisfaction": "संतुष्टि"
+    "satisfaction": "संतुष्टि",
+    "complaintAcknowledge": "Complaints acknowledged in time",
+    "complaintResolution": "Complaints resolved in time",
+    "callAbandoned": "छोड़ी गई कॉल",
+    "callAttended": "उठाई गई कॉल",
+    "confirmTime": "आपातकालीन बुकिंग समय पर पक्की",
+    "videoConnect": "वीडियो परामर्श समय पर जुड़ा",
+    "seatAvailability": "सीट उपलब्धता",
+    "recordAccuracy": "उपचार रिकॉर्ड की शुद्धता"
   },
   "sample_data": {
     "marker": "नमूना डेटा",
@@ -55,7 +63,8 @@
       "or": "Odia",
       "hi": "Hindi"
     },
-    "forced_note": "इस प्रदर्शन के लिए अंग्रेज़ी चालू है।"
+    "forced_note": "इस प्रदर्शन के लिए अंग्रेज़ी चालू है।",
+    "fallback_notice": "{{language}} is not available now. The screen is showing another language."
   },
   "actions": {
     "save": "सहेजें",
@@ -185,7 +194,21 @@
     "doctor_joined_call": "Doctor joined the call",
     "agent_left_call": "Agent left the call",
     "vehicle_breakdown": "Vehicle cannot move",
-    "vehicle_moving_again": "Vehicle moving again"
+    "vehicle_moving_again": "Vehicle moving again",
+    "night_decision": "Night decision",
+    "released": "Released for dispatch",
+    "farmer_confirmed": "Farmer confirmed treatment is complete",
+    "farmer_not_complete": "Farmer says treatment is not complete",
+    "confirmation_expired": "Farmer did not answer",
+    "reopened": "Case reopened",
+    "backup_requested": "Backup requested",
+    "backup_added": "Backup unit added",
+    "backup_cancelled": "Backup request closed",
+    "rating_by_phone": "Rating given on a phone call",
+    "captured_offline": "फ़ोन पर {{phone}} बजे हुआ, कार्यालय में {{synced}} बजे पहुँचा",
+    "late_sync": "{{hours}} घंटे बिना नेटवर्क के बाद भेजा गया",
+    "clock_skew": "फ़ोन की घड़ी गलत लगी, इसलिए कार्यालय का समय लिया गया",
+    "captured_offline_icon": "नेटवर्क के बिना दर्ज"
   },
   "mobile": {
     "back": "वापस",
@@ -242,5 +265,13 @@
     "van": "Ambulance, 3D picture",
     "bike": "Bike ambulance, 3D picture",
     "turn_hint": "Drag to turn"
+  },
+  "export": {
+    "not_recorded": "The download could not be recorded, so it was not started. Try again."
+  },
+  "area": {
+    "urban": "शहरी",
+    "rural": "ग्रामीण",
+    "remote": "दूरस्थ"
   }
 }

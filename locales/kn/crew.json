@@ -41,7 +41,16 @@
     "otp_sent_to": "{{phone}} ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ",
     "change_number": "ಸಂಖ್ಯೆ ಬದಲಿಸಿ",
     "sign_in": "ಸೈನ್ ಇನ್",
-    "needs_network": "ಸೈನ್ ಇನ್ ಮಾಡಲು ನೆಟ್‌ವರ್ಕ್ ಬೇಕು."
+    "needs_network": "ಸೈನ್ ಇನ್ ಮಾಡಲು ನೆಟ್‌ವರ್ಕ್ ಬೇಕು.",
+    "demo_continue": "Continue as demo crew",
+    "demo_code_hint": "Demo code: {{code}}",
+    "demo_no_crew": "No sample crew is available. Sign in with a number.",
+    "demo_access_label": "ಡೆಮೊ ಕೋಡ್",
+    "demo_access_help": "ಪ್ರಸ್ತುತಪಡಿಸುವವರಿಂದ ಡೆಮೊ ಕೋಡ್ ಕೇಳಿ.",
+    "demo_code_wrong": "ಈ ಡೆಮೊ ಕೋಡ್ ಸರಿಯಿಲ್ಲ. ಪ್ರಸ್ತುತಪಡಿಸುವವರೊಂದಿಗೆ ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "demo_gate_title": "ಡೆಮೊ ತೆರೆಯಿರಿ",
+    "demo_gate_body": "ಈ ಸಿಬ್ಬಂದಿ ಫೋನ್ ತೆರೆಯಲು ಡೆಮೊ ಕೋಡ್ ಬರೆಯಿರಿ.",
+    "demo_gate_open": "ಡೆಮೊ ತೆರೆಯಿರಿ"
   },
   "home": {
     "greeting": "ನಮಸ್ಕಾರ, {{name}}",
@@ -168,7 +177,8 @@
     "far_title": "ನೀವು ಸ್ಥಳದಿಂದ ದೂರ ಇರುವಂತಿದೆ.",
     "far_body": "ನಕ್ಷೆಯಲ್ಲಿ ಜಮೀನಿನಿಂದ {{distance}} ಇದೆ.",
     "confirm": "ನಾವು ಇಲ್ಲೇ ಇದ್ದೇವೆ",
-    "not_yet": "ಇನ್ನೂ ಇಲ್ಲ"
+    "not_yet": "ಇನ್ನೂ ಇಲ್ಲ",
+    "village_note": "ಗ್ರಾಮ ಮಾತ್ರ ತಿಳಿದಿದೆ, ಆದ್ದರಿಂದ ಪಿನ್‌ನಿಂದ {{distance}} ವರೆಗೆ ಅನುಮತಿ ಇದೆ."
   },
   "treatment": {
     "title": "ಚಿಕಿತ್ಸೆ",
@@ -393,5 +403,42 @@
     "to": "To date",
     "clear": "Clear dates",
     "none": "No cases in these dates."
+  },
+  "duty": {
+    "place_note": "Position saved with your check-in",
+    "place_vehicle": "Your phone gave no position. The vehicle position was saved.",
+    "place_none": "No position could be saved."
+  },
+  "backup": {
+    "request": "Request backup",
+    "ask_again": "Ask again",
+    "cancel": "No longer needed",
+    "title": "Request backup",
+    "why": "Why do you need more help?",
+    "reason_more_animals": "More animals",
+    "reason_need_doctor": "Need a doctor",
+    "reason_bigger_vehicle": "Need a bigger vehicle",
+    "reason_dangerous": "Unsafe place",
+    "reason_other": "Other",
+    "units": "Units needed",
+    "fewer": "Fewer units",
+    "more": "More units",
+    "note": "Note (optional)",
+    "send": "Send request",
+    "sent": "Request sent to the call centre.",
+    "waiting": "Waiting for {{count}} more unit(s)",
+    "added": "{{count}} extra unit(s) on the way"
+  },
+  "offline": {
+    "warn": "{{hours}} ಗಂಟೆಗಳಿಂದ ನೆಟ್‌ವರ್ಕ್ ಇಲ್ಲ. ನಿಮ್ಮ ಕೆಲಸ ಈ ಫೋನ್‌ನಲ್ಲಿ ಉಳಿದಿದೆ. ಬೇಗ ಸಂಪರ್ಕಿಸಿ.",
+    "limit": "{{hours}} ಗಂಟೆಗಳಿಂದ ನೆಟ್‌ವರ್ಕ್ ಇಲ್ಲ. ಇದು ಮಿತಿ. ಕೆಲಸ ಕಳುಹಿಸಲು ಸಂಪರ್ಕಿಸಿ.",
+    "last_updated": "ಕಚೇರಿ ಮಾಹಿತಿ {{time}} ವರೆಗಿನದು",
+    "retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+    "discard": "ತೆಗೆದುಹಾಕಿ",
+    "discard_confirm": "ಈ ಕ್ರಿಯೆಯನ್ನು ತೆಗೆಯಬೇಕೇ? ಇದನ್ನು ಕಚೇರಿಗೆ ಕಳುಹಿಸುವುದಿಲ್ಲ.",
+    "keep": "ಇರಲಿ",
+    "discarded": "ಕ್ರಿಯೆ ತೆಗೆಯಲಾಗಿದೆ.",
+    "cannot_discard": "ಈ ಕ್ರಿಯೆಯನ್ನು ತೆಗೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ.",
+    "failed_reason": "ಕಚೇರಿ ಇದನ್ನು ಒಪ್ಪಲಿಲ್ಲ: {{reason}}"
   }
 }

@@ -1,3 +1,23 @@
 {
-  "_review": "draft-machine-translation"
+  "_review": "draft-machine-translation",
+  "launcher": {
+    "persona_department_user": "Reviews service levels, complaints, availability and reports; watches the operations dashboard and payments (view only)."
+  },
+  "sim": {
+    "force_payment_result": "Next online payment result",
+    "force_payment_auto": "Automatic",
+    "force_payment_success": "Success",
+    "force_payment_failed": "Failed",
+    "force_payment_pending": "Pending",
+    "force_payment_help": "Applies to the next sample online payment only.",
+    "call_dialled_label": "डायल किया गया नंबर",
+    "call_dialled_random": "यादृच्छिक (अधिकतर मुख्य)",
+    "call_via_ivr": "IVR कीपैड से",
+    "ivr_sent": "कॉल IVR से कतार में पहुँची",
+    "ivr_hung_up": "कॉल करने वाले ने IVR में फ़ोन रखा (छोड़ी गई)"
+  },
+  "presenter_code": {
+    "label": "क्रू डेमो कोड",
+    "help": "जब क्रू डेमो लिंक या डेमो साइन-इन बटन माँगे तब यह कोड लिखें। केवल प्रस्तुतकर्ता इसे देखता है।"
+  }
 }

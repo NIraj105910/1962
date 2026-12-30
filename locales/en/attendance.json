@@ -25,7 +25,9 @@
     "flag_not_in": "Not checked in yet",
     "flag_no_check_out": "No check-out",
     "flag_corrected": "Corrected",
-    "flag_not_on_roster": "Not on roster"
+    "flag_not_on_roster": "Not on roster",
+    "flag_far_from_base": "Far from base",
+    "flag_no_place": "No place"
   },
   "flag": {
     "on_time": "On time",
@@ -35,7 +37,9 @@
     "leave": "On leave",
     "not_on_roster": "Not on roster",
     "no_check_out": "No check-out",
-    "corrected": "Corrected"
+    "corrected": "Corrected",
+    "far_from_base": "Far from base",
+    "no_place": "No place"
   },
   "source": {
     "app": "App sign-in",
@@ -65,7 +69,8 @@
     "on_leave": "On leave",
     "add": "Add person",
     "change": "Change for this day",
-    "nobody": "Nobody rostered"
+    "nobody": "Nobody rostered",
+    "target": "Target {{percent}}%"
   },
   "daily": {
     "date": "Date",
@@ -84,7 +89,10 @@
     "correct": "Correct",
     "original": "Was: in {{checkIn}}, out {{checkOut}}",
     "empty": "Nobody was rostered on {{date}}.",
-    "empty_filtered": "No entries match these filters."
+    "empty_filtered": "No entries match these filters.",
+    "col_place": "Place",
+    "place_out": "Out:",
+    "exceptions": "Exceptions"
   },
   "correct": {
     "title": "Correct attendance",
@@ -125,5 +133,46 @@
     "full": "All seats of this shift are filled.",
     "nothing_to_copy": "Last week has no roster to copy.",
     "self": "You cannot correct your own attendance."
+  },
+  "place": {
+    "at_base": "At base",
+    "from_base": "{{distance}} m from base",
+    "far": "Far from base ({{distance}} km)",
+    "none": "No place recorded",
+    "source_phone": "From the phone",
+    "source_vehicle": "From the vehicle position",
+    "approx": "approx.",
+    "map_note": "The line runs from the base of the unit to where the check-in happened."
+  },
+  "seatplan": {
+    "title": "Seat plan",
+    "plan": "Plan",
+    "rostered": "Rostered",
+    "present": "Present",
+    "peak": "Used peak",
+    "edit": "Edit seat plan",
+    "old_plan": "This day keeps an earlier seat plan",
+    "hint": "Answer-time target missed this month: consider more seats (peak use {{percent}} percent of plan in {{shift}})."
+  },
+  "cover": {
+    "view": "View",
+    "by_shift": "By shift",
+    "by_hours": "24 hours",
+    "title": "24-hour cover",
+    "hour": "Hour",
+    "col_cover": "Seats staffed against plan",
+    "col_shifts": "Shifts",
+    "hour_full": "Full",
+    "hour_short": "Short",
+    "hour_gap": "Gap",
+    "planned": "planned",
+    "extra": "extra",
+    "of": "{{staffed}} of {{plan}}",
+    "gaps_title": "Gaps",
+    "no_gaps": "No gaps today",
+    "gap_line": "{{staffed}} of {{plan}} seats ({{percent}} percent)",
+    "min_note": "An hour below {{percent}} percent of plan is a Gap.",
+    "print": "Print",
+    "heat_title": "Next {{days}} days"
   }
 }

@@ -1,3 +1,43 @@
 {
-  "_review": "draft-machine-translation"
+  "_review": "draft-machine-translation",
+  "stops": {
+    "on_road": "ରାସ୍ତାରେ",
+    "ign_unknown": "ରିପୋର୍ଟ ନାହିଁ",
+    "ign_on": "ଇଞ୍ଜିନ୍ ଚାଲୁ",
+    "ign_off": "ଇଞ୍ଜିନ୍ ବନ୍ଦ",
+    "col_place": "ସ୍ଥାନ",
+    "col_start": "ଠାରୁ",
+    "col_end": "ପର୍ଯ୍ୟନ୍ତ",
+    "col_minutes": "ମିନିଟ୍",
+    "col_kind": "ପ୍ରକାର",
+    "col_case": "କେସ୍",
+    "col_ignition": "ଇଞ୍ଜିନ୍",
+    "kind_idle": "ନିଷ୍କ୍ରିୟ",
+    "kind_stopped": "ଅଟକିଛି",
+    "at_case": "କେସ୍ ରେ",
+    "sample_visit": "ନମୂନା ଭ୍ରମଣ",
+    "summary_count": "ଅଟକ",
+    "summary_stopped": "ଅଟକିଥିଲା (ମିନିଟ୍)",
+    "summary_idle": "ନିଷ୍କ୍ରିୟ (ମିନିଟ୍)",
+    "summary_longest": "ସବୁଠୁ ଲମ୍ବା (ମିନିଟ୍)",
+    "summary_title": "ଗାଡ଼ି ଓ ଦିନ ଅନୁସାରେ",
+    "list_title": "ପ୍ରତ୍ୟେକ ଅଟକ",
+    "card_count": "ଅଟକ",
+    "card_stopped": "ଅଟକିବା ମିନିଟ୍",
+    "card_idle": "ନିଷ୍କ୍ରିୟ ମିନିଟ୍",
+    "card_longest": "ସବୁଠୁ ଲମ୍ବା ଅଟକ (ମିନିଟ୍)",
+    "note": "{{metres}} ମି ଭିତରେ {{minutes}} ମିନିଟ୍ କିମ୍ବା ଅଧିକ ରହିଲେ ଅଟକ। ବେସ୍ ରେ ସମୟ ଗଣାଯାଏ ନାହିଁ। ପୁରୁଣା ଦିନର ସ୍ଥିତି ନମୂନା ତଥ୍ୟ।",
+    "note_no_ignition": "{{metres}} ମି ଭିତରେ {{minutes}} ମିନିଟ୍ କିମ୍ବା ଅଧିକ ରହିଲେ ଅଟକ। ଏହି ଉପକରଣ ଇଞ୍ଜିନ୍ ସ୍ଥିତି ଜଣାଏ ନାହିଁ, ତେଣୁ ନିଷ୍କ୍ରିୟ ସମୟ ଦେଖାଯାଏ ନାହିଁ। ପୁରୁଣା ଦିନର ସ୍ଥିତି ନମୂନା ତଥ୍ୟ।",
+    "no_data": "{{count}} ଗାଡ଼ିର ଏହି ସମୟରେ ସ୍ଥିତି ନାହିଁ।",
+    "empty": "ଏହି ସମୟରେ କୌଣସି ଅଟକ ନାହିଁ।",
+    "min_minutes": "ତାଲିକାରେ ସର୍ବନିମ୍ନ ଅଟକ",
+    "minutes_value": "{{count}} ମିନିଟ୍",
+    "include_case_stops": "କେସ୍ ରେ ଅଟକ ଅନ୍ତର୍ଭୁକ୍ତ କରନ୍ତୁ",
+    "print": "ପ୍ରିଣ୍ଟ"
+  },
+  "rep": {
+    "tab": {
+      "stops": "ନିଷ୍କ୍ରିୟ ଓ ଅଟକ"
+    }
+  }
 }

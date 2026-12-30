@@ -19,7 +19,8 @@
     "question": "Do you want to complain?",
     "body": "A person will look at it.",
     "yes": "Yes, complain",
-    "no": "No"
+    "no": "No",
+    "already_open": "Your complaint {{ticketNo}} is already open"
   },
   "thanks": {
     "title": "Thank you.",

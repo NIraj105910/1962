@@ -1,3 +1,22 @@
 {
-  "_review": "draft-machine-translation"
+  "_review": "draft-machine-translation",
+  "crew": {
+    "not_checked_in": "Crew not checked in",
+    "missing_roles": "Not checked in: {{roles}}",
+    "confirm_assign": "Crew has not checked in. Assign anyway?",
+    "blocked": "Crew not checked in",
+    "assign_anyway": "Assign anyway"
+  },
+  "ineligible": {
+    "crew_not_checked_in": "Crew not checked in ({{detail}})",
+    "already_on_case": "Already on this case"
+  },
+  "add_unit": {
+    "title": "Add a unit to this case",
+    "already_on_case": "Already on this case",
+    "assign": "Add {{vehicle}}",
+    "toast": "{{vehicle}} added to case {{caseId}}.",
+    "bike_warning": "A bike has no doctor on board.",
+    "more_than_asked": "More units than the crew asked for."
+  }
 }

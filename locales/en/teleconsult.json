@@ -24,7 +24,9 @@
     "empty_waiting_title": "Nobody is waiting",
     "empty_waiting_body": "New requests from the farmer app and the call centre appear here.",
     "empty_in_progress": "No consultation is in progress.",
-    "empty_done": "No consultation has been completed today."
+    "empty_done": "No consultation has been completed today.",
+    "waiting_chip": "Waiting {{minutes}} min (limit {{limit}})",
+    "waiting_chip_over": "Waiting {{minutes}} min, over the limit of {{limit}}"
   },
   "add": {
     "title": "Add a caller to the queue",
@@ -40,7 +42,8 @@
     "video": "Video",
     "audio": "Audio only",
     "low_bandwidth": "Low bandwidth",
-    "low_bandwidth_info": "Low-bandwidth mode stops video and sound. You and the farmer exchange photos and text."
+    "low_bandwidth_info": "Low-bandwidth mode stops video and sound. You and the farmer exchange photos and text.",
+    "phone_fallback": "Phone (weak network)"
   },
   "call": {
     "simulated": "Simulated call",
@@ -145,7 +148,16 @@
     "sent_toast": "Prescription {{prescriptionNo}} sent to {{phone}}.",
     "write_another": "Write another",
     "download_pdf": "Download PDF",
-    "pdf_failed": "The PDF could not be made. Try again."
+    "pdf_failed": "The PDF could not be made. Try again.",
+    "follow_up_title": "Follow-up",
+    "follow_up_days": "In {{count}} days",
+    "follow_up_none": "No follow-up",
+    "follow_up_date": "Follow-up date",
+    "follow_up_note": "Note for the follow-up (optional)",
+    "follow_up_error_past": "Choose a date after today.",
+    "follow_up_error_too_far": "Choose a date within {{count}} days.",
+    "follow_up_error_invalid": "Enter a valid date.",
+    "follow_up_line": "Follow-up on {{date}}"
   },
   "convert": {
     "button": "Convert to visit",
@@ -214,5 +226,15 @@
     "accepted": "Accepted",
     "declined": "Declined",
     "solved": "Solved without a visit"
+  },
+  "phone": {
+    "call_farmer": "Call farmer on phone",
+    "banner_title": "{{name}} has a weak connection",
+    "banner_body": "Call {{number}} on the phone now.",
+    "ringing": "Calling {{number}}. Waiting for the farmer to answer.",
+    "on_call": "On the phone with {{number}}.",
+    "call_now": "Call now",
+    "calling_toast": "Calling the farmer.",
+    "drops": "The link dropped {{count}} time(s) in this call."
   }
 }

@@ -5,7 +5,8 @@
     "grid": "Hour by hour",
     "vehicles": "Vehicle-wise",
     "register": "Case register",
-    "unavailed": "Un-availed cases"
+    "unavailed": "Un-availed cases",
+    "audit": "ରେକର୍ଡ ଅଡିଟ୍"
   },
   "mis": {
     "note": "Days older than the case rows come from daily totals; unattended, outgoing, mortality and feedback calls on those days are simulated. With a district chosen, calls without a case are left out.",
@@ -115,5 +116,64 @@
       "male": "Male",
       "female": "Female"
     }
+  },
+  "pack": {
+    "section_complaints": "Complaints",
+    "col": {
+      "measure": "Measure",
+      "value": "Value",
+      "target": "Target",
+      "result": "Result"
+    },
+    "met": "Met",
+    "not_met": "Not met",
+    "not_applicable": "Not applicable",
+    "complaints_raised": "Complaints raised",
+    "complaints_ack_in_time": "Acknowledged in time",
+    "complaints_resolve_in_time": "Resolved in time",
+    "complaints_resolved_late": "Resolved late",
+    "complaints_still_open": "Still open",
+    "complaints_overdue_now": "Overdue now",
+    "complaints_median_ack": "Median hours to acknowledge",
+    "complaints_median_resolve": "Median days to resolve",
+    "section_indicators": "ସେବା-ସ୍ତର ସୂଚକ",
+    "indicator_callAbandoned": "ପରିତ୍ୟକ୍ତ କଲ୍",
+    "indicator_callAttended": "ଗ୍ରହଣ କରାଯାଇଥିବା କଲ୍",
+    "indicator_confirmTime": "ଜରୁରୀ ବୁକିଂ ସମୟରେ ନିଶ୍ଚିତ",
+    "indicator_videoConnect": "ଭିଡିଓ ପରାମର୍ଶ ସମୟରେ ଯୋଡ଼ାଗଲା",
+    "indicator_seatAvailability": "ସିଟ୍ ଉପଲବ୍ଧତା",
+    "indicator_recordAccuracy": "ଚିକିତ୍ସା ରେକର୍ଡ ସଠିକତା"
+  },
+  "audit": {
+    "col_case": "ମାମଲା",
+    "col_record": "ଚିକିତ୍ସା ରେକର୍ଡ",
+    "col_status": "ସ୍ଥିତି",
+    "sample_record": "ନମୁନା ରେକର୍ଡ",
+    "medicines": "{{count}} ଔଷଧ",
+    "photos": "{{count}} ଫଟୋ",
+    "status_pending": "ଯାଞ୍ଚ ବାକି",
+    "status_correct": "ସଠିକ୍",
+    "status_incorrect": "ସଠିକ୍ ନୁହେଁ",
+    "cannot_own": "ଏହି ମାମଲା ଆପଣ ସମ୍ଭାଳିଥିଲେ, ତେଣୁ ଅନ୍ୟ ସମୀକ୍ଷକ ଯାଞ୍ଚ କରିବେ।",
+    "mark_correct": "ସଠିକ୍ ଚିହ୍ନଟ କରନ୍ତୁ",
+    "mark_incorrect": "ସଠିକ୍ ନୁହେଁ ଚିହ୍ନଟ କରନ୍ତୁ",
+    "month": "ମାସ",
+    "closed": "ମାସ ବନ୍ଦ",
+    "closed_toast": "ମାସ ବନ୍ଦ। ସଠିକତା ଅଙ୍କ ଅନ୍ତିମ।",
+    "close_month": "ମାସ ବନ୍ଦ କରନ୍ତୁ",
+    "sample_line": "ନମୁନା: ମାସରେ ବନ୍ଦ ମାମଲାର {{percent}}%।",
+    "sum_sampled": "ନମୁନାରେ",
+    "sum_checked": "ଯାଞ୍ଚ ହୋଇଥିବା",
+    "sum_correct": "ସଠିକ୍",
+    "sum_incorrect": "ସଠିକ୍ ନୁହେଁ",
+    "sum_accuracy": "ସଠିକତା",
+    "empty": "ଏହି ମାସ ନମୁନା ପାଇଁ ବନ୍ଦ ମାମଲା ନାହିଁ।",
+    "draw_again": "ନମୁନା ପୁଣି ବାଛନ୍ତୁ",
+    "cancel": "ବାତିଲ୍",
+    "save_mark": "ଚିହ୍ନ ସଞ୍ଚୟ",
+    "reasons_label": "କାରଣ",
+    "note_label": "ଟିପ୍ପଣୀ",
+    "error_reason": "ଅତିକମ୍‌ରେ ଗୋଟିଏ କାରଣ ବାଛନ୍ତୁ।",
+    "error_note": "ଗୋଟିଏ ଛୋଟ ଟିପ୍ପଣୀ ଯୋଗ କରନ୍ତୁ।"
   }
 }

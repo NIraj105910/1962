@@ -1,3 +1,70 @@
 {
-  "_review": "draft-machine-translation"
+  "_review": "draft-machine-translation",
+  "view_only_note": "View only: you can see payments and receipts, but not change them.",
+  "masked_phone_hint": "Phone numbers show the last four digits only.",
+  "receipt": {
+    "col_item": "Item",
+    "col_qty": "Qty",
+    "col_amount": "Amount (₹)",
+    "total": "Total",
+    "line_visit": "Veterinary visit, {{species}} ({{category}})",
+    "line_visit_plain": "Veterinary visit",
+    "line_free_stray": "Veterinary visit, free for stray animals",
+    "line_discount": "Discount",
+    "line_subscription_used": "Subscription visit used ({{left}} left)",
+    "line_subscription_used_plain": "Subscription visit used",
+    "line_medicine_included": "{{name}} {{quantity}} {{unit}}, included",
+    "line_plan": "Subscription plan, {{visits}} visits in {{months}} months",
+    "valid_between": "Valid {{from}} to {{to}}",
+    "paid_later_note": "Paid later, on {{date}}.",
+    "cash_note": "Paid in cash to the team.",
+    "lines_unchecked": "The lines could not be checked against the amount paid.",
+    "plan_service": "Subscription plan"
+  },
+  "status": {
+    "pending_age": "Pending {{minutes}} min",
+    "failed_upi": "Failed (UPI)",
+    "failed_card": "Failed (card)",
+    "failed_wallet": "Failed (wallet)"
+  },
+  "headline": {
+    "pending": "Pending"
+  },
+  "recon": {
+    "not_settled_title": "Not settled",
+    "not_settled_none": "No pending online payments.",
+    "not_settled": "Not settled for {{minutes}} min"
+  },
+  "tab": {
+    "statement": "ಆದಾಯ ಹೇಳಿಕೆ"
+  },
+  "statement": {
+    "title": "{{month}} ರ ಆದಾಯ ಹೇಳಿಕೆ",
+    "month": "ತಿಂಗಳು",
+    "district": "ಜಿಲ್ಲೆ",
+    "all_districts": "ಎಲ್ಲಾ ಜಿಲ್ಲೆಗಳು",
+    "print": "ಮುದ್ರಿಸಿ",
+    "finalised_on": "ಅಂತಿಮಗೊಳಿಸಲಾಗಿದೆ {{date}}",
+    "draft": "ಅಂತಿಮಗೊಳಿಸಿಲ್ಲ",
+    "no_collections": "ಈ ತಿಂಗಳಲ್ಲಿ ಯಾವುದೇ ಸಂಗ್ರಹ ಇಲ್ಲ.",
+    "by_method": "ರೈತರಿಂದ ಸಂಗ್ರಹ, ವಿಧಾನದ ಪ್ರಕಾರ",
+    "by_kind": "ಶುಲ್ಕದ ಪ್ರಕಾರ",
+    "by_district": "ಜಿಲ್ಲೆಯ ಪ್ರಕಾರ",
+    "method_card": "ಕಾರ್ಡ್",
+    "method_wallet": "ವಾಲೆಟ್",
+    "method_cash": "ನಗದು",
+    "method_deferred_later": "ಬಾಕಿ ನಂತರ ಸಂಗ್ರಹ",
+    "kind_visit": "ಭೇಟಿ ಶುಲ್ಕ",
+    "kind_subscription": "ಮಾರಾಟವಾದ ಚಂದಾದಾರಿಕೆ ಯೋಜನೆಗಳು",
+    "collected": "ರೈತರಿಂದ ಸಂಗ್ರಹ",
+    "refunds": "ಮರುಪಾವತಿ ಮತ್ತು ವಿನಾಯಿತಿ",
+    "net": "ನಿವ್ವಳ ಸಂಗ್ರಹ",
+    "owed": "ಇನ್ನೂ ಬಾಕಿ",
+    "netting": "ಏಜೆನ್ಸಿ ಇನ್ವಾಯ್ಸ್ ಹೊಂದಾಣಿಕೆ",
+    "invoice_amount": "ತಿಂಗಳ ಏಜೆನ್ಸಿ ಇನ್ವಾಯ್ಸ್ ಮೊತ್ತ",
+    "payable": "ಏಜೆನ್ಸಿಗೆ ಪಾವತಿಸಬೇಕಾದ ಮೊತ್ತ",
+    "save_invoice": "ಇನ್ವಾಯ್ಸ್ ಉಳಿಸಿ",
+    "finalise": "ಹೇಳಿಕೆಯನ್ನು ಅಂತಿಮಗೊಳಿಸಿ",
+    "reopen": "ಮರು ತೆರೆಯಿರಿ"
+  }
 }

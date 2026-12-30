@@ -20,7 +20,8 @@
     "question": "क्या शिकायत करनी है?",
     "body": "एक व्यक्ति इसे देखेगा।",
     "yes": "हाँ, शिकायत करें",
-    "no": "नहीं"
+    "no": "नहीं",
+    "already_open": "Your complaint {{ticketNo}} is already open"
   },
   "thanks": {
     "title": "धन्यवाद।",

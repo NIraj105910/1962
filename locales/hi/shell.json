@@ -38,6 +38,31 @@
     "purchase_orders": "ऑर्डर",
     "purchase_bills": "बिल",
     "medicine_list": "दवा सूची",
-    "fleet_reports": "रिपोर्ट"
+    "fleet_reports": "रिपोर्ट",
+    "section_command": "कमांड सेंटर",
+    "command_overview": "अवलोकन",
+    "command_vehicles": "वाहन",
+    "command_recordings": "रिकॉर्डिंग",
+    "command_alerts": "अलर्ट",
+    "command_setup": "सेटअप",
+    "animals": "पशु इतिहास"
+  },
+  "roles": {
+    "farmer": "किसान या पशु मालिक",
+    "call_agent": "कॉल सेंटर एजेंट",
+    "centre_doctor": "टेली-पशु चिकित्सक",
+    "centre_manager": "सेंटर मैनेजर",
+    "field_doctor": "पशु चिकित्सक (फील्ड)",
+    "paravet": "पशु चिकित्सा सहायक",
+    "driver": "चालक-सह-परिचर",
+    "regional_coordinator": "क्षेत्रीय समन्वयक",
+    "grievance_officer": "शिकायत अधिकारी",
+    "inventory_manager": "इन्वेंटरी प्रबंधक",
+    "finance_mis_lead": "वित्त और एमआईएस प्रमुख",
+    "admin": "तकनीकी / आईटी प्रमुख (एडमिन)",
+    "agency_management": "एजेंसी प्रबंधन",
+    "department_user": "विभाग: राज्य और निदेशालय",
+    "dept_district_block": "विभाग: जिला और ब्लॉक",
+    "super_admin": "सुपर एडमिन"
   }
 }

@@ -1,3 +1,80 @@
 {
-  "_review": "draft-machine-translation"
+  "_review": "draft-machine-translation",
+  "permissions": {
+    "acknowledge": "कमांड सेंटर अलर्ट स्वीकार करें और हल करें",
+    "listen": "कॉल रिकॉर्डिंग सुनें",
+    "setup": "कमांड सेंटर का सेटअप बदलें",
+    "download": "कॉल रिकॉर्डिंग डाउनलोड करें",
+    "evidence": "See the recording and trip trail of a complaint's case (view only)",
+    "reopen": "Reopen a closed case the farmer says is not complete",
+    "manage": "Start and end own shift and hand over open cases",
+    "languages": "Edit languages",
+    "review": "उपचार रिकॉर्ड की जाँच (सही या गलत चिह्नित करें)"
+  },
+  "audit_log": {
+    "action": {
+      "command_setup_changed": "कमांड सेंटर सेटअप बदला",
+      "command_alert_acknowledged": "अलर्ट स्वीकार किया",
+      "command_alert_resolved": "अलर्ट सुलझाया",
+      "command_alert_assigned": "अलर्ट सौंपा",
+      "command_alert_commented": "अलर्ट पर टिप्पणी जोड़ी",
+      "command_recording_reviewed": "रिकॉर्डिंग की समीक्षा हुई",
+      "command_recording_tagged": "रिकॉर्डिंग पर टैग लगा",
+      "command_sample_drawn": "समीक्षा नमूना चुना गया",
+      "export_download": "Downloaded or printed a report",
+      "grievance_acknowledged": "Complaint acknowledged",
+      "grievance_reminder_sent": "Complaint reminder sent",
+      "grievance_escalated": "Complaint escalated",
+      "grievance_evidence_viewed": "Complaint evidence opened",
+      "shift_started": "Shift started",
+      "case_night_decision": "Night decision recorded",
+      "case_farmer_confirmed": "Farmer confirmed treatment",
+      "case_backup_requested": "Backup requested",
+      "case_backup_added": "Extra unit added",
+      "case_backup_cancelled": "Backup request withdrawn",
+      "dispatch_assigned_unchecked": "Assigned though crew not checked in",
+      "followup_set": "Follow-up set",
+      "followup_done": "Follow-up done",
+      "followup_reminded": "Follow-up reminder sent",
+      "followup_offered": "Consultation offered",
+      "case_reopened": "Case reopened",
+      "case_farmer_not_complete": "Farmer said treatment not complete",
+      "case_confirmation_expired": "Farmer did not answer",
+      "case_released": "Night cases released",
+      "case_animal_linked": "केस को पशु से जोड़ा गया",
+      "history_viewed": "पशु या मालिक का इतिहास खोला",
+      "seatplan_changed": "सीट योजना बदली गई",
+      "session_signed_in": "साइन इन किया",
+      "session_signed_out": "साइन आउट किया",
+      "statement_finalised": "राजस्व विवरण अंतिम किया गया",
+      "statement_invoice_saved": "एजेंसी बिल की राशि सहेजी गई",
+      "statement_reopened": "राजस्व विवरण फिर खोला गया",
+      "import_items": "आइटम आयात किए गए",
+      "import_opening_stock": "प्रारंभिक स्टॉक आयात किया गया"
+    },
+    "entity": {
+      "report": "Report"
+    }
+  },
+  "log": {
+    "action": {
+      "shift_ended": "Shift ended",
+      "shift_handover": "Case handed over",
+      "shift_handover_accepted": "Hand-over accepted",
+      "shift_handover_returned": "Hand-over returned to pool",
+      "case_released": "Case released in the morning",
+      "followup_reminder_sent": "Follow-up reminder sent",
+      "followup_done": "Follow-up done",
+      "followup_missed": "Follow-up missed",
+      "case_farmer_not_complete": "Farmer said treatment not complete",
+      "case_reopened": "Case reopened",
+      "case_confirmation_expired": "Treatment question expired",
+      "case_backup_added": "Backup unit added",
+      "case_backup_cancelled": "Backup request closed",
+      "dispatch_assigned_unchecked": "Assigned a unit whose crew had not checked in"
+    }
+  },
+  "users": {
+    "scope_region": "एक क्षेत्र"
+  }
 }
