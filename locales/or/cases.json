@@ -4,10 +4,7 @@
     "address_line_label": "Address line (optional)",
     "pincode_label": "Pincode (optional)",
     "alt_phone_label": "Alternate mobile (optional)",
-    "error_pincode": "A pincode has 6 digits.",
-    "section_notes": "ଟିପ୍ପଣୀ",
-    "error_summary": "{{count}} ଟି ଫିଲ୍ଡ ଠିକ୍ କରିବାକୁ ହେବ",
-    "page_description": "କଲ୍ କ୍ରମରେ ପୂରଣ କରନ୍ତୁ। କଲର୍ ଇତିହାସ ଡାହାଣରେ ଅଛି।"
+    "error_pincode": "A pincode has 6 digits."
   },
   "detail": {
     "outcome": "Outcome",
@@ -31,8 +28,7 @@
     "confirmed_in": "{{minutes}} ମିନିଟରେ ନିଶ୍ଚିତ (ଲକ୍ଷ୍ୟ {{target}})",
     "area_urban": "ସହରୀ ଅଞ୍ଚଳ",
     "area_rural": "ଗ୍ରାମାଞ୍ଚଳ",
-    "area_remote": "ଦୁର୍ଗମ ଅଞ୍ଚଳ",
-    "more_actions": "ଅଧିକ କାର୍ଯ୍ୟ"
+    "area_remote": "ଦୁର୍ଗମ ଅଞ୍ଚଳ"
   },
   "shift": {
     "start": "Start shift",
@@ -136,13 +132,6 @@
     "outside_area": "କେସ୍ ଅଞ୍ଚଳ ବାହାରେ"
   },
   "queue": {
-    "sent_after_offline": "{{minutes}} ମିନିଟ୍ ନେଟୱାର୍କ ବିନା ପରେ ପଠାଗଲା ({{time}} ରେ ହୋଇଥିଲା)",
-    "col_case_caller": "ମାମଲା ଏବଂ କଲର୍",
-    "more_filters": "ଅଧିକ ଫିଲ୍ଟର",
-    "page_description": "ସ୍ଥିତି ଅନୁସାରେ ସମସ୍ତ ମାମଲା। ଦଳ, ସମୟ ଓ ଟିପ୍ପଣୀ ଦେଖିବାକୁ ଗୋଟିଏ ଖୋଲନ୍ତୁ।"
-  },
-  "workspace": {
-    "page_description": "ଆଜିର କଲ୍, ମାମଲା ଏବଂ ବର୍ତ୍ତମାନ ଆପଣଙ୍କ ଆବଶ୍ୟକ ଥିବା କାମ।",
-    "needs_action": "କାର୍ଯ୍ୟ ଦରକାର"
+    "sent_after_offline": "{{minutes}} ମିନିଟ୍ ନେଟୱାର୍କ ବିନା ପରେ ପଠାଗଲା ({{time}} ରେ ହୋଇଥିଲା)"
   }
 }

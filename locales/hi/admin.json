@@ -9,10 +9,7 @@
     "reopen": "Reopen a closed case the farmer says is not complete",
     "manage": "Start and end own shift and hand over open cases",
     "languages": "Edit languages",
-    "review": "उपचार रिकॉर्ड की जाँच (सही या गलत चिह्नित करें)",
-    "no_changes": "अभी कोई बदलाव नहीं।",
-    "changed_count": "{{count}} बदले, अभी सहेजे नहीं।",
-    "changed": "बदला"
+    "review": "उपचार रिकॉर्ड की जाँच (सही या गलत चिह्नित करें)"
   },
   "audit_log": {
     "action": {
@@ -79,8 +76,5 @@
   },
   "users": {
     "scope_region": "एक क्षेत्र"
-  },
-  "employees": {
-    "view_label": "दृश्य"
   }
 }

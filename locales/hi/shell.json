@@ -64,31 +64,5 @@
     "department_user": "विभाग: राज्य और निदेशालय",
     "dept_district_block": "विभाग: जिला और ब्लॉक",
     "super_admin": "सुपर एडमिन"
-  },
-  "refresh": {
-    "skip": "मुख्य सामग्री पर जाएँ",
-    "attention_label": "{{count}} बातों पर ध्यान चाहिए",
-    "attention_title": "ध्यान चाहिए",
-    "attention_none": "आपके ध्यान के लिए कुछ नहीं है।",
-    "nav_label": "मुख्य मेन्यू",
-    "nav_expand": "मेन्यू खोलें",
-    "nav_collapse": "मेन्यू छोटा करें",
-    "nav_close": "मेन्यू बंद करें",
-    "sort": "क्रमबद्ध करें",
-    "row_actions": "और कार्य",
-    "density_compact": "छोटी पंक्तियाँ",
-    "density_comfortable": "आरामदायक पंक्तियाँ",
-    "export": "निर्यात",
-    "range": "{{total}} में से {{from}}-{{to}}",
-    "required": "आवश्यक",
-    "more_filters": "और फ़िल्टर",
-    "search_label": "पेज और केस खोजें",
-    "search_hint": "खोजें",
-    "search_placeholder": "पेज का नाम या केस नंबर लिखें",
-    "search_empty": "कुछ नहीं मिला।",
-    "search_pages": "पेज",
-    "search_cases": "केस",
-    "search_close": "खोज बंद करें",
-    "search_open_case": "केस {{id}} खोलें"
   }
 }

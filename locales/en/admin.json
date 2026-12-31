@@ -137,8 +137,7 @@
     "deactivate_body": "The login is switched off too. Records stay.",
     "cannot_deactivate": "Cannot deactivate",
     "on_vehicle": "{{name}} is mapped to {{registrationNo}}. Remove them from the crew first.",
-    "open_crew_mapping": "Open crew mapping",
-    "view_label": "View"
+    "open_crew_mapping": "Open crew mapping"
   },
   "users": {
     "search_placeholder": "Search username or name",
@@ -536,10 +535,7 @@
     "languages": "Edit languages",
     "review": "Audit treatment records (mark correct or not correct)",
     "view": "View animal and owner history",
-    "statement": "Enter the agency invoice and finalise the revenue statement",
-    "no_changes": "No changes yet.",
-    "changed_count": "{{count}} changed, not saved yet.",
-    "changed": "changed"
+    "statement": "Enter the agency invoice and finalise the revenue statement"
   },
   "log": {
     "action": {

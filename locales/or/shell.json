@@ -123,31 +123,5 @@
     "title": "ପ୍ରବେଶ ଯାଞ୍ଚ",
     "body": "ଅଭିଯୋଗ ବିଭାଗ ଚାଲୁ ଅଛି ଏବଂ ଆପଣଙ୍କ ଭୂମିକାକୁ ଦେଖିବା ଅନୁମତି ଅଛି।",
     "manage": "ଅଭିଯୋଗ ପରିଚାଳନା କରନ୍ତୁ"
-  },
-  "refresh": {
-    "skip": "ମୁଖ୍ୟ ବିଷୟକୁ ଯାଆନ୍ତୁ",
-    "attention_label": "{{count}} ଟି ବିଷୟରେ ଧ୍ୟାନ ଦରକାର",
-    "attention_title": "ଧ୍ୟାନ ଦରକାର",
-    "attention_none": "ଆପଣଙ୍କ ଧ୍ୟାନ ପାଇଁ କିଛି ନାହିଁ।",
-    "nav_label": "ମୁଖ୍ୟ ମେନୁ",
-    "nav_expand": "ମେନୁ ଖୋଲନ୍ତୁ",
-    "nav_collapse": "ମେନୁ ଛୋଟ କରନ୍ତୁ",
-    "nav_close": "ମେନୁ ବନ୍ଦ କରନ୍ତୁ",
-    "sort": "ସଜାନ୍ତୁ",
-    "row_actions": "ଅଧିକ କାର୍ଯ୍ୟ",
-    "density_compact": "ଛୋଟ ଧାଡ଼ି",
-    "density_comfortable": "ଆରାମଦାୟକ ଧାଡ଼ି",
-    "export": "ରପ୍ତାନି",
-    "range": "{{total}} ରୁ {{from}}-{{to}}",
-    "required": "ଆବଶ୍ୟକ",
-    "more_filters": "ଅଧିକ ଫିଲ୍ଟର",
-    "search_label": "ପୃଷ୍ଠା ଓ କେସ୍ ଖୋଜନ୍ତୁ",
-    "search_hint": "ଖୋଜନ୍ତୁ",
-    "search_placeholder": "ପୃଷ୍ଠାର ନାମ କିମ୍ବା କେସ୍ ନମ୍ବର ଲେଖନ୍ତୁ",
-    "search_empty": "କିଛି ମିଳିଲା ନାହିଁ।",
-    "search_pages": "ପୃଷ୍ଠା",
-    "search_cases": "କେସ୍",
-    "search_close": "ଖୋଜା ବନ୍ଦ କରନ୍ତୁ",
-    "search_open_case": "କେସ୍ {{id}} ଖୋଲନ୍ତୁ"
   }
 }

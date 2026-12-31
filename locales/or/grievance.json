@@ -45,9 +45,7 @@
   },
   "banner": {
     "overdue": "Complaint {{ticketNo}} is overdue",
-    "more": "and {{count}} more overdue",
-    "summary": "{{count}} ଟି ଅଭିଯୋଗ ସମୟ ପାର କରିଛି ଏବଂ ମନେ ପକାଇ ଦିଆଯାଇଛି।",
-    "show": "ସମୟ ପାର ଦେଖାନ୍ତୁ"
+    "more": "and {{count}} more overdue"
   },
   "event": {
     "acknowledged": "Acknowledged",

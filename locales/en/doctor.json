@@ -7,8 +7,7 @@
     "load": "Cases held: {{count}}",
     "state_available": "Available",
     "state_busy": "In a consultation",
-    "state_off_duty": "Off duty",
-    "off_collapsed": "{{count}} off duty (show)"
+    "state_off_duty": "Off duty"
   },
   "figures": {
     "title": "Agent to doctor hand-over, today",

@@ -45,9 +45,7 @@
   },
   "banner": {
     "overdue": "Complaint {{ticketNo}} is overdue",
-    "more": "and {{count}} more overdue",
-    "summary": "{{count}} ದೂರುಗಳು ಗಡುವು ಮೀರಿವೆ ಮತ್ತು ಜ್ಞಾಪನೆ ಕಳುಹಿಸಲಾಗಿದೆ.",
-    "show": "ಗಡುವು ಮೀರಿದವುಗಳನ್ನು ತೋರಿಸಿ"
+    "more": "and {{count}} more overdue"
   },
   "event": {
     "acknowledged": "Acknowledged",

@@ -9,10 +9,7 @@
     "reopen": "Reopen a closed case the farmer says is not complete",
     "manage": "Start and end own shift and hand over open cases",
     "languages": "Edit languages",
-    "review": "ಚಿಕಿತ್ಸಾ ದಾಖಲೆಗಳ ಆಡಿಟ್ (ಸರಿ ಅಥವಾ ತಪ್ಪು ಗುರುತಿಸಿ)",
-    "no_changes": "ಇನ್ನೂ ಬದಲಾವಣೆಗಳಿಲ್ಲ.",
-    "changed_count": "{{count}} ಬದಲಾಗಿದೆ, ಇನ್ನೂ ಉಳಿಸಿಲ್ಲ.",
-    "changed": "ಬದಲಾಗಿದೆ"
+    "review": "ಚಿಕಿತ್ಸಾ ದಾಖಲೆಗಳ ಆಡಿಟ್ (ಸರಿ ಅಥವಾ ತಪ್ಪು ಗುರುತಿಸಿ)"
   },
   "audit_log": {
     "action": {
@@ -79,8 +76,5 @@
   },
   "users": {
     "scope_region": "ಒಂದು ಪ್ರದೇಶ"
-  },
-  "employees": {
-    "view_label": "ನೋಟ"
   }
 }
