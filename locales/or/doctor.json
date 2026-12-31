@@ -20,5 +20,8 @@
     "done_note": "Note (optional)",
     "follow_up_failed": "Could not save. Try again.",
     "follow_up_empty": "No follow-ups here."
+  },
+  "doctors": {
+    "off_collapsed": "{{count}} ଡ୍ୟୁଟିରେ ନାହାଁନ୍ତି (ଦେଖାନ୍ତୁ)"
   }
 }

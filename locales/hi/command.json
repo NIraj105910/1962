@@ -42,7 +42,8 @@
     "how_recordAccuracy": "नमूने के {{checked}} उपचार रिकॉर्ड में से {{correct}} सही",
     "arrival_counts": "पहुँचने की जाँच: {{verified}} सत्यापित, {{outside}} बाहर, {{notChecked}} जाँचे नहीं",
     "arrival_outside_row": "{{metres}} मी दूर पहुँचे",
-    "arrival_confirmed": "दल ने पुष्टि की"
+    "arrival_confirmed": "दल ने पुष्टि की",
+    "arrival_show": "{{count}} केस दिखाएँ"
   },
   "overview": {
     "period": "अवधि",

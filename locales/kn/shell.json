@@ -123,5 +123,31 @@
     "title": "ಪ್ರವೇಶ ಪರಿಶೀಲನೆ",
     "body": "ಕುಂದುಕೊರತೆ ವಿಭಾಗ ಆನ್ ಆಗಿದೆ ಮತ್ತು ನಿಮ್ಮ ಪಾತ್ರಕ್ಕೆ ನೋಡುವ ಅನುಮತಿ ಇದೆ.",
     "manage": "ಕುಂದುಕೊರತೆಗಳನ್ನು ನಿರ್ವಹಿಸಿ"
+  },
+  "refresh": {
+    "skip": "ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ಹೋಗಿ",
+    "attention_label": "{{count}} ವಿಷಯಗಳಿಗೆ ಗಮನ ಬೇಕು",
+    "attention_title": "ಗಮನ ಬೇಕಾದವು",
+    "attention_none": "ನಿಮ್ಮ ಗಮನಕ್ಕೆ ಏನೂ ಇಲ್ಲ.",
+    "nav_label": "ಮುಖ್ಯ ಮೆನು",
+    "nav_expand": "ಮೆನು ವಿಸ್ತರಿಸಿ",
+    "nav_collapse": "ಮೆನು ಕುಗ್ಗಿಸಿ",
+    "nav_close": "ಮೆನು ಮುಚ್ಚಿ",
+    "sort": "ವಿಂಗಡಿಸಿ",
+    "row_actions": "ಹೆಚ್ಚಿನ ಕ್ರಿಯೆಗಳು",
+    "density_compact": "ಚಿಕ್ಕ ಸಾಲುಗಳು",
+    "density_comfortable": "ಆರಾಮದಾಯಕ ಸಾಲುಗಳು",
+    "export": "ರಫ್ತು",
+    "range": "{{total}} ರಲ್ಲಿ {{from}}-{{to}}",
+    "required": "ಅಗತ್ಯ",
+    "more_filters": "ಇನ್ನಷ್ಟು ಫಿಲ್ಟರ್‌ಗಳು",
+    "search_label": "ಪುಟಗಳು ಮತ್ತು ಪ್ರಕರಣಗಳನ್ನು ಹುಡುಕಿ",
+    "search_hint": "ಹುಡುಕಿ",
+    "search_placeholder": "ಪುಟದ ಹೆಸರು ಅಥವಾ ಪ್ರಕರಣ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ",
+    "search_empty": "ಏನೂ ಸಿಗಲಿಲ್ಲ.",
+    "search_pages": "ಪುಟಗಳು",
+    "search_cases": "ಪ್ರಕರಣಗಳು",
+    "search_close": "ಹುಡುಕಾಟ ಮುಚ್ಚಿ",
+    "search_open_case": "ಪ್ರಕರಣ {{id}} ತೆರೆಯಿರಿ"
   }
 }

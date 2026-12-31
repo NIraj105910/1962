@@ -4,7 +4,10 @@
     "address_line_label": "Address line (optional)",
     "pincode_label": "Pincode (optional)",
     "alt_phone_label": "Alternate mobile (optional)",
-    "error_pincode": "A pincode has 6 digits."
+    "error_pincode": "A pincode has 6 digits.",
+    "section_notes": "ಟಿಪ್ಪಣಿಗಳು",
+    "error_summary": "{{count}} ಕ್ಷೇತ್ರಗಳನ್ನು ಸರಿಪಡಿಸಬೇಕು",
+    "page_description": "ಕರೆಯ ಕ್ರಮದಲ್ಲಿ ತುಂಬಿ. ಕರೆ ಮಾಡಿದವರ ಇತಿಹಾಸ ಬಲಭಾಗದಲ್ಲಿದೆ."
   },
   "detail": {
     "outcome": "Outcome",
@@ -28,7 +31,8 @@
     "confirmed_in": "{{minutes}} ನಿಮಿಷದಲ್ಲಿ ದೃಢೀಕರಣ (ಗುರಿ {{target}})",
     "area_urban": "ನಗರ ಪ್ರದೇಶ",
     "area_rural": "ಗ್ರಾಮೀಣ ಪ್ರದೇಶ",
-    "area_remote": "ದೂರದ ಪ್ರದೇಶ"
+    "area_remote": "ದೂರದ ಪ್ರದೇಶ",
+    "more_actions": "ಹೆಚ್ಚಿನ ಕ್ರಿಯೆಗಳು"
   },
   "shift": {
     "start": "Start shift",
@@ -132,6 +136,13 @@
     "outside_area": "ಪ್ರಕರಣ ಪ್ರದೇಶದ ಹೊರಗೆ"
   },
   "queue": {
-    "sent_after_offline": "{{minutes}} ನಿಮಿಷ ನೆಟ್‌ವರ್ಕ್ ಇಲ್ಲದೆ ನಂತರ ಕಳುಹಿಸಲಾಗಿದೆ ({{time}} ಕ್ಕೆ ಮಾಡಿದ್ದು)"
+    "sent_after_offline": "{{minutes}} ನಿಮಿಷ ನೆಟ್‌ವರ್ಕ್ ಇಲ್ಲದೆ ನಂತರ ಕಳುಹಿಸಲಾಗಿದೆ ({{time}} ಕ್ಕೆ ಮಾಡಿದ್ದು)",
+    "col_case_caller": "ಪ್ರಕರಣ ಮತ್ತು ಕರೆ ಮಾಡಿದವರು",
+    "more_filters": "ಇನ್ನಷ್ಟು ಫಿಲ್ಟರ್‌ಗಳು",
+    "page_description": "ಸ್ಥಿತಿಯ ಪ್ರಕಾರ ಎಲ್ಲಾ ಪ್ರಕರಣಗಳು. ತಂಡ, ಸಮಯ ಮತ್ತು ಟಿಪ್ಪಣಿಗಳನ್ನು ನೋಡಲು ಒಂದನ್ನು ತೆರೆಯಿರಿ."
+  },
+  "workspace": {
+    "page_description": "ಇಂದಿನ ಕರೆಗಳು, ಪ್ರಕರಣಗಳು ಮತ್ತು ಈಗ ನಿಮ್ಮ ಅಗತ್ಯವಿರುವುದು.",
+    "needs_action": "ಕ್ರಮ ಬೇಕು"
   }
 }

@@ -42,7 +42,8 @@
     "how_recordAccuracy": "ಮಾದರಿಯ {{checked}} ಚಿಕಿತ್ಸಾ ದಾಖಲೆಗಳಲ್ಲಿ {{correct}} ಸರಿ",
     "arrival_counts": "ಆಗಮನ ಪರಿಶೀಲನೆ: {{verified}} ಪರಿಶೀಲಿತ, {{outside}} ಹೊರಗೆ, {{notChecked}} ಪರಿಶೀಲಿಸಿಲ್ಲ",
     "arrival_outside_row": "{{metres}} ಮೀ ದೂರ ತಲುಪಿದೆ",
-    "arrival_confirmed": "ಸಿಬ್ಬಂದಿ ದೃಢಪಡಿಸಿದರು"
+    "arrival_confirmed": "ಸಿಬ್ಬಂದಿ ದೃಢಪಡಿಸಿದರು",
+    "arrival_show": "{{count}} ಪ್ರಕರಣಗಳನ್ನು ತೋರಿಸಿ"
   },
   "overview": {
     "period": "ಅವಧಿ",

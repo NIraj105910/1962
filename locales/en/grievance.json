@@ -222,7 +222,9 @@
   },
   "banner": {
     "overdue": "Complaint {{ticketNo}} is overdue",
-    "more": "and {{count}} more overdue"
+    "more": "and {{count}} more overdue",
+    "summary": "{{count}} complaints are overdue and were reminded.",
+    "show": "Show overdue"
   },
   "card": {
     "title": "Complaints",

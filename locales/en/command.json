@@ -41,7 +41,8 @@
     "how_recordAccuracy": "{{correct}} of {{checked}} sampled treatment records correct",
     "arrival_counts": "Arrival check: {{verified}} verified, {{outside}} outside, {{notChecked}} not checked",
     "arrival_outside_row": "Arrived {{metres}} m away",
-    "arrival_confirmed": "crew confirmed"
+    "arrival_confirmed": "crew confirmed",
+    "arrival_show": "Show the {{count}} cases"
   },
   "overview": {
     "period": "Period",

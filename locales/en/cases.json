@@ -5,7 +5,7 @@
     "assigned": "Assigned",
     "en_route": "On the way",
     "on_site": "On site",
-    "resolved": "Resolved",
+    "resolved": "Closed",
     "advisory_closed": "Closed with advice",
     "transferred": "Transferred",
     "invalid": "Invalid",
@@ -54,7 +54,9 @@
     "attention_off_shift_empty": "Every active case has an owner on shift.",
     "attention_follow_ups_empty": "No follow-ups due.",
     "load_error": "Could not load this list.",
-    "retry": "Try again"
+    "retry": "Try again",
+    "page_description": "Today's calls, cases and what needs you now.",
+    "needs_action": "Needs action"
   },
   "owner_category": {
     "livestock": "Livestock",
@@ -126,7 +128,10 @@
     "pincode_label": "Pincode (optional)",
     "alt_phone_label": "Alternate mobile (optional)",
     "error_pincode": "A pincode has 6 digits.",
-    "emergency_send": "Emergency: send a vehicle now"
+    "emergency_send": "Emergency: send a vehicle now",
+    "section_notes": "Notes",
+    "error_summary": "{{count}} fields need your attention",
+    "page_description": "Fill it in the order of the call. Caller history is on the right."
   },
   "queue": {
     "page_title": "Cases",
@@ -182,7 +187,10 @@
     "load_error": "Could not load the cases.",
     "retry": "Try again",
     "export_error": "Could not prepare the export. Try again.",
-    "sent_after_offline": "Sent after {{minutes}} min offline (done {{time}})"
+    "sent_after_offline": "Sent after {{minutes}} min offline (done {{time}})",
+    "col_case_caller": "Case and caller",
+    "more_filters": "More filters",
+    "page_description": "Every case by status. Open one to see its crew, times and notes."
   },
   "detail": {
     "breadcrumb_cases": "Cases",
@@ -368,7 +376,8 @@
     "confirmed_in": "Confirmed in {{minutes}} min (target {{target}})",
     "area_urban": "Urban area",
     "area_rural": "Rural area",
-    "area_remote": "Remote area"
+    "area_remote": "Remote area",
+    "more_actions": "More actions"
   },
   "video": {
     "title": "Offer video consultation to the farmer",

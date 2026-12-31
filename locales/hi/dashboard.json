@@ -1,6 +1,7 @@
 {
   "_review": "draft-machine-translation",
   "ops": {
-    "not_treated": "Treatment not given in this period: {{count}}"
+    "not_treated": "Treatment not given in this period: {{count}}",
+    "period_label": "अवधि"
   }
 }

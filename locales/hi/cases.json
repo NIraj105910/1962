@@ -4,7 +4,10 @@
     "address_line_label": "Address line (optional)",
     "pincode_label": "Pincode (optional)",
     "alt_phone_label": "Alternate mobile (optional)",
-    "error_pincode": "A pincode has 6 digits."
+    "error_pincode": "A pincode has 6 digits.",
+    "section_notes": "टिप्पणियाँ",
+    "error_summary": "{{count}} फ़ील्ड ठीक करने हैं",
+    "page_description": "कॉल के क्रम में भरें। कॉलर का इतिहास दाईं ओर है।"
   },
   "detail": {
     "outcome": "Outcome",
@@ -28,7 +31,8 @@
     "confirmed_in": "{{minutes}} मिनट में पुष्टि (लक्ष्य {{target}})",
     "area_urban": "शहरी क्षेत्र",
     "area_rural": "ग्रामीण क्षेत्र",
-    "area_remote": "दूरस्थ क्षेत्र"
+    "area_remote": "दूरस्थ क्षेत्र",
+    "more_actions": "और कार्य"
   },
   "shift": {
     "start": "Start shift",
@@ -132,6 +136,13 @@
     "outside_area": "केस क्षेत्र के बाहर"
   },
   "queue": {
-    "sent_after_offline": "{{minutes}} मिनट बिना नेटवर्क के बाद भेजा (किया {{time}})"
+    "sent_after_offline": "{{minutes}} मिनट बिना नेटवर्क के बाद भेजा (किया {{time}})",
+    "col_case_caller": "मामला और कॉलर",
+    "more_filters": "और फ़िल्टर",
+    "page_description": "स्थिति के अनुसार सभी मामले। दल, समय और टिप्पणियाँ देखने के लिए एक खोलें।"
+  },
+  "workspace": {
+    "page_description": "आज की कॉल, मामले और अभी किन पर आपकी ज़रूरत है।",
+    "needs_action": "कार्रवाई चाहिए"
   }
 }

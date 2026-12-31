@@ -109,6 +109,7 @@
     "advised_closed": "Case {{caseId}} closed with advice.",
     "booked": "Case {{caseId}} booked for {{time}}.",
     "advice_saved": "Advice saved on case {{caseId}}.",
+    "sent_to_dispatch": "Case {{caseId}} sent to dispatch. The agent or centre manager will assign the {{unit}}.",
     "referred": "Case {{caseId}} referred to {{institution}}."
   },
   "errors": {

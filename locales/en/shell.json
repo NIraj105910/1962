@@ -122,5 +122,31 @@
     "title": "Guard check",
     "body": "You can see this page because the grievance module is on and your role may view grievances.",
     "manage": "Manage grievances"
+  },
+  "refresh": {
+    "skip": "Skip to main content",
+    "attention_label": "{{count}} items need attention",
+    "attention_title": "Needs attention",
+    "attention_none": "Nothing needs your attention.",
+    "nav_label": "Main menu",
+    "nav_expand": "Expand menu",
+    "nav_collapse": "Collapse menu",
+    "nav_close": "Close menu",
+    "sort": "sort",
+    "row_actions": "More actions",
+    "density_compact": "Compact rows",
+    "density_comfortable": "Comfortable rows",
+    "export": "Export",
+    "range": "{{from}}-{{to}} of {{total}}",
+    "required": "required",
+    "more_filters": "More filters",
+    "search_label": "Search pages and cases",
+    "search_hint": "Search",
+    "search_placeholder": "Type a page name or a case number",
+    "search_empty": "Nothing found.",
+    "search_pages": "Pages",
+    "search_cases": "Cases",
+    "search_close": "Close search",
+    "search_open_case": "Open case {{id}}"
   }
 }

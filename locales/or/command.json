@@ -42,7 +42,8 @@
     "how_recordAccuracy": "ନମୁନାର {{checked}} ଚିକିତ୍ସା ରେକର୍ଡରୁ {{correct}} ସଠିକ୍",
     "arrival_counts": "ପହଞ୍ଚିବା ଯାଞ୍ଚ: {{verified}} ଯାଞ୍ଚିତ, {{outside}} ବାହାରେ, {{notChecked}} ଯାଞ୍ଚ ହୋଇନାହିଁ",
     "arrival_outside_row": "{{metres}} ମି ଦୂରରେ ପହଞ୍ଚିଲେ",
-    "arrival_confirmed": "ଦଳ ନିଶ୍ଚିତ କଲା"
+    "arrival_confirmed": "ଦଳ ନିଶ୍ଚିତ କଲା",
+    "arrival_show": "{{count}} କେସ୍ ଦେଖାନ୍ତୁ"
   },
   "overview": {
     "period": "ଅବଧି",
